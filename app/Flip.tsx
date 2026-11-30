@@ -1,13 +1,12 @@
 "use client";
 
 import { LayoutGroup, motion } from "framer-motion";
-import { Fragment, useEffect, useMemo, useState } from "react";
+import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import {
   AUDIT_TIERS,
   companies,
   context,
   drawerNotes,
-  formatRatio,
   isWalton,
   money,
   people,
@@ -24,7 +23,6 @@ import {
   forbesOrder,
   indexExposure,
   minorityOfNetWorth,
-  othersPerDollarKept,
   perEmployee,
   rankDeltas,
   valueOrder,
@@ -36,7 +34,7 @@ type Everyday = {
   facts: { figure: string; source_type: string; quote: string; url: string; as_of: string; publisher: string }[];
 };
 
-type SortKey = "jobs" | "median" | "ratio";
+type SortKey = "jobs" | "median" | "gdp";
 type FilterCat = "all" | "builder" | "heir_or_hired" | "opaque";
 type Mode = { view: "forbes" | "value"; sort?: { key: SortKey; dir: 1 | -1 } };
 
@@ -60,7 +58,7 @@ const sortVal = (r: Row, k: SortKey) => {
   const c = companies[r.company];
   if (k === "jobs") return c.jobs.value;
   if (k === "median") return c.median_pay_usd?.value ?? null;
-  return othersPerDollarKept(r.stake_usd?.value ?? null, c.market_cap_usd.value);
+  return c.gdp_contribution_usd?.value ?? null;
 };
 
 const initials = (n: string) =>
@@ -122,9 +120,27 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
   const [mode, setMode] = useState<Mode>({ view: "value" });
   const [cat, setCat] = useState<FilterCat>("all");
   const [showFeatured, setShowFeatured] = useState(true);
+  const [filterOpen, setFilterOpen] = useState(false);
+  const filterRef = useRef<HTMLDivElement>(null);
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState<string | null>(initialOpen ?? null);
   const [balance, setBalance] = useState(50000);
+
+  useEffect(() => {
+    if (!filterOpen) return;
+    const onDown = (e: MouseEvent) => {
+      if (filterRef.current && !filterRef.current.contains(e.target as Node)) setFilterOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setFilterOpen(false);
+    };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [filterOpen]);
 
   useEffect(() => {
     const id = requestAnimationFrame(() => {
@@ -176,11 +192,8 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
           if (y == null) return -1;
           return (y - x) * dir;
         });
-      if (key === "jobs" || key === "median") {
-        const { unique, counts } = dedupeByCompany(sorted);
-        return { ordered: unique, companyCounts: counts };
-      }
-      return { ordered: sorted, companyCounts: new Map<string, number>() };
+      const { unique, counts } = dedupeByCompany(sorted);
+      return { ordered: unique, companyCounts: counts };
     }
 
     const list = mode.view === "forbes" ? forbesOrder(base) : valueOrder(base);
@@ -188,7 +201,18 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
   }, [mode, cat, showFeatured, query]);
 
   const isValue = mode.view === "value" && !mode.sort;
-  const isCompanySort = mode.sort?.key === "jobs" || mode.sort?.key === "median";
+  const isCompanySort = mode.sort != null;
+  const catOptions: [FilterCat, string, string][] = [
+    ["all", "All", `All (${showFeatured ? rows.length : 100})`],
+    ["builder", "Ranked builders", `Ranked builders (${showFeatured ? rankedAllCount : rankedTop100Count})`],
+    ["heir_or_hired", "Heirs, hired & early exit", `Heirs, hired & early exit (${heirsTop100Count})`],
+    ["opaque", "Private, finance & crypto", `Private, finance & crypto (${opaqueTop100Count})`],
+  ];
+  const activeCatShort = catOptions.find(([k]) => k === cat)?.[1] ?? "All";
+  const hasActiveFilter = cat !== "all" || !showFeatured;
+  const filterBtnLabel = hasActiveFilter
+    ? `Filter · ${cat !== "all" ? activeCatShort : "Top 100 only"}${cat !== "all" && !showFeatured ? " (Top 100)" : ""}`
+    : "Filter";
 
   const sortBy = (key: SortKey) =>
     setMode((m) => ({
@@ -221,27 +245,65 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
       </div>
 
       <div className="filter-bar">
-        <div className="filter-pills" role="group" aria-label="Filter by category">
-          {(
-            [
-              ["all", `All (${showFeatured ? rows.length : 100})`],
-              ["builder", `Ranked builders (${showFeatured ? rankedAllCount : rankedTop100Count})`],
-              ["heir_or_hired", `Heirs, hired & early exit (${heirsTop100Count})`],
-              ["opaque", `Private, finance & crypto (${opaqueTop100Count})`],
-            ] as [FilterCat, string][]
-          ).map(([k, lbl]) => (
-            <button key={k} type="button" className={`fpill ${cat === k ? "on" : ""}`} onClick={() => setCat(k)}>
-              {lbl}
-            </button>
-          ))}
+        <div className="filter-wrap" ref={filterRef}>
           <button
             type="button"
-            className={`fpill feat ${showFeatured ? "on" : ""}`}
-            onClick={() => setShowFeatured((v) => !v)}
-            title="Include 6 hand-picked mid-cap founders (Shopify, Netflix, Spotify, Airbnb, Salesforce, Coinbase)"
+            className={`filter-btn ${hasActiveFilter ? "on" : ""}`}
+            aria-expanded={filterOpen}
+            aria-haspopup="true"
+            onClick={() => setFilterOpen((v) => !v)}
           >
-            {showFeatured ? "✓ " : ""}+6 featured (incl. Tobi Lütke)
+            {filterBtnLabel} ▾
           </button>
+          {filterOpen && (
+            <div className="filter-popover" role="menu">
+              <div className="filter-group-label">Category</div>
+              {catOptions.map(([k, , lbl]) => (
+                <button
+                  key={k}
+                  type="button"
+                  role="menuitemradio"
+                  aria-checked={cat === k}
+                  className={`filter-opt ${cat === k ? "on" : ""}`}
+                  onClick={() => {
+                    setCat(k);
+                    setFilterOpen(false);
+                  }}
+                >
+                  <span>{lbl}</span>
+                  {cat === k && <span aria-hidden>✓</span>}
+                </button>
+              ))}
+              <div className="filter-sep" />
+              <button
+                type="button"
+                role="menuitemcheckbox"
+                aria-checked={showFeatured}
+                className={`filter-opt ${showFeatured ? "on" : ""}`}
+                onClick={() => setShowFeatured((v) => !v)}
+                title="Include 6 hand-picked mid-cap founders (Shopify, Netflix, Spotify, Airbnb, Salesforce, Coinbase)"
+              >
+                <span>+6 featured (incl. Tobi Lütke)</span>
+                <span aria-hidden>{showFeatured ? "✓" : ""}</span>
+              </button>
+              {hasActiveFilter && (
+                <>
+                  <div className="filter-sep" />
+                  <button
+                    type="button"
+                    className="filter-reset"
+                    onClick={() => {
+                      setCat("all");
+                      setShowFeatured(true);
+                      setFilterOpen(false);
+                    }}
+                  >
+                    Reset filters
+                  </button>
+                </>
+              )}
+            </div>
+          )}
         </div>
         <input
           type="search"
@@ -254,11 +316,12 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
       </div>
 
       <p className="footnote">
-        <sup className="mark">*</sup>Forbes net worth includes assets outside this company; share kept, held by others, and per-$1-kept cover the listed company only.
+        <sup className="mark">*</sup>Forbes net worth includes assets outside this company; share kept and held by others cover the listed company only.
       </p>
       {isCompanySort && (
         <p className="floor-note">
           Sorted by company metric (1 row per public company — co-founders &amp; family rows grouped).
+          {mode.sort?.key === "gdp" && " Floor rows (US firms that don't disclose total payroll) are understated: payroll = jobs × median pay."}
         </p>
       )}
 
@@ -268,14 +331,18 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
         <span className="num">Net worth</span>
         <span className="num">Share kept</span>
         <span className="num strong">Held by others</span>
-        <button className="num hide-md" onClick={() => sortBy("ratio")} title="Dollars held by other shareholders per $1 kept by the founder">
-          Per $1 kept{arrow("ratio")}
-        </button>
         <button className="num hide-sm" onClick={() => sortBy("jobs")}>
           Jobs{arrow("jobs")}
         </button>
         <button className="num hide-md" onClick={() => sortBy("median")} title="Compared to the $50,980 US all-workers median (BLS May 2025)">
           Median pay{arrow("median")}
+        </button>
+        <button
+          className="num hide-md"
+          onClick={() => sortBy("gdp")}
+          title="Annual economic output: EBITDA + payroll (floor = jobs × median pay when total payroll isn't disclosed)"
+        >
+          GDP contrib.{arrow("gdp")}
         </button>
         <span aria-hidden />
       </div>
@@ -295,7 +362,6 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
                 : "–"
               : r.forbes.rank;
           const coGroupCount = r.company && isCompanySort ? companyCounts.get(r.company) ?? 1 : 1;
-          const ratio = c && r.stake_usd ? othersPerDollarKept(r.stake_usd.value, c.market_cap_usd.value) : null;
           const payMult = c?.median_pay_usd ? vsUsMedian(c.median_pay_usd.value, context.us_median_wage.value) : null;
 
           const prevTier = i > 0 ? ordered[i - 1].audit?.tier ?? null : null;
@@ -376,9 +442,6 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
                 <span className="num strong">
                   {r.value_held_by_others_usd != null ? money(r.value_held_by_others_usd) : <span className="na">—</span>}
                 </span>
-                <span className="num hide-md">
-                  {ratio != null ? formatRatio(ratio, r.stake_usd?.upper_bound) : <span className="na">—</span>}
-                </span>
                 <span className="num hide-sm">
                   {c ? (
                     <>
@@ -400,6 +463,20 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
                       <span title="Company-reported global average pay (median not disclosed)">~{money(c.average_pay_usd.value)} avg</span>
                     ) : (
                       <span className="na">not disclosed</span>
+                    )
+                  ) : (
+                    <span className="na">—</span>
+                  )}
+                </span>
+                <span className="num hide-md">
+                  {c ? (
+                    c.gdp_contribution_usd ? (
+                      <span className="pay-cell">
+                        <span>{money(c.gdp_contribution_usd.value)}</span>
+                        <span className="pay-mult">{c.gdp_contribution_usd.method === "floor" ? "floor" : "reported"}</span>
+                      </span>
+                    ) : (
+                      <span className="na">n/a</span>
                     )
                   ) : (
                     <span className="na">—</span>

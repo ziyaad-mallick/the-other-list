@@ -49,7 +49,6 @@ export default function MainPage({ initialOpen }: { initialOpen?: string }) {
   const hPct = (anatomy.heirsAndHired / anatomy.total) * 100;
   const oPct = (anatomy.opaque / anatomy.total) * 100;
   const pctW = (w: number) => `${Math.round((w / anatomy.totalWealth) * 100)}%`;
-  const ratioAll = (t.others / t.kept).toFixed(1);
   const jobsPctUs = ((t.jobs / context.us_median_wage.workers) * 100).toFixed(1);
   const taxPctUs = Math.round((t.taxes / context.us_corp_tax_fy2025.value) * 100);
 
@@ -84,7 +83,7 @@ export default function MainPage({ initialOpen }: { initialOpen?: string }) {
         <div className="thesis" aria-label="Headline totals over ranked Top-100 builders">
           <div className="stat big-stat">
             <b>{money(t.others)}</b>
-            <span>held by others (~${ratioAll} per $1 kept; top 1% hold 50.9% of US stock)</span>
+            <span>held by outside shareholders (top 1% hold 50.9% of US stock)</span>
           </div>
           <div className="stat">
             <b>{Math.round(t.keptPct)}%</b>
@@ -171,12 +170,12 @@ export default function MainPage({ initialOpen }: { initialOpen?: string }) {
         <h2>Method</h2>
         <ul>
           <li><b>Scope:</b> Forbes Real-Time Top 100 as of {meta.forbes_as_of}, plus six hand-picked mid-cap founders (labelled <i>Featured</i>, outside Top-100 totals).</li>
-          <li><b>Value held by others</b> = market cap − the person&apos;s stake. <b>Per $1 kept</b> = value held by others ÷ stake.</li>
+          <li><b>Value held by others</b> = market cap − the person&apos;s stake.</li>
           <li><b>Stakes</b> come from the latest SEC proxy, Form 4, 20-F, or European annual report where available, and from conservative Forbes / Yahoo Finance estimates for non-SEC or retired founders (marked ~ or ≤). For Up-C companies (Interactive Brokers, Blackstone), market cap includes both public shares and exchangeable partnership/LLC units.</li>
           <li><b>No credit splitting.</b> Co-founders each show their whole company, so rows don&apos;t add up. The number is the company&apos;s, not a claim that one person built it alone.</li>
           <li><b>Ranked vs. 5-tier audit:</b> The {anatomy.builders} Top-100 founders, co-founders, acquisition-builders, and major operating scalers (like Mukesh Ambani) of a standalone public company are ranked purely by public-equity value held by others. The remaining {anatomy.heirsAndHired + anatomy.opaque} (retired executives, private builders, philanthropic redistributors, heirs, hedge funds, crypto issuers, and post-Soviet commodity fortunes) are ranked separately across 5 transparent tiers by origin of wealth, real-world jobs/taxes/GDP footprint, and verified welfare/philanthropy spending.</li>
           <li><b>Jobs, pay &amp; benchmarks:</b> Headcount is from the latest annual filing or profile; median pay is from US Item 402(u) pay-ratio disclosures, shown next to the BLS May 2025 US all-workers median of ${context.us_median_wage.value.toLocaleString("en-US")} (<A href={context.us_median_wage.src.url}>${context.us_median_wage.hourly}/hr × 2,080h</A> across {(context.us_median_wage.workers / 1e6).toFixed(1)}M workers). Global cash taxes are compared against <A href={context.us_corp_tax_fy2025.src.url}>CBO&apos;s FY2025 US federal corporate tax total ($452B)</A> only as a sense of scale — company totals include non-US taxes too.</li>
-          <li><b>GDP contribution (in each drawer)</b> = EBITDA + payroll. Where companies don&apos;t disclose total payroll, payroll is jobs × median pay, a strict floor (e.g. Meta reports <A href={meta_.payroll_usd!.src.url}>{`$${(meta_.payroll_usd!.value / 1e9).toFixed(1)}B`}</A> in employee compensation vs. a ${(metaFloor / 1e9).toFixed(1)}B floor). Financial holdings (Berkshire, Blackstone, Interactive Brokers, SoftBank) omit EBITDA.</li>
+          <li><b>GDP contribution</b> = EBITDA + payroll. Where companies don&apos;t disclose total payroll, payroll is jobs × median pay, a strict floor (e.g. Meta reports <A href={meta_.payroll_usd!.src.url}>{`$${(meta_.payroll_usd!.value / 1e9).toFixed(1)}B`}</A> in employee compensation vs. a ${(metaFloor / 1e9).toFixed(1)}B floor). Financial holdings (Berkshire, Blackstone, Interactive Brokers, SoftBank) omit EBITDA.</li>
           <li>Every number links to its source. Pipeline, data and tests are on <A href={REPO}>GitHub</A>.</li>
         </ul>
       </section>
