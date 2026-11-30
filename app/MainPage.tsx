@@ -77,7 +77,7 @@ export default function MainPage({ initialOpen }: { initialOpen?: string }) {
             {anatomy.heirsAndHired} heirs, ex-spouses, hired execs &amp; early exits and {anatomy.opaque} private, hedge-fund, crypto &amp; opaque fortunes.
           </li>
           <li>
-            <b>Plain receipts, no glazing:</b> shows jobs, median pay vs. a typical American worker, taxes, and everyday products alongside the strongest case against.
+            <b>Clear metrics:</b> judged on wealth created, GDP contribution, employee pay, taxes, and everyday value — alongside the strongest case against.
           </li>
         </ul>
 
@@ -98,35 +98,6 @@ export default function MainPage({ initialOpen }: { initialOpen?: string }) {
             <b>{money(t.taxes)}</b>
             <span>global cash taxes/yr (~{taxPctUs}% of FY25 US federal corp. tax) · {money(t.capexAndRd)} CapEx &amp; R&amp;D</span>
           </div>
-        </div>
-
-        <div className="context-strip">
-          <div className="anatomy" aria-label="Anatomy of the Forbes Top 100">
-            <div className="anatomy-head">
-              <span>Anatomy of the Forbes Top 100 ({money(anatomy.totalWealth)} net worth)</span>
-              <span className="anatomy-sub">Only {anatomy.builders} of 100 are ranked public builders</span>
-            </div>
-            <div
-              className="anatomy-bar"
-              role="img"
-              aria-label={`${anatomy.builders} public builders, ${anatomy.heirsAndHired} heirs, hired or early exit, ${anatomy.opaque} private, finance or opaque`}
-            >
-              <span className="ab-build" style={{ width: `${bPct}%` }} />
-              <span className="ab-heir" style={{ width: `${hPct}%` }} />
-              <span className="ab-opaque" style={{ width: `${oPct}%` }} />
-            </div>
-            <div className="anatomy-legend">
-              <span><i className="ab-build" /><b>{anatomy.builders}</b> Builders ({pctW(anatomy.buildersWealth)})</span>
-              <span><i className="ab-heir" /><b>{anatomy.heirsAndHired}</b> Heirs, hired &amp; early exit ({pctW(anatomy.heirsWealth)})</span>
-              <span><i className="ab-opaque" /><b>{anatomy.opaque}</b> Private, funds &amp; crypto ({pctW(anatomy.opaqueWealth)})</span>
-            </div>
-          </div>
-
-          <Portfolio401k
-            rankedWeightPct={rankedSp500Weight}
-            allTop100WeightPct={allTop100Sp500Weight}
-            sp500Count={top100Sp500Count}
-          />
         </div>
       </header>
 
@@ -209,6 +180,36 @@ export default function MainPage({ initialOpen }: { initialOpen?: string }) {
           <li>Every number links to its source. Pipeline, data and tests are on <A href={REPO}>GitHub</A>.</li>
         </ul>
       </section>
+
+      <div className="context-strip">
+        <div className="anatomy" aria-label="Anatomy of the Forbes Top 100">
+          <div className="anatomy-head">
+            <span>Anatomy of the Forbes Top 100 ({money(anatomy.totalWealth)} net worth)</span>
+            <span className="anatomy-sub">Only {anatomy.builders} of 100 are ranked public builders</span>
+          </div>
+          <div
+            className="anatomy-bar"
+            role="img"
+            aria-label={`${anatomy.builders} public builders, ${anatomy.heirsAndHired} heirs, hired or early exit, ${anatomy.opaque} private, finance or opaque`}
+          >
+            <span className="ab-build" style={{ width: `${bPct}%` }} />
+            <span className="ab-heir" style={{ width: `${hPct}%` }} />
+            <span className="ab-opaque" style={{ width: `${oPct}%` }} />
+          </div>
+          <div className="anatomy-legend">
+            <span><i className="ab-build" /><b>{anatomy.builders}</b> Builders ({pctW(anatomy.buildersWealth)})</span>
+            <span><i className="ab-heir" /><b>{anatomy.heirsAndHired}</b> Heirs, hired &amp; early exit ({pctW(anatomy.heirsWealth)})</span>
+            <span><i className="ab-opaque" /><b>{anatomy.opaque}</b> Private, funds &amp; crypto ({pctW(anatomy.opaqueWealth)})</span>
+          </div>
+        </div>
+
+        <Portfolio401k
+          rankedWeightPct={rankedSp500Weight}
+          allTop100WeightPct={allTop100Sp500Weight}
+          sp500Count={top100Sp500Count}
+        />
+      </div>
+
       <footer>Forbes net worths are Forbes&apos;s real-time figures as of {meta.forbes_as_of}. Not investment advice.</footer>
     </main>
   );
