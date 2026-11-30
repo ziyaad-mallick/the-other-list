@@ -7,6 +7,7 @@ export type Ranked = {
   forbesRank: number;
   heldByOthers: number | null;
   hasCompany?: boolean;
+  auditRank?: number | null;
 };
 
 export const shareKeptPct = (stake: number, marketCap: number) =>
@@ -49,14 +50,15 @@ export const sp500CombinedWeight = (
 export const forbesOrder = <T extends Ranked>(people: T[]) =>
   [...people].sort((a, b) => a.forbesRank - b.forbesRank || a.id.localeCompare(b.id));
 
-/** Value order: ranked builders by value held by others, then unranked public-company rows, then opaque/private rows. */
+/** Value order: ranked builders by value held by others, then the 63 unranked Top-100 ordered by 5-tier contribution audit. */
 export const valueOrder = <T extends Ranked>(people: T[]) => {
   const ranked = people
     .filter((p) => p.ranked)
     .sort((a, b) => (b.heldByOthers ?? 0) - (a.heldByOthers ?? 0) || a.forbesRank - b.forbesRank);
-  const unrankedPublic = forbesOrder(people.filter((p) => !p.ranked && (p.hasCompany ?? p.heldByOthers != null)));
-  const opaque = forbesOrder(people.filter((p) => !p.ranked && !(p.hasCompany ?? p.heldByOthers != null)));
-  return [...ranked, ...unrankedPublic, ...opaque];
+  const unranked = people
+    .filter((p) => !p.ranked)
+    .sort((a, b) => (a.auditRank ?? 9999) - (b.auditRank ?? 9999) || a.forbesRank - b.forbesRank);
+  return [...ranked, ...unranked];
 };
 
 /** Places moved between the two views within this list. Positive = moves up. Null for unranked rows. */

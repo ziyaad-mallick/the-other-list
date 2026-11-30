@@ -89,14 +89,32 @@ def test_top_100_and_featured_complete():
     assert cats == {"builder", "heir_or_hired", "opaque"}
     for p in PEOPLE:
         assert p["role"] in {
-            "founder", "cofounder", "acquirer",
+            "founder", "cofounder", "acquirer", "scaled",
             "heir", "hired", "spouse", "early_exit",
             "private", "private_heir", "hedge_fund", "crypto", "sanctioned", "conglomerate",
         }
-        assert p["ranked"] == (p["role"] in {"founder", "cofounder", "acquirer"})
+        assert p["ranked"] == (p["role"] in {"founder", "cofounder", "acquirer", "scaled"})
         assert ("value_rank" in p) == p["ranked"]
     ranked = [p for p in PEOPLE if p["ranked"]]
     assert sorted(p["value_rank"] for p in ranked) == list(range(1, len(ranked) + 1))
+
+
+def test_unranked_audit_complete():
+    unranked = [p for p in PEOPLE if not p["ranked"]]
+    assert len(unranked) == 63
+    tiers_seen = []
+    ranks = []
+    for p in unranked:
+        a = p.get("audit")
+        assert a is not None, f"{p['id']} missing audit"
+        assert a["tier"] in {1, 2, 3, 4, 5}, p["id"]
+        assert a["tag"] and a["origin"] and a["footprint"] and a["welfare"], p["id"]
+        assert cited(a), f"{p['id']}.audit lacks valid url/as_of/human label"
+        tiers_seen.append((a["rank"], a["tier"]))
+        ranks.append(a["rank"])
+    assert sorted(ranks) == list(range(1, 64))
+    tiers_sorted = [t for _, t in sorted(tiers_seen)]
+    assert tiers_sorted == sorted(tiers_sorted), "audit ranks must be monotonic across tiers 1..5"
 
 
 def test_opaque_rows_have_reason():

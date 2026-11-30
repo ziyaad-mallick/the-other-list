@@ -11,6 +11,7 @@ const rows = people.map((p) => ({
   forbesRank: p.forbes.rank,
   heldByOthers: p.value_held_by_others_usd,
   hasCompany: p.company != null,
+  auditRank: p.audit?.rank ?? null,
 }));
 
 describe("parity with the Python pipeline", () => {
@@ -48,9 +49,16 @@ describe("Top-100 anatomy and rank deltas", () => {
     );
     expect(a.total).toBe(100);
     expect(a.builders + a.heirsAndHired + a.opaque).toBe(100);
-    expect(a.builders).toBe(36);
-    expect(a.heirsAndHired).toBe(34);
+    expect(a.builders).toBe(37);
+    expect(a.heirsAndHired).toBe(33);
     expect(a.opaque).toBe(30);
+  });
+  it("valueOrder puts Tier-1 unranked builders before Tier-5 resource fortunes", () => {
+    const ordered = m.valueOrder(rows);
+    const idxTier1 = ordered.findIndex((r) => r.id === "michael-bloomberg");
+    const idxTier5 = ordered.findIndex((r) => r.id === "suleiman-kerimov");
+    expect(idxTier1).toBeGreaterThan(-1);
+    expect(idxTier5).toBeGreaterThan(idxTier1);
   });
   it("dedupeByCompany collapses shared companies like Walmart", () => {
     const { unique, counts } = m.dedupeByCompany(people);
@@ -93,8 +101,8 @@ describe("headline totals", () => {
     }),
   );
   it("counts each Top-100 builder company once (Alphabet has 2 ranked co-founders)", () => {
-    expect(t.people).toBe(36);
-    expect(t.companies).toBe(35);
+    expect(t.people).toBe(37);
+    expect(t.companies).toBe(36);
     expect(t.taxes).toBeGreaterThan(1e11);
     expect(t.capexAndRd).toBeGreaterThan(4e11);
   });

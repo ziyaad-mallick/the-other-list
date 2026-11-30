@@ -13,6 +13,17 @@ export type Src = {
 };
 export type Num = { value: number; src: Src } | null;
 
+export type Audit = {
+  tier: number;
+  tier_label: string;
+  rank: number;
+  tag: string;
+  origin: string;
+  footprint: string;
+  welfare: string;
+  src: Src;
+};
+
 export type Person = {
   id: string;
   name: string;
@@ -42,6 +53,7 @@ export type Person = {
   shares_company_with: string[];
   value_rank?: number;
   forbes_order: number;
+  audit?: Audit | null;
 };
 
 export type Company = {
@@ -82,6 +94,7 @@ export const ROLE: Record<string, string> = {
   founder: "Founder",
   cofounder: "Co-founder",
   acquirer: "Built by acquisition",
+  scaled: "Inherited & scaled",
   heir: "Heir",
   hired: "Hired CEO",
   spouse: "Divorce settlement",
@@ -92,6 +105,14 @@ export const ROLE: Record<string, string> = {
   crypto: "Crypto / private",
   sanctioned: "Sanctioned / restricted",
   conglomerate: "Multi-entity group",
+};
+
+export const AUDIT_TIERS: Record<number, { title: string; sub: string }> = {
+  1: { title: "Tier 1 · Private & operator builders", sub: "Built or scaled major real-economy firms, vaccines, AI labs, shipping, or retail employers (outside standalone public-equity math)." },
+  2: { title: "Tier 2 · Major philanthropic redistribution", sub: "Non-founders deploying billions directly into frontline nonprofits, health, and basic science." },
+  3: { title: "Tier 3 · Public & private heirs (incl. early exit)", sub: "Inherited or early-exit fortunes ordered by operating footprint, taxes paid, and documented giving." },
+  4: { title: "Tier 4 · Hedge funds, trading & crypto", sub: "Financial trading and crypto fortunes ordered by documented philanthropy and governance." },
+  5: { title: "Tier 5 · Sanctioned / post-Soviet resource fortunes", sub: "1990s state-privatisation commodity fortunes with Western sanctions or restricted disclosures." },
 };
 
 export const WHAT_THEY_MAKE: Record<string, string> = {

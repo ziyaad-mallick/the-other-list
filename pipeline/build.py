@@ -7,6 +7,7 @@ import json
 from common import DATA, write_json
 from curated import COMPANY, ITX_PEOPLE, STAKES
 from universe import COMPANIES, PEOPLE, RANKED_ROLES
+from unranked_audit import AUDIT
 
 CASH_FLOW = ("stock_based_comp", "capex", "dividends_paid")  # stored as positive magnitudes
 FILER_LABEL = {"10-K": "annual report (10-K)", "20-F": "annual report (20-F)", "DEF 14A": "proxy statement (DEF 14A)"}
@@ -286,6 +287,7 @@ def build_people(companies, sec, forbes, market):
                 "share_kept_pct": None,
                 "value_held_by_others_usd": None,
                 "shares_company_with": [],
+                "audit": AUDIT.get(p["id"]),
             })
             continue
 
@@ -345,6 +347,7 @@ def build_people(companies, sec, forbes, market):
             },
             "share_kept_pct": kept,
             "value_held_by_others_usd": max(0.0, mcap - stake),
+            "audit": None if p["role"] in RANKED_ROLES else AUDIT.get(p["id"]),
         })
 
     for p in people:

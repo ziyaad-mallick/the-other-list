@@ -40,6 +40,7 @@
     },
     "share_kept_pct": 19.823692217544313,
     "value_held_by_others_usd": 1131773264000.0,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 8,
     "forbes_order": 1
@@ -85,6 +86,7 @@
     },
     "share_kept_pct": 8.171903225446453,
     "value_held_by_others_usd": 2523284264841.078,
+    "audit": null,
     "shares_company_with": [
       "mackenzie-scott"
     ],
@@ -134,6 +136,7 @@
     },
     "share_kept_pct": 6.309961135181213,
     "value_held_by_others_usd": 3167058850403.5293,
+    "audit": null,
     "shares_company_with": [
       "sergey-brin",
       "eric-schmidt"
@@ -182,6 +185,7 @@
     },
     "share_kept_pct": 13.397144130980818,
     "value_held_by_others_usd": 1392377814237.4614,
+    "audit": null,
     "shares_company_with": [
       "eduardo-saverin"
     ],
@@ -231,6 +235,7 @@
     },
     "share_kept_pct": 5.817373662440262,
     "value_held_by_others_usd": 3183710071110.0664,
+    "audit": null,
     "shares_company_with": [
       "larry-page",
       "eric-schmidt"
@@ -279,6 +284,7 @@
     },
     "share_kept_pct": 41.78505212422997,
     "value_held_by_others_usd": 117318956651.75919,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 18,
     "forbes_order": 6
@@ -325,6 +331,7 @@
     },
     "share_kept_pct": 12.883597750728457,
     "value_held_by_others_usd": 1074928833174.7848,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 9,
     "forbes_order": 7
@@ -370,6 +377,20 @@
     },
     "share_kept_pct": 44.31951492006385,
     "value_held_by_others_usd": 588108238997.0205,
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 25,
+      "tag": "$100M+ conservation · 2.1M Walmart jobs",
+      "origin": "Eldest son of Walmart founder Sam Walton and former Walmart chairman (1992–2015).",
+      "footprint": "Anchored by the Walton family's ~44.3% Walmart holding (2.1M employees) and majority ownership of the NFL's Denver Broncos.",
+      "welfare": "Directs the Rob & Melani Walton Foundation ($100M+ annual conservation/ocean grants) alongside the Walton Family Foundation ($6B+ cumulative).",
+      "src": {
+        "label": "Walton Family Foundation",
+        "url": "https://www.waltonfamilyfoundation.org/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [
       "jim-walton",
       "alice-walton",
@@ -417,6 +438,20 @@
     },
     "share_kept_pct": 4.0,
     "value_held_by_others_usd": 3513600029067.931,
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 3,
+      "tag": "$7.4B+ lifetime giving · USAFacts",
+      "origin": "Joined Microsoft in 1980 as employee #30 and served as CEO (2000–2014), retaining ~4% of the company.",
+      "footprint": "Tripled Microsoft revenue (~$25B to ~$78B) as CEO; owns the LA Clippers ($2B) and privately financed the Intuit Dome.",
+      "welfare": "With wife Connie, has given $7.4B+ via Ballmer Group (economic mobility, early childhood, behavioral health) and founded non-partisan USAFacts.",
+      "src": {
+        "label": "Forbes profile, Steve Ballmer",
+        "url": "https://www.forbes.com/profile/steve-ballmer/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [
       "bill-gates",
       "melinda-french-gates"
@@ -464,6 +499,20 @@
     },
     "share_kept_pct": 44.31951492006385,
     "value_held_by_others_usd": 588108238997.0205,
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 26,
+      "tag": "Arvest Bank 6k staff · Town Branch",
+      "origin": "Youngest son of Walmart founder Sam Walton, inheriting a major portion of the family's ~44.3% Walmart stake.",
+      "footprint": "Chairs private Arvest Bank Group (~$26B–$28B assets, 6,000+ regional employees) alongside his stake in 2.1M-worker Walmart.",
+      "welfare": "Runs Town Branch Foundation (~$566M assets, ~$38M–$43M/yr grants) alongside the joint Walton Family Foundation ($500M+/yr).",
+      "src": {
+        "label": "Walton Family Foundation",
+        "url": "https://www.waltonfamilyfoundation.org/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [
       "rob-walton",
       "alice-walton",
@@ -511,8 +560,9 @@
     },
     "share_kept_pct": 59.294000000000004,
     "value_held_by_others_usd": 81173869126.87498,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 25,
+    "value_rank": 26,
     "forbes_order": 11
   },
   {
@@ -556,6 +606,7 @@
     },
     "share_kept_pct": 37.15470329193229,
     "value_held_by_others_usd": 209903325195.89154,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 13,
     "forbes_order": 12
@@ -601,6 +652,20 @@
     },
     "share_kept_pct": 44.31951492006385,
     "value_held_by_others_usd": 588108238997.0205,
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 24,
+      "tag": "$5.3B foundation + $700M health pledge",
+      "origin": "Daughter of Walmart founder Sam Walton, inheriting a portion of the Walton family's ~44.3% Walmart stake.",
+      "footprint": "Anchored by Walmart equity (2.1M jobs) while founding Crystal Bridges Museum and the Alice L. Walton School of Medicine in Arkansas.",
+      "welfare": "Alice L. Walton Foundation holds ~$5.3B in assets, joined a 30-year $700M health-care affiliation, and gave $120M to Univ. of Arkansas.",
+      "src": {
+        "label": "Crystal Bridges Museum",
+        "url": "https://crystalbridges.org/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [
       "rob-walton",
       "jim-walton",
@@ -650,6 +715,7 @@
     },
     "share_kept_pct": 3.3607535511657765,
     "value_held_by_others_usd": 3511756338817.214,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 2,
     "forbes_order": 14
@@ -693,8 +759,9 @@
     },
     "share_kept_pct": 70.5,
     "value_held_by_others_usd": 21828394663.90133,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 39,
+    "value_rank": 40,
     "forbes_order": 15
   },
   {
@@ -736,6 +803,7 @@
     },
     "share_kept_pct": 1.0,
     "value_held_by_others_usd": 3623400029976.3037,
+    "audit": null,
     "shares_company_with": [
       "steve-ballmer",
       "melinda-french-gates"
@@ -783,6 +851,7 @@
     },
     "share_kept_pct": 49.77,
     "value_held_by_others_usd": 107872859143.14536,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 21,
     "forbes_order": 17
@@ -813,6 +882,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 4,
+      "tier_label": "Hedge funds, trading & crypto",
+      "rank": 53,
+      "tag": "Binance founder · post-AML prison plea",
+      "origin": "Founded crypto exchange Binance in 2017 (~90% stake); stepped down as CEO and served 4 months in US prison in 2024 over AML violations.",
+      "footprint": "Binance commands ~38% of global crypto trading volume across 300M+ registered users.",
+      "welfare": "Pledged 90%–99% of his wealth, launched free education platform Giggle Academy ($11M+ community fund), and backed Binance Charity relief.",
+      "src": {
+        "label": "Forbes profile, Changpeng Zhao",
+        "url": "https://www.forbes.com/profile/changpeng-zhao/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 18
   },
   {
@@ -855,6 +938,20 @@
     },
     "share_kept_pct": 34.79,
     "value_held_by_others_usd": 168496073092.06592,
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 28,
+      "tag": "~€50M/yr science grants · 97k jobs",
+      "origin": "Granddaughter of L'Oréal founder Eugène Schueller, inheriting the family's ~34.8% controlling L'Oréal stake.",
+      "footprint": "Serves on the board of L'Oréal (97,583 global employees, €44B+ sales, €2.39B cash taxes paid).",
+      "welfare": "Chairs Fondation Bettencourt Schueller (~€900M endowment, ~€50M/yr in life-science and arts grants) plus a €200M family/L'Oréal Notre-Dame pledge.",
+      "src": {
+        "label": "Fondation Bettencourt Schueller",
+        "url": "https://www.fondationbs.org/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [],
     "forbes_order": 19
   },
@@ -862,14 +959,14 @@
     "id": "mukesh-ambani",
     "name": "Mukesh Ambani",
     "company": "RELIANCE.NS",
-    "role": "heir",
-    "category": "heir_or_hired",
+    "role": "scaled",
+    "category": "builder",
     "in_top_100": true,
     "country": "India",
-    "ranked": false,
+    "ranked": true,
     "featured": false,
-    "badge": null,
-    "note": "Inherited Reliance Industries after founder Dhirubhai Ambani's death and 2002–05 group split, later scaling Jio and Reliance Retail.",
+    "badge": "Inherited & scaled",
+    "note": "Inherited half of Reliance from founder Dhirubhai Ambani in the 2002–05 split, then personally built Jio (480M+ mobile users) and Reliance Retail (~420k staff, $203B cap).",
     "reason": null,
     "forbes": {
       "rank": 20,
@@ -897,7 +994,9 @@
     },
     "share_kept_pct": 47.54374457156865,
     "value_held_by_others_usd": 106357646153.09564,
+    "audit": null,
     "shares_company_with": [],
+    "value_rank": 22,
     "forbes_order": 20
   },
   {
@@ -926,6 +1025,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 1,
+      "tag": "$25.4B+ given · Forbes score 5/5",
+      "origin": "Co-founded financial data and media company Bloomberg LP in 1981 after leaving Salomon Brothers.",
+      "footprint": "Bloomberg LP generates ~$15B in estimated annual revenue and employs ~20,000–26,000 people worldwide.",
+      "welfare": "Forbes reports $25.4B+ in lifetime giving via Bloomberg Philanthropies (public health, climate, education, arts), with his stake pledged to the foundation.",
+      "src": {
+        "label": "Forbes profile, Michael Bloomberg",
+        "url": "https://www.forbes.com/profile/michael-bloomberg/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 21
   },
   {
@@ -969,8 +1082,9 @@
     },
     "share_kept_pct": 67.89504275921746,
     "value_held_by_others_usd": 42605130953.392,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 31,
+    "value_rank": 32,
     "forbes_order": 22
   },
   {
@@ -999,6 +1113,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 4,
+      "tier_label": "Hedge funds, trading & crypto",
+      "rank": 55,
+      "tag": "Tether CFO (~45%) · minimal disclosure",
+      "origin": "Joined Bitfinex in 2012 and co-founded stablecoin issuer Tether in 2014, holding the largest stake (~45%).",
+      "footprint": "Tether holds >60% of the global stablecoin market ($184B+ reserves) with multi-billion-dollar annual Treasury yield profits.",
+      "welfare": "Maintains a reclusive profile with no disclosed personal charitable foundation or verified individual philanthropic track record.",
+      "src": {
+        "label": "Forbes profile, Giancarlo Devasini",
+        "url": "https://www.forbes.com/profile/giancarlo-devasini/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 23
   },
   {
@@ -1027,6 +1155,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 32,
+      "tag": "$75M NYU Langone gift · Koch 42%",
+      "origin": "Inherited a 42% stake in private conglomerate Koch, Inc. with her children after husband David Koch died in 2019.",
+      "footprint": "Board member of Koch, Inc. ($125B+ private revenue, ~120,000 employees across manufacturing, refining, and software).",
+      "welfare": "Leads the Julia Koch Family Foundation (~$22.6M/yr grants), including a $75M 2024 gift to NYU Langone Health and grants to Mount Sinai and Stanford.",
+      "src": {
+        "label": "Forbes profile, Julia Koch",
+        "url": "https://www.forbes.com/profile/julia-koch/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 24
   },
   {
@@ -1055,6 +1197,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 6,
+      "tag": "$200B ByteDance revenue · 150k+ staff",
+      "origin": "Co-founded ByteDance in 2012, scaling Toutiao, Douyin, and TikTok into a global private tech giant.",
+      "footprint": "ByteDance posts roughly $200B in annual revenue and employs 150,000+ people across nearly 120 cities.",
+      "welfare": "Disclosed gifts include 500M yuan (~$77M) for his hometown Fangmei education fund, 100M yuan to Nankai University, and $10M for COVID-19 research.",
+      "src": {
+        "label": "Forbes profile, Zhang Yiming",
+        "url": "https://www.forbes.com/profile/zhang-yiming/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 25
   },
   {
@@ -1083,6 +1239,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 16,
+      "tag": "India ports & power · ₹60k Cr pledge",
+      "origin": "Started a commodities trading firm in 1988 and built Adani Group across Indian ports, airports, power, and cement.",
+      "footprint": "Adani Group posts ~$30B–$35B in combined revenue across 10+ listed subsidiaries with ~36,000–43,000 direct employees.",
+      "welfare": "Runs Adani Foundation CSR schools and hospitals and pledged ₹60,000 crore (~$7.2B+) over 10 years in 2022; actual cumulative spend undisclosed.",
+      "src": {
+        "label": "Forbes profile, Gautam Adani",
+        "url": "https://www.forbes.com/profile/gautam-adani-1/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 26
   },
   {
@@ -1111,6 +1281,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 4,
+      "tier_label": "Hedge funds, trading & crypto",
+      "rank": 52,
+      "tag": "SIG prop trading · $60M+ school choice",
+      "origin": "Co-founded proprietary trading and options market-maker Susquehanna International Group (SIG) in 1987; early ByteDance investor.",
+      "footprint": "SIG employs 3,000+ people globally trading options, ETFs, and equities purely with partners' capital.",
+      "welfare": "Prolific conservative political megadonor; launched the Yass Prize, putting $60M+ into 225+ charter and microschool organizations.",
+      "src": {
+        "label": "Forbes profile, Jeff Yass",
+        "url": "https://www.forbes.com/profile/jeff-yass/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 27
   },
   {
@@ -1139,6 +1323,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 11,
+      "tag": "$125B conglomerate · $5B+ granted",
+      "origin": "Took over his father's oil engineering firm in 1967 and built private conglomerate Koch, Inc.",
+      "footprint": "Koch, Inc. generates ~$125B in annual revenue and employs ~120,000–130,000 people across refining, chemicals, paper, and software.",
+      "welfare": "Granted $5B+ through the Charles Koch Foundation and Stand Together network (universities, criminal justice, free-market policy).",
+      "src": {
+        "label": "Forbes profile, Charles Koch",
+        "url": "https://www.forbes.com/profile/charles-koch/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 28
   },
   {
@@ -1180,8 +1378,9 @@
     },
     "share_kept_pct": 37.379,
     "value_held_by_others_usd": 102156076610.33234,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 22,
+    "value_rank": 23,
     "forbes_order": 29
   },
   {
@@ -1223,8 +1422,9 @@
     },
     "share_kept_pct": 64.421,
     "value_held_by_others_usd": 23683218580.73488,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 36,
+    "value_rank": 37,
     "forbes_order": 30
   },
   {
@@ -1253,6 +1453,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 5,
+      "tag": "$200B+ retail · 500k+ Lidl/Kaufland staff",
+      "origin": "Expanded his family's wholesale business by launching discount grocer Lidl in 1973 alongside Kaufland under Schwarz Group.",
+      "footprint": "Schwarz Group generates $200B+ (€185B+) in annual retail revenue and employs ~500,000–600,000+ workers globally.",
+      "welfare": "Group equity sits under the non-profit Dieter Schwarz Foundation, funding AI & university campuses in Heilbronn, TUM, ETH Zurich, and Oxford.",
+      "src": {
+        "label": "Forbes profile, Dieter Schwarz",
+        "url": "https://www.forbes.com/profile/dieter-schwarz/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 31
   },
   {
@@ -1281,6 +1495,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 13,
+      "tag": "High-Flyer quant to open DeepSeek AI",
+      "origin": "Co-founded quant hedge fund High-Flyer in 2015 and used its compute clusters to launch DeepSeek in 2023.",
+      "footprint": "DeepSeek's lean Hangzhou research team built open-weight models (DeepSeek-R1) that sharply drove down global AI inference prices.",
+      "welfare": "No disclosed personal charitable foundation; public contribution sits in releasing open-weight AI models and Zhejiang University ties.",
+      "src": {
+        "label": "Forbes profile, Liang Wenfeng",
+        "url": "https://www.forbes.com/profile/liang-wenfeng/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 32
   },
   {
@@ -1309,6 +1537,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 4,
+      "tier_label": "Hedge funds, trading & crypto",
+      "rank": 48,
+      "tag": "Citadel hedge fund · $5.7B+ given",
+      "origin": "Founded hedge fund Citadel in 1990 from his Harvard dorm and built market-maker Citadel Securities.",
+      "footprint": "Citadel manages ~$70B–$77B with ~3,300 staff; Citadel Securities handles a major share of US retail options/equity order flow.",
+      "welfare": "Donated $5.7B+ cumulatively via Griffin Catalyst across education, science, medicine, and civic institutions.",
+      "src": {
+        "label": "Forbes profile, Ken Griffin",
+        "url": "https://www.forbes.com/profile/ken-griffin/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 33
   },
   {
@@ -1350,6 +1592,20 @@
     },
     "share_kept_pct": 65.409,
     "value_held_by_others_usd": 28017127413.11763,
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 39,
+      "tag": "32k Grupo México mining/rail jobs",
+      "origin": "Inherited and expanded leadership of Grupo México (founded by father Jorge Larrea), taking over in 1994.",
+      "footprint": "Chairs Grupo México (~32,480 workers, $18.2B revenue, $2.77B taxes) across copper mining and Ferromex rail, alongside Sonora spill disputes.",
+      "welfare": "Personal philanthropy is undisclosed; corporate Fundación Grupo México spends ~$2.6M–$9M/yr on the Dr. Vagón mobile medical train.",
+      "src": {
+        "label": "Fundación Grupo México",
+        "url": "https://www.fundaciongrupomexico.org/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [],
     "forbes_order": 34
   },
@@ -1379,6 +1635,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 9,
+      "tag": "650k bpd refinery · $1.25B foundation",
+      "origin": "Began trading commodities in Nigeria in the late 1970s before building West Africa's largest industrial conglomerate.",
+      "footprint": "Dangote Group employs tens of thousands across Africa and operates Africa's largest cement business plus a $20B, 650,000 bpd oil refinery.",
+      "welfare": "Endowed the Aliko Dangote Foundation with $1.25B in 2014—sub-Saharan Africa's largest private foundation—plus nutrition and polio grants.",
+      "src": {
+        "label": "Forbes profile, Aliko Dangote",
+        "url": "https://www.forbes.com/profile/aliko-dangote/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 35
   },
   {
@@ -1422,6 +1692,20 @@
     },
     "share_kept_pct": 44.31951492006385,
     "value_held_by_others_usd": 588108238997.0205,
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 27,
+      "tag": "$15B pledged to Builders Vision",
+      "origin": "Grandson of Walmart founder Sam Walton, inheriting his father John T. Walton's Walmart and First Solar stake in 2005.",
+      "footprint": "Heads Chicago-based Builders Vision (~100 staff), deploying ~$3B+ in impact capital toward clean energy, oceans, and sustainable food.",
+      "welfare": "Pledged $15B of his personal fortune to Builders Vision, with nearly $700M in tracked historical philanthropic grants.",
+      "src": {
+        "label": "Builders Vision",
+        "url": "https://www.buildersvision.com/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [
       "rob-walton",
       "jim-walton",
@@ -1456,6 +1740,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 40,
+      "tag": "Mars 150k+ jobs · $10M+ arts/edu",
+      "origin": "Inherited an estimated one-third stake in private Mars, Inc. in 1999 after the death of father Forrest Mars Sr.",
+      "footprint": "Mars, Inc. posts $65B+ in annual net sales and employs ~150,000–170,000 people across confectionery (M&M's, Snickers) and pet care.",
+      "welfare": "Committed $10M to Bryn Mawr College and backs the Smithsonian, National Archives, and Kennedy Center alongside the Mars Foundation.",
+      "src": {
+        "label": "Forbes profile, Jacqueline Mars",
+        "url": "https://www.forbes.com/profile/jacqueline-mars/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 37
   },
   {
@@ -1484,6 +1782,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 41,
+      "tag": "Mars 150k+ jobs · $20M preservation",
+      "origin": "Inherited an estimated one-third stake in private Mars, Inc. alongside his siblings in 1999.",
+      "footprint": "Mars, Inc. generates $65B+ in annual net sales with ~150,000–170,000 global staff across snacks, food, and veterinary clinics.",
+      "welfare": "Donated $10M plus a $10M endowment pledge with wife Adrienne to Mount Vernon's Fred W. Smith National Library.",
+      "src": {
+        "label": "Forbes profile, John Mars",
+        "url": "https://www.forbes.com/profile/john-mars/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 38
   },
   {
@@ -1525,8 +1837,9 @@
     },
     "share_kept_pct": 30.481999999999992,
     "value_held_by_others_usd": 22172952638.553703,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 38,
+    "value_rank": 39,
     "forbes_order": 39
   },
   {
@@ -1568,6 +1881,20 @@
     },
     "share_kept_pct": 1.4057715515022118,
     "value_held_by_others_usd": 3332838021948.7305,
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 4,
+      "tag": "Scaled Google to $37.9B · $2.3B+ given",
+      "origin": "Built wealth from early Google equity while serving as CEO (2001–2011) and executive chairman of Google/Alphabet.",
+      "footprint": "Scaled Google from ~250–400 employees in 2001 to $37.9B revenue and ~32,500 staff by 2011, setting up Alphabet's $400B+ scale.",
+      "welfare": "With Wendy Schmidt, holds $2.3B+ in estimated lifetime giving across Schmidt Sciences, the Schmidt Family Foundation, and Schmidt Ocean Institute.",
+      "src": {
+        "label": "Forbes profile, Eric Schmidt",
+        "url": "https://www.forbes.com/profile/eric-schmidt/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [
       "larry-page",
       "sergey-brin"
@@ -1600,6 +1927,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 14,
+      "tag": "$20B+ confectionery · 50k+ staff",
+      "origin": "Expanded his family's Italian confectionery firm (Nutella, Kinder, Ferrero Rocher) globally via organic growth and M&A.",
+      "footprint": "Ferrero Group generates $20B+ (~€19.3B) in annual sales and employs 50,000+ people worldwide.",
+      "welfare": "Operates Fondazione Ferrero for retiree healthcare, scholarships, and culture; exact endowment and annual grant figures are undisclosed.",
+      "src": {
+        "label": "Forbes profile, Giovanni Ferrero",
+        "url": "https://www.forbes.com/profile/giovanni-ferrero/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 41
   },
   {
@@ -1628,6 +1969,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 7,
+      "tag": "World's #1 container line · 150k staff",
+      "origin": "Co-founded Mediterranean Shipping Company (MSC) in 1970 with one ship bought via a $200,000 loan.",
+      "footprint": "MSC operates the world's largest container fleet plus MSC Cruises and port terminals, employing ~150,000 staff across 150+ countries.",
+      "welfare": "Funds marine conservation, disaster relief, and Mercy Ships via the MSC Foundation (including $17M+ to UNICEF); lifetime totals undisclosed.",
+      "src": {
+        "label": "Forbes profile, Gianluigi Aponte",
+        "url": "https://www.forbes.com/profile/gianluigi-aponte/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 42
   },
   {
@@ -1656,6 +2011,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 8,
+      "tag": "MSC co-founder · 50% stake · 150k staff",
+      "origin": "Co-founded MSC in 1970 with husband Gianluigi using a $200,000 loan, retaining a 50% stake.",
+      "footprint": "Co-stewards MSC Group's container fleet, Medlog logistics, and MSC Cruises (~150,000 global staff).",
+      "welfare": "Helps govern the MSC Foundation ($17M+ UNICEF grants and Mercy Ships support); personal lifetime giving totals undisclosed.",
+      "src": {
+        "label": "Forbes profile, Rafaela Aponte-Diamant",
+        "url": "https://www.forbes.com/profile/rafaela-aponte-diamant/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 43
   },
   {
@@ -1699,6 +2068,7 @@
     },
     "share_kept_pct": 19.542777206143132,
     "value_held_by_others_usd": 116451033362.5073,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 19,
     "forbes_order": 44
@@ -1729,6 +2099,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 42,
+      "tag": "Red Bull 49% heir · 21.9k jobs",
+      "origin": "Inherited 49% of energy-drink giant Red Bull GmbH upon the October 2022 death of his father, co-founder Dietrich Mateschitz.",
+      "footprint": "Red Bull sells nearly 14B cans/yr (€11.4B+ revenue, ~21,900+ employees worldwide).",
+      "welfare": "Sits on the board of the Wings for Life spinal cord research charity (founded by his father; €40M+ raised cumulatively).",
+      "src": {
+        "label": "Forbes profile, Mark Mateschitz",
+        "url": "https://www.forbes.com/profile/mark-mateschitz/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 45
   },
   {
@@ -1757,6 +2141,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 29,
+      "tag": "Fidelity CEO · 80k staff · $20T AUA",
+      "origin": "Third-generation heir serving as CEO/chair of Fidelity Investments, founded by her grandfather Edward C. Johnson II in 1946.",
+      "footprint": "Runs Fidelity Investments (~80,000 staff, ~$20T customer assets administered, plus Fidelity Charitable's $18.3B DAF grants).",
+      "welfare": "Personal giving is largely private; corporate Fidelity Foundation grants ~$150M+ annually to education, nonprofits, and Boston arts.",
+      "src": {
+        "label": "Fidelity Foundation",
+        "url": "https://www.fidelityfoundation.org/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 46
   },
   {
@@ -1798,6 +2196,20 @@
     },
     "share_kept_pct": 63.845,
     "value_held_by_others_usd": 4527189066.105544,
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 36,
+      "tag": "Jindal Group · ₹350+ Cr annual CSR",
+      "origin": "Widow of O.P. Jindal, becoming Chairperson Emeritus of the O.P. Jindal Group after his death in 2005.",
+      "footprint": "Matriarch of a multi-company Indian steel, power, and mining empire (JSW Steel alone employs 28,000+ workers; JSPL employs 5,796+ direct).",
+      "welfare": "Personal USD giving undisclosed; group companies deploy statutory Indian CSR funds (₹200–₹350+ crore/yr at JSW) plus Hisar civic projects.",
+      "src": {
+        "label": "Forbes profile, Savitri Jindal",
+        "url": "https://www.forbes.com/profile/savitri-jindal/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [],
     "forbes_order": 47
   },
@@ -1842,8 +2254,9 @@
     },
     "share_kept_pct": 34.074764771353685,
     "value_held_by_others_usd": 68990017653.94653,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 28,
+    "value_rank": 29,
     "forbes_order": 48
   },
   {
@@ -1885,6 +2298,7 @@
     },
     "share_kept_pct": 9.698591542713578,
     "value_held_by_others_usd": 373052988853.4211,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 11,
     "forbes_order": 49
@@ -1928,8 +2342,9 @@
     },
     "share_kept_pct": 35.17399999999999,
     "value_held_by_others_usd": 68618843693.26745,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 29,
+    "value_rank": 30,
     "forbes_order": 50
   },
   {
@@ -1958,6 +2373,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 18,
+      "tag": "$3.1B+ financial software · 12k staff",
+      "origin": "Former bond trader who founded ION Group in 1998 and rolled up Dealogic, Fidessa, and Mergermarket via debt.",
+      "footprint": "ION Group generates $3.1B+ in estimated annual revenue and employs ~12,000 people providing trading and banking software.",
+      "welfare": "ION Foundation committed multi-million-dollar university grants (such as an $11M package) to AI and management labs; total giving is quiet.",
+      "src": {
+        "label": "Forbes profile, Andrea Pignataro",
+        "url": "https://www.forbes.com/profile/andrea-pignataro/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 51
   },
   {
@@ -1986,6 +2415,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 34,
+      "tag": "Chanel co-owner · 30k+ jobs",
+      "origin": "Inherited luxury house Chanel with his brother Gerard from grandfather Pierre Wertheimer (Coco Chanel's 1920s partner).",
+      "footprint": "Chairs private Chanel ($15B+ annual revenue, ~30,000–32,000+ global employees).",
+      "welfare": "Personal giving is private; corporate wealth funds Fondation Chanel, deploying £150M+ annually for women and girls across 60+ countries.",
+      "src": {
+        "label": "Forbes profile, Alain Wertheimer",
+        "url": "https://www.forbes.com/profile/alain-wertheimer/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 52
   },
   {
@@ -2014,6 +2457,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 35,
+      "tag": "Chanel co-owner · watch division",
+      "origin": "Inherited half of private luxury house Chanel alongside brother Alain from grandfather Pierre Wertheimer.",
+      "footprint": "Chairs Chanel's watch division within a private group posting $15B+ revenue and 30,000+ global staff.",
+      "welfare": "Personal giving is private; Chanel's equity funds Fondation Chanel (£150M+/yr in grants for women's economic safety and autonomy).",
+      "src": {
+        "label": "Forbes profile, Gerard Wertheimer",
+        "url": "https://www.forbes.com/profile/gerard-wertheimer-1/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 53
   },
   {
@@ -2055,8 +2512,9 @@
     },
     "share_kept_pct": 35.72076847049225,
     "value_held_by_others_usd": 70858081090.99797,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 27,
+    "value_rank": 28,
     "forbes_order": 54
   },
   {
@@ -2085,6 +2543,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 4,
+      "tier_label": "Hedge funds, trading & crypto",
+      "rank": 56,
+      "tag": "Bitfinex CEO / Tether (~19%–20%) · private",
+      "origin": "Joined Bitfinex in 2013 and served as longtime CEO of both Bitfinex and Tether until Dec 2023 (~19%–20% stake).",
+      "footprint": "Serves as CEO of Bitfinex and major equity holder in sister stablecoin issuer Tether under parent iFinex.",
+      "welfare": "Maintains a low public profile with no disclosed personal foundation or verified philanthropic spending totals.",
+      "src": {
+        "label": "Forbes profile, Jean-Louis van der Velde",
+        "url": "https://www.forbes.com/profile/jean-louis-van-der-velde/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 55
   },
   {
@@ -2113,6 +2585,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 4,
+      "tier_label": "Hedge funds, trading & crypto",
+      "rank": 54,
+      "tag": "Tether CEO · lean stablecoin issuer",
+      "origin": "Joined Bitfinex as developer in 2014, became Tether CTO in 2017 and CEO in Dec 2023 (~19%–20% Tether stake).",
+      "footprint": "Leads Tether (USDT issuer with $184B+ in 2026 reserves and ~$4.5B 9M26 profit on ~100–200 staff) and serves as Bitfinex CTO.",
+      "welfare": "No publicized personal charitable foundation or major disclosed giving totals; focuses on open-source software and Tether adoption.",
+      "src": {
+        "label": "Forbes profile, Paolo Ardoino",
+        "url": "https://www.forbes.com/profile/paolo-ardoino/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 56
   },
   {
@@ -2154,6 +2640,20 @@
     },
     "share_kept_pct": 65.474,
     "value_held_by_others_usd": 12050432865.91866,
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 33,
+      "tag": "Antofagasta & Quiñenco (~94k jobs)",
+      "origin": "Widow of Andrónico Luksic, inheriting control of Chile's Luksic Group (Antofagasta plc and Quiñenco) in 2005.",
+      "footprint": "Family controls FTSE 100 copper miner Antofagasta ($8.6B revenue) and conglomerate Quiñenco (~69,000 employees across banking and beverages).",
+      "welfare": "Funds Fundación Luksic, built a CL$10B Antofagasta Teletón center, and gives CL$1.8B–CL$2B annually to Teletón Chile; USD totals undisclosed.",
+      "src": {
+        "label": "Fundación Luksic",
+        "url": "https://fundacionluksic.cl/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [],
     "forbes_order": 57
   },
@@ -2196,6 +2696,7 @@
     },
     "share_kept_pct": 24.240558596840465,
     "value_held_by_others_usd": 116173451119.944,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 20,
     "forbes_order": 58
@@ -2226,6 +2727,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 5,
+      "tier_label": "Sanctioned / post-Soviet resource fortunes",
+      "rank": 62,
+      "tag": "Severstal steel 50k staff · sanctioned",
+      "origin": "Rose to finance director at Cherepovets steel mill during 1990s privatisation, buying shares to take majority control of Severstal.",
+      "footprint": "Severstal (~50,000+ workers, ~10M–11M tonnes/yr steel) pivoted toward domestic and Asian buyers after export bans.",
+      "welfare": "Supports regional Cherepovets CSR and Russian theater/museum boards; heavily sanctioned by the US, EU, and UK in 2022.",
+      "src": {
+        "label": "Forbes profile, Alexey Mordashov",
+        "url": "https://www.forbes.com/profile/alexey-mordashov/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 59
   },
   {
@@ -2267,8 +2782,9 @@
     },
     "share_kept_pct": 45.5,
     "value_held_by_others_usd": 37283718052.50525,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 32,
+    "value_rank": 33,
     "forbes_order": 60
   },
   {
@@ -2297,6 +2813,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 2,
+      "tier_label": "Major philanthropic redistribution",
+      "rank": 22,
+      "tag": "$5B+ science endowment · $1.2B+ grants",
+      "origin": "Co-founded the Simons Foundation in 1994 with late husband Jim Simons (founder of quant hedge fund Renaissance Technologies).",
+      "footprint": "Chairs the Simons Foundation (~500+ staff, including 300+ scientists at NYC's Flatiron Institute advancing math, physics, and biology).",
+      "welfare": "Awarded $1.2B+ in external basic-science grants (~$250M–$320M/yr) plus a $500M unrestricted endowment gift to Stony Brook University.",
+      "src": {
+        "label": "Simons Foundation",
+        "url": "https://www.simonsfoundation.org/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 61
   },
   {
@@ -2340,6 +2870,7 @@
     },
     "share_kept_pct": 14.5480098388452,
     "value_held_by_others_usd": 188638929553.91077,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 14,
     "forbes_order": 62
@@ -2370,6 +2901,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 15,
+      "tag": "Vietnam's #1 group · 100k+ staff",
+      "origin": "Built an instant-noodle fortune in Ukraine in the 1990s before founding Vingroup (real estate, hospitals, VinFast EVs) in Vietnam.",
+      "footprint": "Vingroup generates ~$12B–$20B+ in revenue across Vinhomes, Vinmec, and VinFast, employing 100,000+ people.",
+      "welfare": "Channels tens of millions annually through Kind Heart Foundation (housing/healthcare) plus VinFuture's $4.5M/yr science prizes.",
+      "src": {
+        "label": "Forbes profile, Pham Nhat Vuong",
+        "url": "https://www.forbes.com/profile/pham-nhat-vuong/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 63
   },
   {
@@ -2411,6 +2956,20 @@
     },
     "share_kept_pct": 2.1740465191017457,
     "value_held_by_others_usd": 1572819809654.2903,
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 43,
+      "tag": "2005 Meta early exit · B Capital",
+      "origin": "Co-founded Facebook in 2004 and left operational involvement in 2005, retaining ~53M shares into the 2012 IPO.",
+      "footprint": "Co-founded venture firm B Capital ($12B+ AUM) in Singapore backing growth-stage tech and healthcare startups.",
+      "welfare": "Started the Elaine & Eduardo Saverin Foundation in Singapore in 2022, including a $3M mental-health gift to NUS.",
+      "src": {
+        "label": "Forbes profile, Eduardo Saverin",
+        "url": "https://www.forbes.com/profile/eduardo-saverin/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [
       "mark-zuckerberg"
     ],
@@ -2442,6 +3001,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 17,
+      "tag": "Access Industries · $1.3B+ donated",
+      "origin": "Built early wealth in post-Soviet Russian oil and aluminum (TNK-BP) before expanding Access Industries into Warner Music and chemicals.",
+      "footprint": "Access Industries manages a $35B–$40B+ portfolio including Warner Music Group ($6B+/yr rev) and DAZN ($3.2B+/yr rev).",
+      "welfare": "Donated or pledged $1.3B–$1.5B+ via the Blavatnik Family Foundation (Oxford Blavatnik School, Harvard, Stanford, science awards).",
+      "src": {
+        "label": "Forbes profile, Len Blavatnik",
+        "url": "https://www.forbes.com/profile/len-blavatnik/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 65
   },
   {
@@ -2483,6 +3056,20 @@
     },
     "share_kept_pct": 0.9399047736449548,
     "value_held_by_others_usd": 3625599515279.0947,
+    "audit": {
+      "tier": 2,
+      "tier_label": "Major philanthropic redistribution",
+      "rank": 21,
+      "tag": "$12.5B pool + $2B Pivotal pledge",
+      "origin": "Former Microsoft product manager who co-chaired the Gates Foundation before receiving $12.5B for independent giving in 2024.",
+      "footprint": "Runs Pivotal Ventures, investing in and incubating US care-economy startups, venture funds, and women-led enterprises.",
+      "welfare": "Committed $1B for 2024–2026 via Pivotal ($2B cumulative) alongside her $12.5B independent global health and women's-power pool.",
+      "src": {
+        "label": "Pivotal",
+        "url": "https://www.pivotal.com/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [
       "steve-ballmer",
       "bill-gates"
@@ -2515,6 +3102,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 37,
+      "tag": "350+ ships · £25M LBS gift",
+      "origin": "Inherited half of Israeli shipping magnate Sammy Ofer's maritime and industrial empire in 2011.",
+      "footprint": "Principals Quantum Pacific (Eastern Pacific Shipping's 350+ vessels, ~8,000 staff) and Israel Corp. (ICL Group $7.15B revenue).",
+      "welfare": "Idan & Batia Ofer Foundation gave £25M to London Business School and backs Harvard Kennedy School scholarships and medical research.",
+      "src": {
+        "label": "Forbes profile, Idan Ofer",
+        "url": "https://www.forbes.com/profile/idan-ofer/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 67
   },
   {
@@ -2558,6 +3159,7 @@
     },
     "share_kept_pct": 4.081141443852785,
     "value_held_by_others_usd": 397912838916.7151,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 10,
     "forbes_order": 68
@@ -2588,6 +3190,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 38,
+      "tag": "200+ ships · £10M Tate gift",
+      "origin": "Inherited his share of father Sammy Ofer's shipping fortune in 2011 and leads Monaco-based Ofer Global.",
+      "footprint": "Chairs Zodiac Maritime (~200 vessels, 6,500+ seafarers) and Global Holdings (Manhattan/London commercial real estate).",
+      "welfare": "Eyal & Marilyn Ofer Family Foundation donated £10M to Tate Modern and funds hospital and maritime-heritage grants across the UK, US, and Israel.",
+      "src": {
+        "label": "Forbes profile, Eyal Ofer",
+        "url": "https://www.forbes.com/profile/eyal-ofer/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 69
   },
   {
@@ -2631,6 +3247,20 @@
     },
     "share_kept_pct": 54.457461613674226,
     "value_held_by_others_usd": 11750268621.010483,
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 31,
+      "tag": "~$40M/yr medical grants · 41.5k jobs",
+      "origin": "Physician and widow of casino magnate Sheldon Adelson, inheriting majority control (51.4%) of Las Vegas Sands in 2021.",
+      "footprint": "Controls Las Vegas Sands (~41,500 employees, $13.0B revenue) alongside majority ownership of the Dallas Mavericks.",
+      "welfare": "Co-founded the Adelson Medical Research Foundation (~$36M–$43M/yr medical grants) and Adelson Family Foundation (hundreds of millions cumulative).",
+      "src": {
+        "label": "The Adelson Foundations",
+        "url": "https://www.adelsonfoundation.org/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [],
     "forbes_order": 70
   },
@@ -2660,6 +3290,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 44,
+      "tag": "Koch 16% heiress · $2.8M/yr grants",
+      "origin": "Inherited an estimated 16% stake in Koch, Inc. via trusts from late husband E. Pierce Marshall.",
+      "footprint": "Passive minority holder in private Koch, Inc. ($125B+ revenue, ~120,000 employees).",
+      "welfare": "Co-trustee of the Marshall Heritage Foundation (~$20M assets, ~$2.8M/yr in education and community grants).",
+      "src": {
+        "label": "Forbes profile, Elaine Marshall",
+        "url": "https://www.forbes.com/profile/elaine-marshall/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 71
   },
   {
@@ -2701,8 +3345,9 @@
     },
     "share_kept_pct": 62.756,
     "value_held_by_others_usd": 15710339531.506145,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 40,
+    "value_rank": 41,
     "forbes_order": 72
   },
   {
@@ -2744,8 +3389,9 @@
     },
     "share_kept_pct": 24.8,
     "value_held_by_others_usd": 94654954075.92268,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 23,
+    "value_rank": 24,
     "forbes_order": 73
   },
   {
@@ -2774,6 +3420,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 2,
+      "tag": "1.5B+ vaccine doses/yr · low-cost",
+      "origin": "Founded Serum Institute of India in 1966 to make affordable vaccines, scaling it into the world's largest vaccine maker by volume.",
+      "footprint": "Serum Institute produces 1.5B+ vaccine doses annually across 140–170+ countries (reaching ~2/3 of the world's children) with ~4,000–11,700+ staff.",
+      "welfare": "Pledged £50M (~$66M) to Oxford for vaccine research and backs sanitation and health via the Villoo Poonawalla Foundation; lifetime totals undisclosed.",
+      "src": {
+        "label": "Forbes profile, Cyrus Poonawalla",
+        "url": "https://www.forbes.com/profile/cyrus-poonawalla/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 74
   },
   {
@@ -2815,8 +3475,9 @@
     },
     "share_kept_pct": 28.35709397104793,
     "value_held_by_others_usd": 76397253759.10725,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 26,
+    "value_rank": 27,
     "forbes_order": 75
   },
   {
@@ -2860,6 +3521,7 @@
     },
     "share_kept_pct": 1.792337726628497,
     "value_held_by_others_usd": 1464271859084.4138,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 6,
     "forbes_order": 76
@@ -2890,6 +3552,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 5,
+      "tier_label": "Sanctioned / post-Soviet resource fortunes",
+      "rank": 61,
+      "tag": "Loans-for-shares Nornickel · sanctioned",
+      "origin": "Orchestrated Russia's 1995 loans-for-shares auctions as a banker and Deputy PM, acquiring ~33% of Norilsk Nickel.",
+      "footprint": "Nornickel (~75,000–80,000 workers) is the world's top refined nickel and palladium producer.",
+      "welfare": "Founded the Potanin Foundation (100B ruble / ~$1.4B stated endowment target for Russian universities); sanctioned by the US and UK in 2022.",
+      "src": {
+        "label": "Forbes profile, Vladimir Potanin",
+        "url": "https://www.forbes.com/profile/vladimir-potanin/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 77
   },
   {
@@ -2933,8 +3609,9 @@
     },
     "share_kept_pct": 93.05334031862209,
     "value_held_by_others_usd": 2765928385.8291016,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 42,
+    "value_rank": 43,
     "forbes_order": 78
   },
   {
@@ -2963,6 +3640,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 5,
+      "tier_label": "Sanctioned / post-Soviet resource fortunes",
+      "rank": 60,
+      "tag": "Lukoil founder · 100k staff · sanctioned",
+      "origin": "Former Soviet deputy oil minister who consolidated state oil fields into Lukoil in 1991, serving as CEO until 2022.",
+      "footprint": "Lukoil extracts 80M–90M+ tonnes of oil equivalent annually with ~100,000+ employees.",
+      "welfare": "Founded the 'Our Future' social-enterprise fund (870M+ rubles in zero-interest loans); sanctioned by the UK, Canada, and Australia.",
+      "src": {
+        "label": "Forbes profile, Vagit Alekperov",
+        "url": "https://www.forbes.com/profile/vagit-alekperov/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 79
   },
   {
@@ -3004,8 +3695,9 @@
     },
     "share_kept_pct": 43.88,
     "value_held_by_others_usd": 25082842891.03234,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 34,
+    "value_rank": 35,
     "forbes_order": 80
   },
   {
@@ -3034,6 +3726,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 30,
+      "tag": "$100M pediatric campus pledge · oil",
+      "origin": "Inherited Endeavor Energy Resources from father Autry Stephens in Aug 2024 just before its $26B sale to Diamondback Energy.",
+      "footprint": "Endeavor's Permian oil output (~327k BOE/d) merged into Diamondback (~1,762 employees), where her family vehicles are top holders.",
+      "welfare": "Chairs the Stephens Greth Foundation, which committed $100M toward a Dallas pediatric medical campus with UT Southwestern.",
+      "src": {
+        "label": "Forbes profile, Lyndal Stephens Greth",
+        "url": "https://www.forbes.com/profile/lyndal-stephens-greth/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 81
   },
   {
@@ -3062,6 +3768,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 4,
+      "tier_label": "Hedge funds, trading & crypto",
+      "rank": 50,
+      "tag": "Appaloosa fund · $100M+/yr foundation",
+      "origin": "Left Goldman Sachs's junk-bond desk to found distressed-debt fund Appaloosa Management in 1993.",
+      "footprint": "Appaloosa manages ~$15B–$17B (mostly his own capital); owns the NFL's Carolina Panthers and MLS's Charlotte FC.",
+      "welfare": "Tepper Foundation (~$962M+ assets) distributes $100M+/yr for food security and disaster relief, alongside $125M+ to Carnegie Mellon.",
+      "src": {
+        "label": "Forbes profile, David Tepper",
+        "url": "https://www.forbes.com/profile/david-tepper/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 82
   },
   {
@@ -3090,6 +3810,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 5,
+      "tier_label": "Sanctioned / post-Soviet resource fortunes",
+      "rank": 59,
+      "tag": "Novatek LNG · $470M art · sanctioned",
+      "origin": "Took over a privatised Soviet pipeline trust in the 1990s to build gas producer Novatek alongside a stake in Sibur.",
+      "footprint": "Novatek (~10,000–15,000 staff) operates Russia's largest private LNG projects (Yamal LNG, Arctic LNG 2).",
+      "welfare": "Spent $470M+ via V-A-C Foundation on Moscow's GES-2 art center; sanctioned by the UK, Canada, and Australia starting 2022.",
+      "src": {
+        "label": "Forbes profile, Leonid Mikhelson",
+        "url": "https://www.forbes.com/profile/leonid-mikhelson/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 83
   },
   {
@@ -3131,8 +3865,9 @@
     },
     "share_kept_pct": 55.606497794383635,
     "value_held_by_others_usd": 22235949419.82625,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 37,
+    "value_rank": 38,
     "forbes_order": 84
   },
   {
@@ -3174,6 +3909,20 @@
     },
     "share_kept_pct": 1.004891541221586,
     "value_held_by_others_usd": 2720221895522.1934,
+    "audit": {
+      "tier": 2,
+      "tier_label": "Major philanthropic redistribution",
+      "rank": 20,
+      "tag": "$26.3B+ given unrestricted",
+      "origin": "Received a 4% stake in Amazon (~$36B) in her 2019 divorce settlement from Jeff Bezos.",
+      "footprint": "No operating role at Amazon; real-world impact flows directly through unrestricted grants to 2,700+ frontline nonprofits.",
+      "welfare": "Distributed $26.3B+ cumulatively (2019–2025/26) via Yield Giving, including ~$7.1B in 2025 alone with no strings attached.",
+      "src": {
+        "label": "Yield Giving",
+        "url": "https://yieldgiving.com/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [
       "jeff-bezos"
     ],
@@ -3205,6 +3954,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 19,
+      "tag": "60M sq ft retail · $22B sports",
+      "origin": "Built a commercial real estate empire developing shopping centers near Walmart stores before acquiring major sports teams.",
+      "footprint": "Controls 60M sq ft of real estate, 2.7M ranch acres, and Kroenke Sports (LA Rams, Arsenal FC, Denver Nuggets).",
+      "welfare": "Minimal major public giving (Forbes Philanthropy Score 1); outreach runs primarily through team foundations without disclosed USD totals.",
+      "src": {
+        "label": "Forbes profile, Stanley Kroenke",
+        "url": "https://www.forbes.com/profile/stanley-kroenke/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 86
   },
   {
@@ -3233,6 +3996,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 4,
+      "tier_label": "Hedge funds, trading & crypto",
+      "rank": 51,
+      "tag": "Millennium fund · medical benefactor",
+      "origin": "Co-founded multi-manager hedge fund Millennium Management in 1989 with $35M.",
+      "footprint": "Millennium manages ~$92B–$97B across 6,800+ staff and 360+ autonomous trading pods worldwide.",
+      "welfare": "Endowed the Englander Institute for Precision Medicine at Weill Cornell Medicine and backs Jewish communal charities.",
+      "src": {
+        "label": "Forbes profile, Israel Englander",
+        "url": "https://www.forbes.com/profile/israel-englander/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 87
   },
   {
@@ -3261,6 +4038,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 10,
+      "tag": "$23B+ hardware giant · 86k+ staff",
+      "origin": "Took over his father's small screw shop at age 19 in 1954 and scaled it into multinational distributor Würth Group.",
+      "footprint": "Würth Group supplies fasteners and tools across 400+ companies in 80+ countries, generating $23B+ in sales with 86,000+ staff.",
+      "welfare": "Backs science and free public art museums via Stiftung Würth (including a €50M pancreatic cancer pledge); lifetime USD giving undisclosed.",
+      "src": {
+        "label": "Forbes profile, Reinhold Wuerth",
+        "url": "https://www.forbes.com/profile/reinhold-wuerth/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 88
   },
   {
@@ -3289,6 +4080,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 47,
+      "tag": "Adani offshore stakes · opaque giving",
+      "origin": "Older brother of Gautam Adani; built wealth holding Adani Group equity stakes and directing overseas financing from Dubai.",
+      "footprint": "Tied to Adani Group's listed infrastructure empire (~$33B–$35B revenue, ~25,000–38,000 direct staff).",
+      "welfare": "Personal philanthropy is opaque and undisclosed; family welfare spending runs through the corporate Adani Foundation.",
+      "src": {
+        "label": "Forbes profile, Vinod Adani",
+        "url": "https://www.forbes.com/profile/vinod-adani/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 89
   },
   {
@@ -3317,6 +4122,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 4,
+      "tier_label": "Hedge funds, trading & crypto",
+      "rank": 49,
+      "tag": "Point72 hedge fund · $1.2B+ given",
+      "origin": "Built his fortune as founder of SAC Capital (which pled guilty to insider trading in 2013) and Point72 Asset Management.",
+      "footprint": "Point72 manages ~$58B with 3,300+ employees globally; Cohen also owns MLB's New York Mets ($2.4B purchase).",
+      "welfare": "Steven & Alexandra Cohen Foundation has distributed $1.2B+ since 2001 (~$130M/yr) for veterans, children's health, and the arts.",
+      "src": {
+        "label": "Forbes profile, Steve Cohen",
+        "url": "https://www.forbes.com/profile/steve-cohen/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 90
   },
   {
@@ -3358,6 +4177,20 @@
     },
     "share_kept_pct": 2.7886304364195333,
     "value_held_by_others_usd": 913193833763.5532,
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 23,
+      "tag": "~$8B–$10B tax paid · 259k Samsung jobs",
+      "origin": "Third-generation heir to Samsung Group, inheriting shares from late chairman Lee Kun-hee in 2020.",
+      "footprint": "Chairs Samsung Electronics (259,149 employees, KRW 333.6T revenue); family completed a 12T KRW (~$8B–$10B) inheritance tax bill in 2026.",
+      "welfare": "Family pledged 1T KRW (~$900M) for South Korea's first infectious-disease hospital and rare pediatric diseases, plus 23,000 artworks.",
+      "src": {
+        "label": "Forbes profile, Jay Y. Lee",
+        "url": "https://www.forbes.com/profile/jay-y-lee/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [],
     "forbes_order": 91
   },
@@ -3402,8 +4235,9 @@
     },
     "share_kept_pct": 15.036263082779334,
     "value_held_by_others_usd": 31662569283.444252,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 33,
+    "value_rank": 34,
     "forbes_order": 92
   },
   {
@@ -3432,6 +4266,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 5,
+      "tier_label": "Sanctioned / post-Soviet resource fortunes",
+      "rank": 63,
+      "tag": "Polyus gold · US-sanctioned since 2018",
+      "origin": "Russian senator since 2008 who built wealth in distressed post-Soviet stocks before taking control of gold miner Polyus.",
+      "footprint": "Polyus (~15,000–20,000 workers) produces ~2.7M–3.0M ounces of gold annually; stakes restructured across family amid sanctions.",
+      "welfare": "Runs the Suleyman Kerimov Foundation in Dagestan (sports, education, Hajj sponsorships); sanctioned by the US (2018) and EU/UK (2022).",
+      "src": {
+        "label": "Forbes profile, Suleiman Kerimov",
+        "url": "https://www.forbes.com/profile/suleiman-kerimov/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 93
   },
   {
@@ -3475,6 +4323,20 @@
     },
     "share_kept_pct": 44.31951492006385,
     "value_held_by_others_usd": 588108238997.0205,
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 45,
+      "tag": "Walmart heiress · iAlumbra impact fund",
+      "origin": "Widow of Sam Walton's son John T. Walton, inheriting a multi-billion-dollar share of his Walmart and First Solar estate in 2005.",
+      "footprint": "Co-founded the iAlumbra collective and Cuna del Mar impact fund backing sustainable aquaculture and conservation in Baja California.",
+      "welfare": "Personal philanthropic totals remain largely undisclosed through her private family office.",
+      "src": {
+        "label": "iAlumbra",
+        "url": "https://www.ialumbra.com/",
+        "as_of": "2026-11-30"
+      }
+    },
     "shares_company_with": [
       "rob-walton",
       "jim-walton",
@@ -3509,6 +4371,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 5,
+      "tier_label": "Sanctioned / post-Soviet resource fortunes",
+      "rank": 58,
+      "tag": "NLMK steel 53k staff · AU/UA sanctioned",
+      "origin": "Rose through Soviet metallurgy and 1990s Trans-World Group deals to take majority control of steelmaker NLMK Group.",
+      "footprint": "NLMK produces ~17M–18M tonnes of steel annually with ~53,000+ workers across Russia, the EU, and the US.",
+      "welfare": "Channels funds through Lipetsk corporate CSR and shooting-sport patronage; sanctioned by Ukraine/Australia (spared broad US/EU personal bans).",
+      "src": {
+        "label": "Forbes profile, Vladimir Lisin",
+        "url": "https://www.forbes.com/profile/vladimir-lisin/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 95
   },
   {
@@ -3552,8 +4428,9 @@
     },
     "share_kept_pct": 19.190935611142187,
     "value_held_by_others_usd": 44793858383.468445,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 30,
+    "value_rank": 31,
     "forbes_order": 96
   },
   {
@@ -3582,6 +4459,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 1,
+      "tier_label": "Private & operator builders",
+      "rank": 12,
+      "tag": "OpenAI co-founder · 1.2B weekly users",
+      "origin": "Co-founded OpenAI in 2015 as president/CTO, accumulating private equity as ChatGPT scaled globally.",
+      "footprint": "OpenAI employs ~4,500–5,000+ people, serves ~1.2B weekly users, and reported $13.07B in booked annual revenue.",
+      "welfare": "Minimal disclosed charitable giving (Forbes Philanthropy Score 1); major public spending has focused on tens of millions in pro-AI political PACs.",
+      "src": {
+        "label": "Forbes profile, Greg Brockman",
+        "url": "https://www.forbes.com/profile/greg-brockman/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 97
   },
   {
@@ -3623,8 +4514,9 @@
     },
     "share_kept_pct": 77.156,
     "value_held_by_others_usd": 3578578833.2762527,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 41,
+    "value_rank": 42,
     "forbes_order": 98
   },
   {
@@ -3653,6 +4545,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 3,
+      "tier_label": "Public & private heirs (incl. early exit)",
+      "rank": 46,
+      "tag": "Lactalis 85.5k jobs · opaque giving",
+      "origin": "Inherited controlling ownership of French dairy group Lactalis (founded 1933 by grandfather André Besnier) with his siblings.",
+      "footprint": "Serves as CEO of Lactalis (~€31.2B revenue, ~85,500 staff across 50+ countries behind Président and Parmalat).",
+      "welfare": "Publicly disclosed personal philanthropy is minimal and opaque with no prominent personal foundation.",
+      "src": {
+        "label": "Forbes profile, Emmanuel Besnier",
+        "url": "https://www.forbes.com/profile/emmanuel-besnier/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 99
   },
   {
@@ -3681,6 +4587,20 @@
     "share_kept_pct": null,
     "value_held_by_others_usd": null,
     "shares_company_with": [],
+    "audit": {
+      "tier": 4,
+      "tier_label": "Hedge funds, trading & crypto",
+      "rank": 57,
+      "tag": "Tether / Bitfinex counsel · private",
+      "origin": "Canadian lawyer who served as General Counsel for Tether and Bitfinex (2014–2025), acquiring ~12%–13% equity in Tether.",
+      "footprint": "Led regulatory settlements (NYAG, CFTC) and legal strategy across iFinex's Tether and Bitfinex ecosystem.",
+      "welfare": "Maintains a private profile with no publicly disclosed philanthropic foundation or verified charitable spending.",
+      "src": {
+        "label": "Forbes profile, Stuart Hoegner",
+        "url": "https://www.forbes.com/profile/stuart-hoegner/",
+        "as_of": "2026-11-30"
+      }
+    },
     "forbes_order": 100
   },
   {
@@ -3724,6 +4644,7 @@
     },
     "share_kept_pct": 5.835431946059586,
     "value_held_by_others_usd": 120063479884.26123,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 17,
     "forbes_order": 101
@@ -3769,8 +4690,9 @@
     },
     "share_kept_pct": 11.352771995030002,
     "value_held_by_others_usd": 93313673195.73257,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 24,
+    "value_rank": 25,
     "forbes_order": 102
   },
   {
@@ -3814,6 +4736,7 @@
     },
     "share_kept_pct": 6.224919064968163,
     "value_held_by_others_usd": 171048644610.5385,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 15,
     "forbes_order": 103
@@ -3859,6 +4782,7 @@
     },
     "share_kept_pct": 2.769365978128797,
     "value_held_by_others_usd": 158609256441.27103,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 16,
     "forbes_order": 104
@@ -3904,8 +4828,9 @@
     },
     "share_kept_pct": 12.768980796282062,
     "value_held_by_others_usd": 24721512040.566376,
+    "audit": null,
     "shares_company_with": [],
-    "value_rank": 35,
+    "value_rank": 36,
     "forbes_order": 105
   },
   {
@@ -3949,6 +4874,7 @@
     },
     "share_kept_pct": 0.919533979814266,
     "value_held_by_others_usd": 247897778863.75806,
+    "audit": null,
     "shares_company_with": [],
     "value_rank": 12,
     "forbes_order": 106

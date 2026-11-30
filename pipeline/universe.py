@@ -1,9 +1,9 @@
 """Who is in the index (Forbes Top 100 + 6 featured mid-cap founders) and which company each row points at."""
 
-# Ranked builder roles: founder | cofounder | acquirer
+# Ranked builder roles: founder | cofounder | acquirer | scaled
 # Unranked public-company roles: heir | hired | spouse | early_exit
 # Unranked opaque/private roles: private | private_heir | hedge_fund | crypto | sanctioned | conglomerate
-RANKED_ROLES = {"founder", "cofounder", "acquirer"}
+RANKED_ROLES = {"founder", "cofounder", "acquirer", "scaled"}
 
 PEOPLE = [
     # ---- Forbes Real-Time Top 100 (snapshot 2026-11-30) ----
@@ -55,9 +55,9 @@ PEOPLE = [
     {"id": "francoise-bettencourt-meyers", "forbes_uri": "francoise-bettencourt-meyers", "name": "Françoise Bettencourt Meyers & family",
      "company": "OR", "role": "heir", "category": "heir_or_hired", "in_top_100": True, "country": "France",
      "note": "Granddaughter of L'Oréal founder Eugène Schueller."},
-    {"id": "mukesh-ambani", "forbes_uri": "mukesh-ambani", "name": "Mukesh Ambani", "company": "RELIANCE.NS", "role": "heir",
-     "category": "heir_or_hired", "in_top_100": True, "country": "India",
-     "note": "Inherited Reliance Industries after founder Dhirubhai Ambani's death and 2002–05 group split, later scaling Jio and Reliance Retail."},
+    {"id": "mukesh-ambani", "forbes_uri": "mukesh-ambani", "name": "Mukesh Ambani", "company": "RELIANCE.NS", "role": "scaled",
+     "category": "builder", "in_top_100": True, "country": "India", "badge": "Inherited & scaled",
+     "note": "Inherited half of Reliance from founder Dhirubhai Ambani in the 2002–05 split, then personally built Jio (480M+ mobile users) and Reliance Retail (~420k staff, $203B cap)."},
     {"id": "michael-bloomberg", "forbes_uri": "michael-bloomberg", "name": "Michael Bloomberg", "company": None, "role": "private",
      "category": "opaque", "in_top_100": True, "country": "United States",
      "reason": "Bloomberg LP (~88% owned by Bloomberg) is privately held with no public market cap or audited public filings."},

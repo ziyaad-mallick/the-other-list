@@ -3,6 +3,7 @@
 import { LayoutGroup, motion } from "framer-motion";
 import { Fragment, useEffect, useMemo, useState } from "react";
 import {
+  AUDIT_TIERS,
   companies,
   context,
   drawerNotes,
@@ -44,6 +45,7 @@ const rows = people.map((p) => ({
   forbesRank: p.forbes.rank,
   heldByOthers: p.value_held_by_others_usd,
   hasCompany: p.company != null,
+  auditRank: p.audit?.rank ?? null,
 }));
 type Row = (typeof rows)[number];
 
@@ -148,10 +150,12 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
       if (q) {
         const coName = r.company ? companies[r.company].name.toLowerCase() : "";
         const what = r.company ? (WHAT_THEY_MAKE[r.company] ?? "").toLowerCase() : "";
+        const auditTxt = r.audit ? `${r.audit.tag} ${r.audit.origin} ${r.audit.welfare}`.toLowerCase() : "";
         const hit =
           r.name.toLowerCase().includes(q) ||
           coName.includes(q) ||
           what.includes(q) ||
+          auditTxt.includes(q) ||
           (r.company ?? "").toLowerCase().includes(q) ||
           r.country.toLowerCase().includes(q) ||
           r.forbes.forbes_source.toLowerCase().includes(q);
@@ -185,8 +189,6 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
 
   const isValue = mode.view === "value" && !mode.sort;
   const isCompanySort = mode.sort?.key === "jobs" || mode.sort?.key === "median";
-  const firstUnrankedPublic = isValue ? ordered.findIndex((r) => !r.ranked && r.company != null) : -1;
-  const firstOpaque = isValue ? ordered.findIndex((r) => r.company == null) : -1;
 
   const sortBy = (key: SortKey) =>
     setMode((m) => ({
@@ -296,16 +298,16 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
           const ratio = c && r.stake_usd ? othersPerDollarKept(r.stake_usd.value, c.market_cap_usd.value) : null;
           const payMult = c?.median_pay_usd ? vsUsMedian(c.median_pay_usd.value, context.us_median_wage.value) : null;
 
+          const prevTier = i > 0 ? ordered[i - 1].audit?.tier ?? null : null;
+          const curTier = r.audit?.tier ?? null;
+          const showTierHeader = isValue && curTier != null && curTier !== prevTier;
+
           return (
             <Fragment key={r.id}>
-              {i === firstUnrankedPublic && (
+              {showTierHeader && (
                 <motion.div layout className="group-label">
-                  Not ranked: heirs, ex-spouses, hired executives &amp; early exits at public companies
-                </motion.div>
-              )}
-              {i === firstOpaque && (
-                <motion.div layout className="group-label">
-                  Not ranked: private empires, private heirs, hedge funds, crypto &amp; multi-entity conglomerates
+                  <span>{AUDIT_TIERS[curTier].title}</span>
+                  <span className="group-sub"> — {AUDIT_TIERS[curTier].sub}</span>
                 </motion.div>
               )}
               <motion.div
@@ -320,8 +322,17 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
                 onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), setOpen(open === r.id ? null : r.id))}
               >
                 <span className="rank">
-                  {rankLabel}
-                  {isValue && d != null && d !== 0 && <span className={d > 0 ? "up" : "down"}>{d > 0 ? `▲${d}` : `▼${-d}`}</span>}
+                  {isValue && !r.ranked && r.audit ? (
+                    <>
+                      <span>{r.audit.rank}</span>
+                      <span className="tier-pill">T{r.audit.tier}</span>
+                    </>
+                  ) : (
+                    <>
+                      {rankLabel}
+                      {isValue && d != null && d !== 0 && <span className={d > 0 ? "up" : "down"}>{d > 0 ? `▲${d}` : `▼${-d}`}</span>}
+                    </>
+                  )}
                 </span>
                 <span className="who">
                   <span className="avatar" aria-hidden>
@@ -335,6 +346,7 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
                       <span>·</span>
                       <span className={`role role-${r.role}`}>{ROLE[r.role]}</span>
                       {!c && <span className="pill">{r.country}</span>}
+                      {r.audit && <span className="pill">{r.audit.tag}</span>}
                       {shared && !isCompanySort && r.company && <span className="pill">shared {sharedName[r.company] ?? c?.name} figure</span>}
                       {coGroupCount > 1 && <span className="pill">+{coGroupCount - 1} in list</span>}
                       {r.featured && <span className="pill">Featured</span>}
@@ -411,15 +423,39 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
   );
 }
 
+function AuditBlock({ p }: { p: Row }) {
+  const a = p.audit;
+  if (!a) return null;
+  return (
+    <div className="audit-block">
+      <h4>
+        Contribution &amp; welfare audit · Tier {a.tier} (#{a.rank} of 63)
+      </h4>
+      <dl className="fin audit-dl">
+        <dt>Where wealth came from</dt>
+        <dd>{a.origin}</dd>
+        <dt>Jobs, GDP &amp; taxes</dt>
+        <dd>{a.footprint}</dd>
+        <dt>Welfare &amp; philanthropy</dt>
+        <dd>
+          {a.welfare}{" "}
+          <SrcLink src={a.src}>({a.src.label})</SrcLink>
+        </dd>
+      </dl>
+    </div>
+  );
+}
+
 function OpaqueDetail({ p }: { p: Row }) {
   return (
     <motion.div className="detail detail-opaque" initial={{ opacity: 0, y: -4 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.18 }}>
       <div className="d-col">
         <div className="drawer-top">
-          <h4>Why {p.name} is not ranked</h4>
+          <h4>Why {p.name} is outside public-equity math</h4>
           <CopyShareButton id={p.id} />
         </div>
         <p className="note">{p.reason}</p>
+        <AuditBlock p={p} />
         <p className="small">
           Forbes ranks #{p.forbes.rank} globally at {money(p.forbes.net_worth_usd)} ({p.forbes.forbes_source} · {p.country}).{" "}
           <a href={p.forbes.url} target="_blank" rel="noreferrer" className="src">
@@ -471,6 +507,7 @@ function Detail({ p, balance, setBalance }: { p: Row; balance: number; setBalanc
           </ul>
         </div>
       )}
+      {p.audit && <AuditBlock p={p} />}
       <div className="d-col">
         <h4>Who owns the rest of {c.name}</h4>
         <div className="bar" aria-label="ownership split">
