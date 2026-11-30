@@ -82,7 +82,7 @@ export async function GET(req: Request) {
           </div>
           <div style={{ display: "flex", gap: 28, fontSize: 20, color: muted }}>
             <div style={{ display: "flex" }}>{`${anatomy.builders} Public builders`}</div>
-            <div style={{ display: "flex" }}>{`${anatomy.heirsAndHired} Heirs & hired`}</div>
+            <div style={{ display: "flex" }}>{`${anatomy.heirsAndHired} Heirs, hired & early exit`}</div>
             <div style={{ display: "flex" }}>{`${anatomy.opaque} Private, finance & crypto`}</div>
           </div>
         </div>

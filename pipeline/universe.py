@@ -1,7 +1,7 @@
 """Who is in the index (Forbes Top 100 + 6 featured mid-cap founders) and which company each row points at."""
 
 # Ranked builder roles: founder | cofounder | acquirer
-# Unranked public-company roles: heir | hired | spouse
+# Unranked public-company roles: heir | hired | spouse | early_exit
 # Unranked opaque/private roles: private | private_heir | hedge_fund | crypto | sanctioned | conglomerate
 RANKED_ROLES = {"founder", "cofounder", "acquirer"}
 
@@ -179,9 +179,9 @@ PEOPLE = [
     {"id": "pham-nhat-vuong", "forbes_uri": "pham-nhat-vuong", "name": "Pham Nhat Vuong", "company": None, "role": "conglomerate",
      "category": "opaque", "in_top_100": True, "country": "Vietnam",
      "reason": "Vingroup spans multiple Vietnamese-listed and private units (Vingroup, Vinhomes, VinFast); VinFast's ~$6B US cap doesn't explain Forbes's $35B mark."},
-    {"id": "eduardo-saverin", "forbes_uri": "eduardo-saverin", "name": "Eduardo Saverin", "company": "META", "role": "cofounder",
-     "category": "builder", "in_top_100": True, "country": "Brazil",
-     "note": "Facebook co-founder (left operational role in 2005; no longer reports insider holdings in Meta's proxy)."},
+    {"id": "eduardo-saverin", "forbes_uri": "eduardo-saverin", "name": "Eduardo Saverin", "company": "META", "role": "early_exit",
+     "category": "heir_or_hired", "in_top_100": True, "country": "Brazil",
+     "note": "Co-founded Facebook in 2004 and left operational involvement in 2005 before the company scaled — listed in the Top 100, not ranked."},
     {"id": "len-blavatnik", "forbes_uri": "len-blavatnik", "name": "Len Blavatnik", "company": None, "role": "conglomerate",
      "category": "opaque", "in_top_100": True, "country": "United States",
      "reason": "Access Industries — private holding vehicle spanning Warner Music, LyondellBasell, and real estate."},

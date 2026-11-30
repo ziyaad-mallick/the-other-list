@@ -48,14 +48,24 @@ describe("Top-100 anatomy and rank deltas", () => {
     );
     expect(a.total).toBe(100);
     expect(a.builders + a.heirsAndHired + a.opaque).toBe(100);
-    expect(a.builders).toBe(37);
-    expect(a.heirsAndHired).toBe(33);
+    expect(a.builders).toBe(36);
+    expect(a.heirsAndHired).toBe(34);
     expect(a.opaque).toBe(30);
   });
   it("dedupeByCompany collapses shared companies like Walmart", () => {
     const { unique, counts } = m.dedupeByCompany(people);
     expect(unique.length).toBe(Object.keys(companies).length);
     expect(counts.get("WMT")).toBe(5);
+  });
+  it("computes per-$1-kept ratio and combined S&P 500 weight", () => {
+    expect(m.othersPerDollarKept(100, 1000)).toBe(9);
+    expect(m.othersPerDollarKept(0, 1000)).toBeNull();
+    const w = m.sp500CombinedWeight(
+      people.filter((p) => p.in_top_100 && p.ranked),
+      (k) => co(k).sp500_weight_pct?.value ?? null,
+    );
+    expect(w).toBeGreaterThan(25);
+    expect(w).toBeLessThan(65);
   });
 });
 
@@ -82,8 +92,8 @@ describe("headline totals", () => {
       rd: co(k).rd_usd?.value ?? 0,
     }),
   );
-  it("counts each Top-100 builder company once (Alphabet and Meta each have 2 ranked co-founders)", () => {
-    expect(t.people).toBe(37);
+  it("counts each Top-100 builder company once (Alphabet has 2 ranked co-founders)", () => {
+    expect(t.people).toBe(36);
     expect(t.companies).toBe(35);
     expect(t.taxes).toBeGreaterThan(1e11);
     expect(t.capexAndRd).toBeGreaterThan(4e11);

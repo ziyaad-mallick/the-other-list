@@ -1,6 +1,7 @@
 import Flip from "./Flip";
+import Portfolio401k from "./Portfolio401k";
 import { companies, context, meta, money, people } from "@/lib/data";
-import { builtTotals, top100Anatomy } from "@/lib/metrics";
+import { builtTotals, sp500CombinedWeight, top100Anatomy } from "@/lib/metrics";
 
 const REPO = "https://github.com/ziyaad-mallick/the-other-list";
 const YT = (t: number) => `${context.episode.url}&t=${t}s`;
@@ -23,6 +24,15 @@ const anatomy = top100Anatomy(
   people.map((p) => ({ in_top_100: p.in_top_100, category: p.category, netWorth: p.forbes.net_worth_usd })),
 );
 
+const rankedSp500Weight = sp500CombinedWeight(
+  top100.filter((p) => p.ranked),
+  (k) => companies[k].sp500_weight_pct?.value ?? null,
+);
+const allTop100Sp500Weight = sp500CombinedWeight(top100, (k) => companies[k].sp500_weight_pct?.value ?? null);
+const top100Sp500Count = new Set(
+  top100.map((p) => p.company).filter((k): k is string => k != null && companies[k].sp500_weight_pct != null),
+).size;
+
 const meta_ = companies.META;
 const metaFloor = meta_.jobs.value * (meta_.median_pay_usd?.value ?? 0);
 
@@ -39,55 +49,85 @@ export default function MainPage({ initialOpen }: { initialOpen?: string }) {
   const hPct = (anatomy.heirsAndHired / anatomy.total) * 100;
   const oPct = (anatomy.opaque / anatomy.total) * 100;
   const pctW = (w: number) => `${Math.round((w / anatomy.totalWealth) * 100)}%`;
+  const ratioAll = (t.others / t.kept).toFixed(1);
+  const jobsPctUs = ((t.jobs / context.us_median_wage.workers) * 100).toFixed(1);
+  const taxPctUs = Math.round((t.taxes / context.us_corp_tax_fy2025.value) * 100);
 
   return (
     <main>
       <header className="hero">
-        <h1>Forbes, Flipped</h1>
-        <p className="subtitle">What the world&apos;s 100 richest people actually built — and who owns the rest.</p>
+        <div className="hero-top">
+          <div>
+            <h1>Forbes, Flipped</h1>
+            <p className="subtitle">What the world&apos;s 100 richest people actually built — and who owns the rest.</p>
+          </div>
+          <p className="byline">
+            Snapshot {meta.snapshot_date} · <A href={REPO}>Open data &amp; pipeline</A>
+          </p>
+        </div>
+
+        <ul className="hero-points">
+          <li>
+            <b>Built from the podcast prompt:</b> inspired by{" "}
+            <A href={YT(1016)}>David Senra&apos;s episode with Tobi Lütke</A>, reaffirming{" "}
+            <A href={context.bezos_dealbook.src.url}>Jeff Bezos&apos;s vision</A> of ranking billionaires by the wealth created for others — not what they kept.
+          </li>
+          <li>
+            <b>Real Top-100 audit:</b> separates the {anatomy.builders} public-company builders from the{" "}
+            {anatomy.heirsAndHired} heirs, ex-spouses, hired execs &amp; early exits and {anatomy.opaque} private, hedge-fund, crypto &amp; opaque fortunes.
+          </li>
+          <li>
+            <b>Plain receipts, no glazing:</b> shows jobs, median pay vs. a typical American worker, taxes, and everyday products alongside the strongest case against.
+          </li>
+        </ul>
+
         <div className="thesis" aria-label="Headline totals over ranked Top-100 builders">
           <div className="stat big-stat">
             <b>{money(t.others)}</b>
-            <span>held by other shareholders across {t.companies} public companies (though 50.9% of US stock belongs to the top 1%)</span>
+            <span>held by others (~${ratioAll} per $1 kept; top 1% hold 50.9% of US stock)</span>
           </div>
           <div className="stat">
             <b>{Math.round(t.keptPct)}%</b>
-            <span>kept by the {t.people} ranked Top-100 builders ({money(t.kept)})</span>
+            <span>kept by {t.people} ranked Top-100 builders ({money(t.kept)})</span>
           </div>
           <div className="stat">
             <b>{(Math.floor(t.jobs / 1e5) / 10).toFixed(1)}M+</b>
-            <span>workers employed, with median pay and payroll cited where disclosed</span>
+            <span>jobs (equal to ~{jobsPctUs}% of the US workforce)</span>
           </div>
           <div className="stat">
             <b>{money(t.taxes)}</b>
-            <span>annual cash taxes paid · {money(t.capexAndRd)} in CapEx &amp; R&amp;D</span>
+            <span>global cash taxes/yr (~{taxPctUs}% of FY25 US federal corp. tax) · {money(t.capexAndRd)} CapEx &amp; R&amp;D</span>
           </div>
         </div>
 
-        <div className="anatomy" aria-label="Anatomy of the Forbes Top 100">
-          <div className="anatomy-head">
-            <span>Anatomy of the Forbes Top 100 ({money(anatomy.totalWealth)} combined net worth)</span>
-            <span className="anatomy-sub">Only {anatomy.builders} of 100 are verifiable public-company builders</span>
+        <div className="context-strip">
+          <div className="anatomy" aria-label="Anatomy of the Forbes Top 100">
+            <div className="anatomy-head">
+              <span>Anatomy of the Forbes Top 100 ({money(anatomy.totalWealth)} net worth)</span>
+              <span className="anatomy-sub">Only {anatomy.builders} of 100 are ranked public builders</span>
+            </div>
+            <div
+              className="anatomy-bar"
+              role="img"
+              aria-label={`${anatomy.builders} public builders, ${anatomy.heirsAndHired} heirs, hired or early exit, ${anatomy.opaque} private, finance or opaque`}
+            >
+              <span className="ab-build" style={{ width: `${bPct}%` }} />
+              <span className="ab-heir" style={{ width: `${hPct}%` }} />
+              <span className="ab-opaque" style={{ width: `${oPct}%` }} />
+            </div>
+            <div className="anatomy-legend">
+              <span><i className="ab-build" /><b>{anatomy.builders}</b> Builders ({pctW(anatomy.buildersWealth)})</span>
+              <span><i className="ab-heir" /><b>{anatomy.heirsAndHired}</b> Heirs, hired &amp; early exit ({pctW(anatomy.heirsWealth)})</span>
+              <span><i className="ab-opaque" /><b>{anatomy.opaque}</b> Private, funds &amp; crypto ({pctW(anatomy.opaqueWealth)})</span>
+            </div>
           </div>
-          <div className="anatomy-bar" role="img" aria-label={`${anatomy.builders} public builders, ${anatomy.heirsAndHired} heirs or hired executives, ${anatomy.opaque} private, finance, or opaque`}>
-            <span className="ab-build" style={{ width: `${bPct}%` }} />
-            <span className="ab-heir" style={{ width: `${hPct}%` }} />
-            <span className="ab-opaque" style={{ width: `${oPct}%` }} />
-          </div>
-          <div className="anatomy-legend">
-            <span><i className="ab-build" /><b>{anatomy.builders}</b> Public builders ({pctW(anatomy.buildersWealth)} of wealth)</span>
-            <span><i className="ab-heir" /><b>{anatomy.heirsAndHired}</b> Heirs, ex-spouses &amp; hired CEOs ({pctW(anatomy.heirsWealth)})</span>
-            <span><i className="ab-opaque" /><b>{anatomy.opaque}</b> Private empires, hedge funds, crypto &amp; conglomerates ({pctW(anatomy.opaqueWealth)})</span>
-          </div>
-        </div>
 
-        <p className="lede">
-          In 2024, Jeff Bezos suggested ranking billionaires by the wealth they created for everyone else; in November 2026, David Senra and Tobi Lütke asked someone to build it.
-          Here is the full Forbes Top 100 (plus six featured mid-cap founders), audited against filings for what founders kept, what others hold, jobs, wages, taxes, and capital spent — alongside the {anatomy.heirsAndHired + anatomy.opaque} Top-100 fortunes where the person didn&apos;t build a standalone public firm.
-        </p>
-        <p className="byline">
-          Snapshot {meta.snapshot_date} · Forbes Real-Time Top 100 · <A href={REPO}>Open data &amp; pipeline</A>
-        </p>
+          <Portfolio401k
+            rankedWeightPct={rankedSp500Weight}
+            allTop100WeightPct={allTop100Sp500Weight}
+            sp500Count={top100Sp500Count}
+          />
+        </div>
       </header>
 
       <Flip initialOpen={initialOpen} />
@@ -149,8 +189,8 @@ export default function MainPage({ initialOpen }: { initialOpen?: string }) {
               <b>Mood moves the number.</b> Nvidia added {nv.market_value_wording} in a day on a CEO&apos;s return (<A href={nv.srcs[1].url}>CNBC</A>).
             </li>
             <li>
-              <b>Most of the Top 100 aren&apos;t public builders.</b> {anatomy.heirsAndHired} of the 100 inherited, divorced into, or were hired into
-              wealth; {anatomy.opaque} sit in private firms, hedge funds, crypto issuers, or restricted conglomerates.
+              <b>Most of the Top 100 aren&apos;t public builders.</b> {anatomy.heirsAndHired} of the 100 inherited, divorced into, left early,
+              or were hired into wealth; {anatomy.opaque} sit in private firms, hedge funds, crypto issuers, or restricted conglomerates.
             </li>
           </ul>
         </section>
@@ -159,15 +199,13 @@ export default function MainPage({ initialOpen }: { initialOpen?: string }) {
       <section className="prose method" id="method">
         <h2>Method</h2>
         <ul>
-          <li><b>Scope:</b> Forbes Real-Time Top 100 as of {meta.forbes_as_of}, plus six hand-picked mid-cap founders (labelled <i>Featured</i>, outside the Top-100 anatomy counts).</li>
-          <li><b>Value held by others</b> = market cap − the person&apos;s stake. Share kept = stake ÷ market cap.</li>
+          <li><b>Scope:</b> Forbes Real-Time Top 100 as of {meta.forbes_as_of}, plus six hand-picked mid-cap founders (labelled <i>Featured</i>, outside Top-100 totals).</li>
+          <li><b>Value held by others</b> = market cap − the person&apos;s stake. <b>Per $1 kept</b> = value held by others ÷ stake.</li>
           <li><b>Stakes</b> come from the latest SEC proxy, Form 4, 20-F, or European annual report where available, and from conservative Forbes / Yahoo Finance estimates for non-SEC or retired founders (marked ~ or ≤). For Up-C companies (Interactive Brokers, Blackstone), market cap includes both public shares and exchangeable partnership/LLC units.</li>
           <li><b>No credit splitting.</b> Co-founders each show their whole company, so rows don&apos;t add up. The number is the company&apos;s, not a claim that one person built it alone.</li>
-          <li><b>Ranked vs. not ranked:</b> Only founders, co-founders, and acquisition-builders of a standalone public company are ranked ({anatomy.builders} in the Top 100). Heirs, ex-spouses, hired CEOs ({anatomy.heirsAndHired}), and private/finance/crypto/conglomerate fortunes ({anatomy.opaque}) are listed separately with the reason.</li>
-          <li><b>Source tiers:</b> Every company is badged in its drawer as <i>SEC filing</i> (10-K/20-F/DEF 14A), <i>Annual report</i> (European statutory filings), or <i>Market data</i> (Yahoo Finance annual statements + corporate headcounts).</li>
-          <li><b>Jobs &amp; pay:</b> Headcount is from the latest annual filing or profile; median pay is from US Item 402(u) pay-ratio disclosures, compared against the BLS May 2025 US all-workers median of ${context.us_median_wage.value.toLocaleString("en-US")} (<A href={context.us_median_wage.src.url}>${context.us_median_wage.hourly}/hr × 2,080h</A>). Global retail/warehouse staff pull SEC medians below the US benchmark.</li>
-          <li><b>Stock-based comp</b> is GAAP grant-date expense across all employees including executives, not cash realised.</li>
-          <li><b>GDP contribution</b> = EBITDA + payroll (income approach to value added). Where companies don&apos;t disclose total payroll, payroll is jobs × median pay, a strict floor (e.g. Meta reports <A href={meta_.payroll_usd!.src.url}>{`$${(meta_.payroll_usd!.value / 1e9).toFixed(1)}B`}</A> in employee compensation vs. a ${(metaFloor / 1e9).toFixed(1)}B floor). Financial holdings (Berkshire, Blackstone, Interactive Brokers, SoftBank) omit EBITDA.</li>
+          <li><b>Ranked vs. not ranked:</b> Only founders, co-founders, and acquisition-builders who stayed to build a standalone public company are ranked ({anatomy.builders} in the Top 100). Heirs, ex-spouses, hired CEOs, early exits ({anatomy.heirsAndHired}), and private/finance/crypto/conglomerate fortunes ({anatomy.opaque}) are listed separately.</li>
+          <li><b>Jobs, pay &amp; benchmarks:</b> Headcount is from the latest annual filing or profile; median pay is from US Item 402(u) pay-ratio disclosures, shown next to the BLS May 2025 US all-workers median of ${context.us_median_wage.value.toLocaleString("en-US")} (<A href={context.us_median_wage.src.url}>${context.us_median_wage.hourly}/hr × 2,080h</A> across {(context.us_median_wage.workers / 1e6).toFixed(1)}M workers). Global cash taxes are compared against <A href={context.us_corp_tax_fy2025.src.url}>CBO&apos;s FY2025 US federal corporate tax total ($452B)</A> only as a sense of scale — company totals include non-US taxes too.</li>
+          <li><b>GDP contribution (in each drawer)</b> = EBITDA + payroll. Where companies don&apos;t disclose total payroll, payroll is jobs × median pay, a strict floor (e.g. Meta reports <A href={meta_.payroll_usd!.src.url}>{`$${(meta_.payroll_usd!.value / 1e9).toFixed(1)}B`}</A> in employee compensation vs. a ${(metaFloor / 1e9).toFixed(1)}B floor). Financial holdings (Berkshire, Blackstone, Interactive Brokers, SoftBank) omit EBITDA.</li>
           <li>Every number links to its source. Pipeline, data and tests are on <A href={REPO}>GitHub</A>.</li>
         </ul>
       </section>

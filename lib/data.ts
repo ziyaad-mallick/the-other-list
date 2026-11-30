@@ -85,12 +85,73 @@ export const ROLE: Record<string, string> = {
   heir: "Heir",
   hired: "Hired CEO",
   spouse: "Divorce settlement",
+  early_exit: "Early exit (inactive)",
   private: "Private empire",
   private_heir: "Private heir",
   hedge_fund: "Hedge fund / trading",
   crypto: "Crypto / private",
   sanctioned: "Sanctioned / restricted",
   conglomerate: "Multi-entity group",
+};
+
+export const WHAT_THEY_MAKE: Record<string, string> = {
+  TSLA: "EVs & grid batteries",
+  AMZN: "Shopping, Prime & AWS",
+  GOOGL: "Search, YouTube & Android",
+  META: "WhatsApp, Instagram & FB",
+  DELL: "PCs & data-center servers",
+  BRK: "GEICO, BNSF rail & power",
+  MSFT: "Windows, Office & Azure",
+  WMT: "Groceries & pharmacy",
+  ITX: "Zara & high-street fashion",
+  ORCL: "Databases & hospital EHRs",
+  NVDA: "AI & gaming GPUs",
+  AMX: "Latin America telecom",
+  MC: "Luxury goods & Sephora",
+  OR: "Skincare & haircare",
+  SPOT: "Music & podcasts",
+  ABNB: "Home-stay rentals",
+  SHOP: "Online shop checkout",
+  CRM: "Sales & support CRM",
+  COIN: "Crypto exchange & custody",
+  NFLX: "Global video streaming",
+  IBKR: "Online brokerage accounts",
+  BX: "Alternative asset manager",
+  HCA: "179 US acute-care hospitals",
+  NTES: "Games & Cloud Music",
+  ANET: "AI data-center switches",
+  PLTR: "Defense & enterprise AI",
+  LVS: "Singapore & Macao resorts",
+  PDD: "Pinduoduo & Temu",
+  AVGO: "AI chips & VMware",
+  UI: "UniFi Wi-Fi & networking",
+  MT: "41M tonnes steel/yr",
+  FOXA: "FOX TV, Sports & Tubi",
+  NKE: "Running shoes & apparel",
+  "9983.T": "Uniqlo clothing stores",
+  "9633.HK": "Bottled water & tea",
+  "0001.HK": "Ports, telecom & retail",
+  "0700.HK": "WeChat, payments & games",
+  "000333.SZ": "Home appliances & HVAC",
+  "9984.T": "Telecom, Arm & tech funds",
+  "300750.SZ": "EV & grid batteries",
+  "HCLTECH.NS": "Global IT & cloud services",
+  "688256.SS": "Chinese AI chips",
+  "SUNPHARMA.NS": "Prescription medicines",
+  "600346.SS": "Refining & petrochemicals",
+  "RELIANCE.NS": "Jio 5G, retail & refining",
+  "GMEXICOB.MX": "Copper mining & rail",
+  "JINDALSTEL.NS": "Structural steel & power",
+  "ANTO.L": "Chilean copper mining",
+  "005930.KS": "Galaxy phones & memory",
+};
+
+export const formatRatio = (r: number | null, upperBound = false) => {
+  if (r == null) return "—";
+  const prefix = upperBound ? "≥" : "";
+  if (r >= 10) return `${prefix}$${Math.round(r).toLocaleString("en-US")}`;
+  if (r >= 1) return `${prefix}$${r.toFixed(1)}`;
+  return `${prefix}$${r.toFixed(2)}`;
 };
 
 export const TIER_LABEL: Record<Company["source_tier"], string> = {

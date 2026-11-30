@@ -32,6 +32,19 @@ export const perEmployee = (total: number | null, jobs: number) =>
 export const indexExposure = (balance: number, weightPct: number | null) =>
   weightPct == null ? null : (balance * weightPct) / 100;
 
+/** Dollars held by other shareholders per $1 kept by the founder/family. */
+export const othersPerDollarKept = (stake: number | null, marketCap: number | null) =>
+  stake == null || stake <= 0 || marketCap == null ? null : Math.max(0, marketCap - stake) / stake;
+
+/** Combined S&P 500 weight (%) across unique public companies in the provided rows. */
+export const sp500CombinedWeight = (
+  rows: { company: string | null }[],
+  weightOf: (company: string) => number | null | undefined,
+) => {
+  const keys = [...new Set(rows.map((r) => r.company).filter((k): k is string => k != null))];
+  return keys.reduce((sum, k) => sum + (weightOf(k) ?? 0), 0);
+};
+
 /** Forbes order: positions 1..n within this list (not necessarily identical to global Forbes rank when featured rows are present). */
 export const forbesOrder = <T extends Ranked>(people: T[]) =>
   [...people].sort((a, b) => a.forbesRank - b.forbesRank || a.id.localeCompare(b.id));

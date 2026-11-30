@@ -6,12 +6,14 @@ import {
   companies,
   context,
   drawerNotes,
+  formatRatio,
   isWalton,
   money,
   people,
   ROLE,
   sharedName,
   TIER_LABEL,
+  WHAT_THEY_MAKE,
   type Person,
   type Src,
 } from "@/lib/data";
@@ -21,6 +23,7 @@ import {
   forbesOrder,
   indexExposure,
   minorityOfNetWorth,
+  othersPerDollarKept,
   perEmployee,
   rankDeltas,
   valueOrder,
@@ -32,7 +35,7 @@ type Everyday = {
   facts: { figure: string; source_type: string; quote: string; url: string; as_of: string; publisher: string }[];
 };
 
-type SortKey = "jobs" | "median" | "gdp";
+type SortKey = "jobs" | "median" | "ratio";
 type FilterCat = "all" | "builder" | "heir_or_hired" | "opaque";
 type Mode = { view: "forbes" | "value"; sort?: { key: SortKey; dir: 1 | -1 } };
 
@@ -47,13 +50,15 @@ type Row = (typeof rows)[number];
 const deltas = rankDeltas(rows);
 const rankedTop100Count = rows.filter((r) => r.ranked && r.in_top_100).length;
 const rankedAllCount = rows.filter((r) => r.ranked).length;
+const heirsTop100Count = rows.filter((r) => r.in_top_100 && r.category === "heir_or_hired").length;
+const opaqueTop100Count = rows.filter((r) => r.in_top_100 && r.category === "opaque").length;
 
 const sortVal = (r: Row, k: SortKey) => {
   if (!r.company) return null;
   const c = companies[r.company];
   if (k === "jobs") return c.jobs.value;
   if (k === "median") return c.median_pay_usd?.value ?? null;
-  return c.gdp_contribution_usd?.value ?? null;
+  return othersPerDollarKept(r.stake_usd?.value ?? null, c.market_cap_usd.value);
 };
 
 const initials = (n: string) =>
@@ -142,9 +147,11 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
       if (cat !== "all" && r.category !== cat) return false;
       if (q) {
         const coName = r.company ? companies[r.company].name.toLowerCase() : "";
+        const what = r.company ? (WHAT_THEY_MAKE[r.company] ?? "").toLowerCase() : "";
         const hit =
           r.name.toLowerCase().includes(q) ||
           coName.includes(q) ||
+          what.includes(q) ||
           (r.company ?? "").toLowerCase().includes(q) ||
           r.country.toLowerCase().includes(q) ||
           r.forbes.forbes_source.toLowerCase().includes(q);
@@ -165,8 +172,11 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
           if (y == null) return -1;
           return (y - x) * dir;
         });
-      const { unique, counts } = dedupeByCompany(sorted);
-      return { ordered: unique, companyCounts: counts };
+      if (key === "jobs" || key === "median") {
+        const { unique, counts } = dedupeByCompany(sorted);
+        return { ordered: unique, companyCounts: counts };
+      }
+      return { ordered: sorted, companyCounts: new Map<string, number>() };
     }
 
     const list = mode.view === "forbes" ? forbesOrder(base) : valueOrder(base);
@@ -174,6 +184,7 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
   }, [mode, cat, showFeatured, query]);
 
   const isValue = mode.view === "value" && !mode.sort;
+  const isCompanySort = mode.sort?.key === "jobs" || mode.sort?.key === "median";
   const firstUnrankedPublic = isValue ? ordered.findIndex((r) => !r.ranked && r.company != null) : -1;
   const firstOpaque = isValue ? ordered.findIndex((r) => r.company == null) : -1;
 
@@ -200,7 +211,7 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
           </button>
         </div>
         <div className="hints">
-          <span>Click any row for filing sources, footprint &amp; 401(k) stake</span>
+          <span>Click any row for filings, taxes, GDP &amp; 401(k)</span>
           <nav>
             <a href="#others">Who are &ldquo;the others&rdquo;?</a> · <a href="#against">Case against</a> · <a href="#method">Method</a>
           </nav>
@@ -213,16 +224,11 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
             [
               ["all", `All (${showFeatured ? rows.length : 100})`],
               ["builder", `Ranked builders (${showFeatured ? rankedAllCount : rankedTop100Count})`],
-              ["heir_or_hired", "Heirs & hired (33)"],
-              ["opaque", "Private, finance & crypto (30)"],
+              ["heir_or_hired", `Heirs, hired & early exit (${heirsTop100Count})`],
+              ["opaque", `Private, finance & crypto (${opaqueTop100Count})`],
             ] as [FilterCat, string][]
           ).map(([k, lbl]) => (
-            <button
-              key={k}
-              type="button"
-              className={`fpill ${cat === k ? "on" : ""}`}
-              onClick={() => setCat(k)}
-            >
+            <button key={k} type="button" className={`fpill ${cat === k ? "on" : ""}`} onClick={() => setCat(k)}>
               {lbl}
             </button>
           ))}
@@ -238,7 +244,7 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
         <input
           type="search"
           className="search-box"
-          placeholder="Filter person, company, country…"
+          placeholder="Filter person, product, company…"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           aria-label="Filter list"
@@ -246,29 +252,28 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
       </div>
 
       <p className="footnote">
-        <sup className="mark">*</sup>Forbes net worth includes assets outside this public company; share kept and held by others cover the listed company only.
+        <sup className="mark">*</sup>Forbes net worth includes assets outside this company; share kept, held by others, and per-$1-kept cover the listed company only.
       </p>
-      {mode.sort && (
+      {isCompanySort && (
         <p className="floor-note">
           Sorted by company metric (1 row per public company — co-founders &amp; family rows grouped).
-          {mode.sort.key === "gdp" && " Floor rows (US firms that don't report total payroll) are understated: payroll = jobs × median pay."}
         </p>
       )}
 
       <div className="grid head" role="row">
         <span>#</span>
-        <span>Person · company</span>
+        <span>Person · what they built</span>
         <span className="num">Net worth</span>
         <span className="num">Share kept</span>
         <span className="num strong">Held by others</span>
+        <button className="num hide-md" onClick={() => sortBy("ratio")} title="Dollars held by other shareholders per $1 kept by the founder">
+          Per $1 kept{arrow("ratio")}
+        </button>
         <button className="num hide-sm" onClick={() => sortBy("jobs")}>
           Jobs{arrow("jobs")}
         </button>
-        <button className="num hide-md" onClick={() => sortBy("median")}>
+        <button className="num hide-md" onClick={() => sortBy("median")} title="Compared to the $50,980 US all-workers median (BLS May 2025)">
           Median pay{arrow("median")}
-        </button>
-        <button className="num hide-md" onClick={() => sortBy("gdp")}>
-          GDP contrib.{arrow("gdp")}
         </button>
         <span aria-hidden />
       </div>
@@ -287,18 +292,20 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
                 ? r.value_rank
                 : "–"
               : r.forbes.rank;
-          const coGroupCount = r.company && mode.sort ? companyCounts.get(r.company) ?? 1 : 1;
+          const coGroupCount = r.company && isCompanySort ? companyCounts.get(r.company) ?? 1 : 1;
+          const ratio = c && r.stake_usd ? othersPerDollarKept(r.stake_usd.value, c.market_cap_usd.value) : null;
+          const payMult = c?.median_pay_usd ? vsUsMedian(c.median_pay_usd.value, context.us_median_wage.value) : null;
 
           return (
             <Fragment key={r.id}>
               {i === firstUnrankedPublic && (
                 <motion.div layout className="group-label">
-                  Not ranked: heirs, ex-spouses &amp; hired executives at public companies (their companies&apos; numbers still show)
+                  Not ranked: heirs, ex-spouses, hired executives &amp; early exits at public companies
                 </motion.div>
               )}
               {i === firstOpaque && (
                 <motion.div layout className="group-label">
-                  Not ranked: private empires, private heirs, hedge funds, crypto &amp; multi-entity conglomerates (no single verifiable public cap)
+                  Not ranked: private empires, private heirs, hedge funds, crypto &amp; multi-entity conglomerates
                 </motion.div>
               )}
               <motion.div
@@ -323,9 +330,12 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
                   <span>
                     <span className="name">{r.name}</span>
                     <span className="meta">
-                      {c ? c.name : r.forbes.forbes_source} · <span className={`role role-${r.role}`}>{ROLE[r.role]}</span>
+                      <b>{c ? c.name : r.forbes.forbes_source}</b>
+                      {c && WHAT_THEY_MAKE[c.key] && <span className="what-tag">· {WHAT_THEY_MAKE[c.key]}</span>}
+                      <span>·</span>
+                      <span className={`role role-${r.role}`}>{ROLE[r.role]}</span>
                       {!c && <span className="pill">{r.country}</span>}
-                      {shared && !mode.sort && r.company && <span className="pill">shared {sharedName[r.company] ?? c?.name} figure</span>}
+                      {shared && !isCompanySort && r.company && <span className="pill">shared {sharedName[r.company] ?? c?.name} figure</span>}
                       {coGroupCount > 1 && <span className="pill">+{coGroupCount - 1} in list</span>}
                       {r.featured && <span className="pill">Featured</span>}
                       {r.badge && <span className="pill accent">{r.badge}</span>}
@@ -354,6 +364,9 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
                 <span className="num strong">
                   {r.value_held_by_others_usd != null ? money(r.value_held_by_others_usd) : <span className="na">—</span>}
                 </span>
+                <span className="num hide-md">
+                  {ratio != null ? formatRatio(ratio, r.stake_usd?.upper_bound) : <span className="na">—</span>}
+                </span>
                 <span className="num hide-sm">
                   {c ? (
                     <>
@@ -367,27 +380,14 @@ export default function Flip({ initialOpen }: { initialOpen?: string }) {
                 <span className="num hide-md">
                   {c ? (
                     c.median_pay_usd ? (
-                      money(c.median_pay_usd.value)
+                      <span className="pay-cell">
+                        <span>{money(c.median_pay_usd.value)}</span>
+                        {payMult != null && <span className="pay-mult">{payMult.toFixed(1)}× US</span>}
+                      </span>
                     ) : c.average_pay_usd ? (
                       <span title="Company-reported global average pay (median not disclosed)">~{money(c.average_pay_usd.value)} avg</span>
                     ) : (
                       <span className="na">not disclosed</span>
-                    )
-                  ) : (
-                    <span className="na">—</span>
-                  )}
-                </span>
-                <span className="num hide-md">
-                  {c ? (
-                    c.gdp_contribution_usd ? (
-                      <>
-                        {money(c.gdp_contribution_usd.value)}
-                        <span className={`tag ${c.gdp_contribution_usd.method}`}>
-                          {c.gdp_contribution_usd.method === "floor" ? "floor" : "reported"}
-                        </span>
-                      </>
-                    ) : (
-                      <span className="na">n/a</span>
                     )
                   ) : (
                     <span className="na">—</span>

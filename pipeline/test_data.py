@@ -90,7 +90,7 @@ def test_top_100_and_featured_complete():
     for p in PEOPLE:
         assert p["role"] in {
             "founder", "cofounder", "acquirer",
-            "heir", "hired", "spouse",
+            "heir", "hired", "spouse", "early_exit",
             "private", "private_heir", "hedge_fund", "crypto", "sanctioned", "conglomerate",
         }
         assert p["ranked"] == (p["role"] in {"founder", "cofounder", "acquirer"})
