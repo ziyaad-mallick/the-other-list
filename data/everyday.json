@@ -610,5 +610,614 @@
     "publisher": "LVMH 2025 annual results"
    }
   ]
+ },
+ "IBKR": {
+  "text": "Online brokerage accounts used by individual traders, advisors and funds across 200+ countries and territories to buy stocks, options, futures and currencies.",
+  "facts": [
+   {
+    "figure": "~4.4M cleared customer accounts",
+    "source_type": "Company-reported",
+    "quote": "We currently service approximately 4.4 million cleared customer accounts and have customers residing in over 200 countries and territories",
+    "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+    "as_of": "2026-02-27",
+    "publisher": "Interactive Brokers FY2025 Form 10-K"
+   },
+   {
+    "figure": "$2.15B customer commissions (2025)",
+    "source_type": "Company-reported",
+    "quote": "Commissions for the current year increased $452 million, or 27%, compared to the prior year, to $2,149 million",
+    "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+    "as_of": "2026-02-27",
+    "publisher": "Interactive Brokers FY2025 Form 10-K"
+   }
+  ]
+ },
+ "BX": {
+  "text": "The world's largest alternative asset manager: invests pension, university endowment and sovereign funds into real estate, private equity, credit and infrastructure.",
+  "facts": [
+   {
+    "figure": "World's largest alternative asset manager",
+    "source_type": "Company-reported",
+    "quote": "Blackstone is the world's largest alternative asset manager ... Real Estate, Private Equity, Credit & Insurance and Multi-Asset Investing",
+    "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+    "as_of": "2026-02-27",
+    "publisher": "Blackstone FY2025 Form 10-K"
+   },
+   {
+    "figure": "$14.5B annual revenue (2025)",
+    "source_type": "Company-reported",
+    "quote": "Total Revenues: $14,450 million (FY2025 Consolidated Statements of Operations)",
+    "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+    "as_of": "2026-02-27",
+    "publisher": "Blackstone FY2025 Form 10-K"
+   }
+  ]
+ },
+ "HCA": {
+  "text": "Emergency rooms, surgeries, maternity wards and outpatient clinics across 179 acute-care US and UK hospitals staffed by ~320,000 workers.",
+  "facts": [
+   {
+    "figure": "179 acute-care hospitals, 50,436 beds",
+    "source_type": "Company-reported",
+    "quote": "At December 31, 2025, we owned and operated 179 general, acute care hospitals with 50,436 licensed beds.",
+    "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+    "as_of": "2026-02-10",
+    "publisher": "HCA Healthcare FY2025 Form 10-K"
+   },
+   {
+    "figure": "~320,000 hospital & clinic staff",
+    "source_type": "Company-reported",
+    "quote": "Our workforce consists of approximately 320,000 employees (as of December 31, 2025)",
+    "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+    "as_of": "2026-02-10",
+    "publisher": "HCA Healthcare FY2025 Form 10-K"
+   }
+  ]
+ },
+ "NTES": {
+  "text": "Online and mobile games, NetEase Cloud Music streaming, and Youdao language and study tools across China and global app stores.",
+  "facts": [
+   {
+    "figure": "RMB 112.6B annual revenue (2025)",
+    "source_type": "Company-reported",
+    "quote": "Net revenues RMB 112.6 billion in 2025 across games, Cloud Music and Youdao.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
+    "as_of": "2026-04-15",
+    "publisher": "NetEase FY2025 Form 20-F"
+   },
+   {
+    "figure": "25,382 full-time employees",
+    "source_type": "Company-reported",
+    "quote": "As of December 31, 2023, 2024 and 2025, we had 29,128, 26,028 and 25,382 full-time employees, respectively.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
+    "as_of": "2026-04-15",
+    "publisher": "NetEase FY2025 Form 20-F"
+   }
+  ]
+ },
+ "ANET": {
+  "text": "High-speed Ethernet switches and routing software inside the data centres that run cloud services and large AI training clusters.",
+  "facts": [
+   {
+    "figure": "800G Ethernet AI networking switches",
+    "source_type": "Company-reported",
+    "quote": "The Arista Etherlink portfolio comprises a family of over twenty products designed to support the diverse range of AI Scale Out and Scale Across use cases",
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+    "as_of": "2026-02-17",
+    "publisher": "Arista Networks FY2025 Form 10-K"
+   },
+   {
+    "figure": "$9.0B revenue, $1.2B R&D (2025)",
+    "source_type": "Company-reported",
+    "quote": "Total revenue $9,006M and R&D expense $1,237M in FY2025.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+    "as_of": "2026-02-17",
+    "publisher": "Arista Networks FY2025 Form 10-K"
+   }
+  ]
+ },
+ "PLTR": {
+  "text": "Data-integration and AI decision software (Gotham, Foundry, AIP) used by Western militaries, intelligence agencies, airlines and manufacturers.",
+  "facts": [
+   {
+    "figure": "954 government & commercial customers",
+    "source_type": "Company-reported",
+    "quote": "We work with many of the world's leading government and commercial institutions. As of December 31, 2025, we had 954 customers.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+    "as_of": "2026-02-17",
+    "publisher": "Palantir FY2025 Form 10-K"
+   },
+   {
+    "figure": "$4.48B annual revenue (2025)",
+    "source_type": "Company-reported",
+    "quote": "Revenue $4,475 million in FY2025 across government and commercial contracts.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+    "as_of": "2026-02-17",
+    "publisher": "Palantir FY2025 Form 10-K"
+   }
+  ]
+ },
+ "LVS": {
+  "text": "Destination casino resorts, convention halls and hotels in Macao (The Venetian Macao, The Londoner) and Singapore (Marina Bay Sands).",
+  "facts": [
+   {
+    "figure": "Marina Bay Sands & Macao resorts",
+    "source_type": "Company-reported",
+    "quote": "Through our 74.80% ownership of Sands China Ltd., we own and operate a collection of Integrated Resorts in Macao, alongside Marina Bay Sands in Singapore.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+    "as_of": "2026-02-06",
+    "publisher": "Las Vegas Sands FY2025 Form 10-K"
+   },
+   {
+    "figure": "~41,500 hospitality staff",
+    "source_type": "Company-reported",
+    "quote": "We directly employ approximately 41,500 employees worldwide, including approximately 41,000 full-time employees.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+    "as_of": "2026-02-06",
+    "publisher": "Las Vegas Sands FY2025 Form 10-K"
+   }
+  ]
+ },
+ "PDD": {
+  "text": "Bargain online marketplaces connecting factories and farms directly to shoppers: Pinduoduo inside China and Temu across North America and Europe.",
+  "facts": [
+   {
+    "figure": "RMB 431.8B annual revenue (2025)",
+    "source_type": "Company-reported",
+    "quote": "Total revenues RMB 431,846 million from online marketing and transaction services on Pinduoduo and Temu.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm",
+    "as_of": "2026-04-29",
+    "publisher": "PDD Holdings FY2025 Form 20-F"
+   },
+   {
+    "figure": "25,474 employees",
+    "source_type": "Company-reported",
+    "quote": "As of December 31, 2025, we had a total of 25,474 employees.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm",
+    "as_of": "2026-04-29",
+    "publisher": "PDD Holdings FY2025 Form 20-F"
+   }
+  ]
+ },
+ "AVGO": {
+  "text": "Custom AI accelerators, Wi-Fi and broadband chips inside phones and routers, plus VMware enterprise virtualisation software.",
+  "facts": [
+   {
+    "figure": "$63.9B revenue, $11.0B R&D (FY2025)",
+    "source_type": "Company-reported",
+    "quote": "Net revenue $63,887M and R&D expense $10,977M in FY2025 across semiconductors and infrastructure software.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "as_of": "2025-12-18",
+    "publisher": "Broadcom FY2025 Form 10-K"
+   },
+   {
+    "figure": "~33,000 staff (57% in R&D)",
+    "source_type": "Company-reported",
+    "quote": "As of November 2, 2025, we had approximately 33,000 employees worldwide, with approximately 57% in research and development roles.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+    "as_of": "2025-12-18",
+    "publisher": "Broadcom FY2025 Form 10-K"
+   }
+  ]
+ },
+ "UI": {
+  "text": "UniFi Wi-Fi access points, switches and cameras used by small offices, hotels and homes, plus fixed-wireless links for rural ISPs.",
+  "facts": [
+   {
+    "figure": "$3.27B networking gear sold (FY2026)",
+    "source_type": "Company-reported",
+    "quote": "Revenues of $3,270M across Enterprise Technology (UniFi) and Service Provider platforms.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm",
+    "as_of": "2026-08-21",
+    "publisher": "Ubiquiti FY2026 Form 10-K"
+   },
+   {
+    "figure": "100+ distributors & direct webstores",
+    "source_type": "Company-reported",
+    "quote": "We sell equipment worldwide through a network of over 100 distributors, on-line retailers and direct to customers through our webstores.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm",
+    "as_of": "2026-08-21",
+    "publisher": "Ubiquiti FY2026 Form 10-K"
+   }
+  ]
+ },
+ "MT": {
+  "text": "Steel rolled for cars, bridges, wind turbines and appliances across 14 steelmaking countries and 126 customer markets.",
+  "facts": [
+   {
+    "figure": "41.2M tonnes crude steel (2025)",
+    "source_type": "Company-reported",
+    "quote": "41.2 million tonnes of crude steel were produced ... ArcelorMittal has steel-making operations in 14 countries, serving customers in approximately 126 countries.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+    "as_of": "2026-03-06",
+    "publisher": "ArcelorMittal FY2025 Form 20-F"
+   },
+   {
+    "figure": "~125,554 FTE workers",
+    "source_type": "Company-reported",
+    "quote": "approximately 125,554 full time equivalent (FTE) employees",
+    "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+    "as_of": "2026-03-06",
+    "publisher": "ArcelorMittal FY2025 Form 20-F"
+   }
+  ]
+ },
+ "FOXA": {
+  "text": "Live NFL and baseball broadcasts on the FOX network, Fox News cable channels, 29 local US TV stations, and free ad-supported streaming on Tubi.",
+  "facts": [
+   {
+    "figure": "FOX network, 29 TV stations & Tubi",
+    "source_type": "Company-reported",
+    "quote": "FOX broadcast network, advertising-supported video-on-demand (AVOD) service Tubi, and 29 full power broadcast television stations.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+    "as_of": "2026-08-06",
+    "publisher": "Fox Corp FY2026 Form 10-K"
+   },
+   {
+    "figure": "$17.1B revenue (FY2026)",
+    "source_type": "Company-reported",
+    "quote": "Total revenues $17,126 million for fiscal year ended June 30, 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+    "as_of": "2026-08-06",
+    "publisher": "Fox Corp FY2026 Form 10-K"
+   }
+  ]
+ },
+ "NKE": {
+  "text": "Running shoes, basketball sneakers and athletic gear (Nike, Jordan, Converse) sold in stores and online across 40+ markets.",
+  "facts": [
+   {
+    "figure": "$29.5B in footwear (FY2026)",
+    "source_type": "Company-reported",
+    "quote": "NIKE Brand Footwear revenues: $29,525 million in fiscal 2026.",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+    "as_of": "2026-07-15",
+    "publisher": "Nike FY2026 Form 10-K"
+   },
+   {
+    "figure": "~73,000 global staff",
+    "source_type": "Company-reported",
+    "quote": "As of May 31, 2026, we had approximately 73,000 employees worldwide, including retail and part-time employees.",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+    "as_of": "2026-07-15",
+    "publisher": "Nike FY2026 Form 10-K"
+   }
+  ]
+ },
+ "9983.T": {
+  "text": "Everyday basics, winter thermals (Heattech) and outerwear at Uniqlo, GU and Theory stores across Japan, Asia, Europe and North America.",
+  "facts": [
+   {
+    "figure": "JPY 3.40T annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (JPY 3.40T annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/9983.T/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (9983.T)"
+   },
+   {
+    "figure": "60,935 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (60,935 employees).",
+    "url": "https://finance.yahoo.com/quote/9983.T/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (9983.T)"
+   }
+  ]
+ },
+ "9633.HK": {
+  "text": "Bottled spring water, unsweetened ready-to-drink teas and juices sold in supermarkets and corner shops across China.",
+  "facts": [
+   {
+    "figure": "CNY 52.6B annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (CNY 52.6B annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/9633.HK/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (9633.HK)"
+   },
+   {
+    "figure": "30,000 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (30,000 employees).",
+    "url": "https://finance.yahoo.com/quote/9633.HK/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (9633.HK)"
+   }
+  ]
+ },
+ "0001.HK": {
+  "text": "Container ports, Three/3 mobile telecom networks, European drugstores (Watsons/Superdrug) and regulated UK/Australian utilities.",
+  "facts": [
+   {
+    "figure": "HKD 280.0B annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (HKD 280.0B annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/0001.HK/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (0001.HK)"
+   },
+   {
+    "figure": "322,555 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (322,555 employees).",
+    "url": "https://finance.yahoo.com/quote/0001.HK/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (0001.HK)"
+   }
+  ]
+ },
+ "0700.HK": {
+  "text": "WeChat messaging and mobile payments for over a billion people, plus games, cloud hosting and video/music streaming.",
+  "facts": [
+   {
+    "figure": "CNY 751.8B annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (CNY 751.8B annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/0700.HK/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (0700.HK)"
+   },
+   {
+    "figure": "119,398 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (119,398 employees).",
+    "url": "https://finance.yahoo.com/quote/0700.HK/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (0700.HK)"
+   }
+  ]
+ },
+ "000333.SZ": {
+  "text": "Air conditioners, refrigerators, washing machines and kitchen appliances (Midea, Toshiba Lifestyle, Kuka robotics) in homes and factories.",
+  "facts": [
+   {
+    "figure": "CNY 458.5B annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (CNY 458.5B annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/000333.SZ/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (000333.SZ)"
+   },
+   {
+    "figure": "198,570 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (198,570 employees).",
+    "url": "https://finance.yahoo.com/quote/000333.SZ/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (000333.SZ)"
+   }
+  ]
+ },
+ "9984.T": {
+  "text": "Mobile telecom in Japan (SoftBank Corp), chip-design IP licensing (Arm) and venture stakes via Vision Funds.",
+  "facts": [
+   {
+    "figure": "JPY 7.80T annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (JPY 7.80T annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/9984.T/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (9984.T)"
+   },
+   {
+    "figure": "73,677 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (73,677 employees).",
+    "url": "https://finance.yahoo.com/quote/9984.T/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (9984.T)"
+   }
+  ]
+ },
+ "300750.SZ": {
+  "text": "Lithium-ion batteries powering a large share of the world's electric cars, buses and utility grid-storage banks.",
+  "facts": [
+   {
+    "figure": "CNY 423.7B annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (CNY 423.7B annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/300750.SZ/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (300750.SZ)"
+   },
+   {
+    "figure": "185,839 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (185,839 employees).",
+    "url": "https://finance.yahoo.com/quote/300750.SZ/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (300750.SZ)"
+   }
+  ]
+ },
+ "HCLTECH.NS": {
+  "text": "IT consulting, cloud infrastructure management and engineering R&D services run for banks, manufacturers and healthcare firms worldwide.",
+  "facts": [
+   {
+    "figure": "INR 1.30T annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (INR 1.30T annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/HCLTECH.NS/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (HCLTECH.NS)"
+   },
+   {
+    "figure": "227,181 permanent staff",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (227,181 permanent staff).",
+    "url": "https://www.hcltech.com/sites/default/files/documents/resources/integrated-annual-report/hcltech-iar-2026.pdf",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (HCLTECH.NS)"
+   }
+  ]
+ },
+ "688256.SS": {
+  "text": "Domestic AI training and inference accelerator chips designed for Chinese data centres and edge servers.",
+  "facts": [
+   {
+    "figure": "CNY 6.50B annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (CNY 6.50B annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/688256.SS/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (688256.SS)"
+   },
+   {
+    "figure": "1,107 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (1,107 employees).",
+    "url": "https://finance.yahoo.com/quote/688256.SS/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (688256.SS)"
+   }
+  ]
+ },
+ "SUNPHARMA.NS": {
+  "text": "Generic prescription medicines, specialty dermatology/eye drugs and active pharmaceutical ingredients sold in 100+ countries.",
+  "facts": [
+   {
+    "figure": "INR 582.2B annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (INR 582.2B annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (SUNPHARMA.NS)"
+   },
+   {
+    "figure": "47,000 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (47,000 employees).",
+    "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (SUNPHARMA.NS)"
+   }
+  ]
+ },
+ "600346.SS": {
+  "text": "Refined fuels, petrochemicals and polyester fibres used across textiles, packaging and industrial manufacturing in China.",
+  "facts": [
+   {
+    "figure": "CNY 201.1B annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (CNY 201.1B annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/600346.SS/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (600346.SS)"
+   },
+   {
+    "figure": "37,368 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (37,368 employees).",
+    "url": "https://finance.yahoo.com/quote/600346.SS/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (600346.SS)"
+   }
+  ]
+ },
+ "RELIANCE.NS": {
+  "text": "4G/5G mobile data (Jio), grocery and electronics retail stores, and refined transport fuels across India.",
+  "facts": [
+   {
+    "figure": "INR 10.57T annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (INR 10.57T annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/RELIANCE.NS/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (RELIANCE.NS)"
+   },
+   {
+    "figure": "419,911 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (419,911 employees).",
+    "url": "https://finance.yahoo.com/quote/RELIANCE.NS/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (RELIANCE.NS)"
+   }
+  ]
+ },
+ "GMEXICOB.MX": {
+  "text": "Copper and molybdenum mining, freight rail lines across Mexico, and heavy infrastructure engineering.",
+  "facts": [
+   {
+    "figure": "USD 18.2B annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (USD 18.2B annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (GMEXICOB.MX)"
+   },
+   {
+    "figure": "32,480 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (32,480 employees).",
+    "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (GMEXICOB.MX)"
+   }
+  ]
+ },
+ "JINDALSTEL.NS": {
+  "text": "Structural steel rails, plates and power generation supplying Indian railways, bridges and heavy construction.",
+  "facts": [
+   {
+    "figure": "INR 435.6B annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (INR 435.6B annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (JINDALSTEL.NS)"
+   },
+   {
+    "figure": "5,796 direct employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (5,796 direct employees).",
+    "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (JINDALSTEL.NS)"
+   }
+  ]
+ },
+ "ANTO.L": {
+  "text": "Copper mines in Chile producing refined copper cathodes used in power grids, EVs and building wiring.",
+  "facts": [
+   {
+    "figure": "USD 8.62B annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (USD 8.62B annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/ANTO.L/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (ANTO.L)"
+   },
+   {
+    "figure": "8,457 employees",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (8,457 employees).",
+    "url": "https://finance.yahoo.com/quote/ANTO.L/profile/",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (ANTO.L)"
+   }
+  ]
+ },
+ "005930.KS": {
+  "text": "Galaxy smartphones, DRAM and NAND memory chips inside servers and laptops, OLED screens and home appliances.",
+  "facts": [
+   {
+    "figure": "KRW 333.6T annual revenue",
+    "source_type": "Company-reported",
+    "quote": "Reported latest annual revenue (KRW 333.6T annual revenue) via financial statements.",
+    "url": "https://finance.yahoo.com/quote/005930.KS/financials/",
+    "as_of": "2026-11-30",
+    "publisher": "Yahoo Finance financials (005930.KS)"
+   },
+   {
+    "figure": "259,149 employees worldwide",
+    "source_type": "Company-reported",
+    "quote": "Reported global workforce (259,149 employees worldwide).",
+    "url": "https://www.samsung.com/global/sustainability/media/pdf/Samsung_Electronics_Sustainability_Report_2026_ENG.pdf",
+    "as_of": "2026-11-30",
+    "publisher": "Corporate report / profile (005930.KS)"
+   }
+  ]
  }
 }

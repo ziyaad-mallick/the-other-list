@@ -1,170 +1,956 @@
 {
   "elon-musk": {
     "rank": 1,
-    "net_worth_usd": 825279210000,
+    "net_worth_usd": 862784027000,
     "forbes_source": "Tesla, SpaceX",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/elon-musk/"
   },
   "jeff-bezos": {
     "rank": 2,
-    "net_worth_usd": 371664029000,
+    "net_worth_usd": 373294343000,
     "forbes_source": "Amazon",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/jeff-bezos/"
   },
   "larry-page": {
     "rank": 3,
-    "net_worth_usd": 231881384000,
+    "net_worth_usd": 228576640000,
     "forbes_source": "Google",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/larry-page/"
   },
-  "sergey-brin": {
-    "rank": 4,
-    "net_worth_usd": 213489937000,
-    "forbes_source": "Google",
-    "as_of": "2026-11-24",
-    "url": "https://www.forbes.com/profile/sergey-brin/"
-  },
   "mark-zuckerberg": {
-    "rank": 5,
-    "net_worth_usd": 203855717000,
+    "rank": 4,
+    "net_worth_usd": 216108457000,
     "forbes_source": "Facebook",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/mark-zuckerberg/"
+  },
+  "sergey-brin": {
+    "rank": 5,
+    "net_worth_usd": 210454856000,
+    "forbes_source": "Google",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/sergey-brin/"
   },
   "michael-dell": {
     "rank": 6,
-    "net_worth_usd": 186986695000,
+    "net_worth_usd": 194586019000,
     "forbes_source": "Dell Technologies",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/michael-dell/"
   },
   "warren-buffett": {
     "rank": 7,
-    "net_worth_usd": 158672193000,
+    "net_worth_usd": 159826145000,
     "forbes_source": "Berkshire Hathaway",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/warren-buffett/"
   },
-  "steve-ballmer": {
-    "rank": 8,
-    "net_worth_usd": 155339322000,
-    "forbes_source": "Microsoft",
-    "as_of": "2026-11-24",
-    "url": "https://www.forbes.com/profile/steve-ballmer/"
-  },
   "rob-walton": {
-    "rank": 9,
-    "net_worth_usd": 153935003000,
+    "rank": 8,
+    "net_worth_usd": 155064549000,
     "forbes_source": "Walmart",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/rob-walton/"
+  },
+  "steve-ballmer": {
+    "rank": 9,
+    "net_worth_usd": 154345747000,
+    "forbes_source": "Microsoft",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/steve-ballmer/"
   },
   "jim-walton": {
     "rank": 10,
-    "net_worth_usd": 150693914000,
+    "net_worth_usd": 151820832000,
     "forbes_source": "Walmart",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/jim-walton/"
   },
   "amancio-ortega": {
-    "rank": 12,
-    "net_worth_usd": 146539084000,
+    "rank": 11,
+    "net_worth_usd": 147702896000,
     "forbes_source": "Zara",
-    "as_of": "2026-11-24",
+    "country": "Spain",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/amancio-ortega/"
   },
   "larry-ellison": {
-    "rank": 11,
-    "net_worth_usd": 148432063000,
+    "rank": 12,
+    "net_worth_usd": 146023081000,
     "forbes_source": "Oracle",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/larry-ellison/"
   },
   "alice-walton": {
     "rank": 13,
-    "net_worth_usd": 139993064000,
+    "net_worth_usd": 141093511000,
     "forbes_source": "Walmart",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/alice-walton/"
   },
   "jensen-huang": {
     "rank": 14,
-    "net_worth_usd": 133797754000,
+    "net_worth_usd": 131370209000,
     "forbes_source": "Nvidia",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/jensen-huang/"
   },
   "carlos-slim-helu": {
     "rank": 15,
-    "net_worth_usd": 122970643000,
+    "net_worth_usd": 122593640000,
     "forbes_source": "Telecom",
-    "as_of": "2026-11-24",
+    "country": "Mexico",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/carlos-slim-helu/"
   },
   "bill-gates": {
     "rank": 16,
-    "net_worth_usd": 119562263000,
+    "net_worth_usd": 120720955000,
     "forbes_source": "Microsoft",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/bill-gates/"
   },
   "bernard-arnault": {
     "rank": 17,
-    "net_worth_usd": 116579588000,
+    "net_worth_usd": 118777805000,
     "forbes_source": "LVMH",
-    "as_of": "2026-11-24",
+    "country": "France",
+    "self_made": null,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/bernard-arnault/"
+  },
+  "changpeng-zhao": {
+    "rank": 18,
+    "net_worth_usd": 114611309000,
+    "forbes_source": "Cryptocurrency exchange",
+    "country": "Canada",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/changpeng-zhao/"
   },
   "francoise-bettencourt-meyers": {
     "rank": 19,
-    "net_worth_usd": 101227035000,
+    "net_worth_usd": 102214919000,
     "forbes_source": "L'Oréal",
-    "as_of": "2026-11-24",
+    "country": "France",
+    "self_made": null,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/francoise-bettencourt-meyers/"
   },
+  "mukesh-ambani": {
+    "rank": 20,
+    "net_worth_usd": 96397288000,
+    "forbes_source": "Diversified",
+    "country": "India",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/mukesh-ambani/"
+  },
+  "michael-bloomberg": {
+    "rank": 21,
+    "net_worth_usd": 94920000000,
+    "forbes_source": "Bloomberg LP",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/michael-bloomberg/"
+  },
+  "thomas-peterffy": {
+    "rank": 22,
+    "net_worth_usd": 91407072000,
+    "forbes_source": "Discount brokerage",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/thomas-peterffy/"
+  },
+  "giancarlo-devasini": {
+    "rank": 23,
+    "net_worth_usd": 89300000000,
+    "forbes_source": "Cryptocurrency",
+    "country": "Italy",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/giancarlo-devasini/"
+  },
+  "julia-koch": {
+    "rank": 24,
+    "net_worth_usd": 84627000000,
+    "forbes_source": "Koch, Inc.",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/julia-koch/"
+  },
+  "zhang-yiming": {
+    "rank": 25,
+    "net_worth_usd": 84000000000,
+    "forbes_source": "TikTok",
+    "country": "China",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/zhang-yiming/"
+  },
+  "gautam-adani": {
+    "rank": 26,
+    "net_worth_usd": 82877559000,
+    "forbes_source": "Infrastructure, commodities",
+    "country": "India",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/gautam-adani-1/"
+  },
+  "jeff-yass": {
+    "rank": 27,
+    "net_worth_usd": 77790000000,
+    "forbes_source": "Trading, investments",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/jeff-yass/"
+  },
+  "charles-koch": {
+    "rank": 28,
+    "net_worth_usd": 76942000000,
+    "forbes_source": "Koch, Inc.",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/charles-koch/"
+  },
+  "tadashi-yanai": {
+    "rank": 29,
+    "net_worth_usd": 71736255000,
+    "forbes_source": "Fashion retail",
+    "country": "Japan",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/tadashi-yanai/"
+  },
+  "zhong-shanshan": {
+    "rank": 30,
+    "net_worth_usd": 65985962000,
+    "forbes_source": "Beverages, pharmaceuticals",
+    "country": "China",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/zhong-shanshan/"
+  },
+  "dieter-schwarz": {
+    "rank": 31,
+    "net_worth_usd": 61863082000,
+    "forbes_source": "Retail",
+    "country": "Germany",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/dieter-schwarz/"
+  },
+  "liang-wenfeng": {
+    "rank": 32,
+    "net_worth_usd": 59476479000,
+    "forbes_source": "AI, hedge fund",
+    "country": "China",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/liang-wenfeng/"
+  },
+  "ken-griffin": {
+    "rank": 33,
+    "net_worth_usd": 56088933000,
+    "forbes_source": "Hedge funds",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/ken-griffin/"
+  },
+  "german-larrea": {
+    "rank": 34,
+    "net_worth_usd": 55738116000,
+    "forbes_source": "Mining",
+    "country": "Mexico",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/german-larrea-mota-velasco/"
+  },
+  "aliko-dangote": {
+    "rank": 35,
+    "net_worth_usd": 53806083000,
+    "forbes_source": "Cement, sugar",
+    "country": "Nigeria",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/aliko-dangote/"
+  },
+  "lukas-walton": {
+    "rank": 36,
+    "net_worth_usd": 51838628000,
+    "forbes_source": "Walmart ",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/lukas-walton/"
+  },
+  "jacqueline-mars": {
+    "rank": 37,
+    "net_worth_usd": 50348000000,
+    "forbes_source": "Candy, pet food",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/jacqueline-mars/"
+  },
+  "john-mars": {
+    "rank": 37,
+    "net_worth_usd": 50348000000,
+    "forbes_source": "Candy, pet food",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/john-mars/"
+  },
+  "li-ka-shing": {
+    "rank": 39,
+    "net_worth_usd": 48046948000,
+    "forbes_source": "Diversified",
+    "country": "Hong Kong",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/li-ka-shing/"
+  },
+  "eric-schmidt": {
+    "rank": 40,
+    "net_worth_usd": 47520113000,
+    "forbes_source": "Google",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/eric-schmidt/"
+  },
+  "giovanni-ferrero": {
+    "rank": 41,
+    "net_worth_usd": 45173395000,
+    "forbes_source": "Nutella, chocolates",
+    "country": "Italy",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/giovanni-ferrero/"
+  },
+  "gianluigi-aponte": {
+    "rank": 42,
+    "net_worth_usd": 43738400000,
+    "forbes_source": "Shipping",
+    "country": "Switzerland",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/gianluigi-aponte/"
+  },
+  "rafaela-aponte-diamant": {
+    "rank": 42,
+    "net_worth_usd": 43738400000,
+    "forbes_source": "Shipping",
+    "country": "Switzerland",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/rafaela-aponte-diamant/"
+  },
+  "stephen-schwarzman": {
+    "rank": 44,
+    "net_worth_usd": 42917582000,
+    "forbes_source": "Investments",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/stephen-schwarzman/"
+  },
+  "mark-mateschitz": {
+    "rank": 45,
+    "net_worth_usd": 42425336000,
+    "forbes_source": "Red Bull",
+    "country": "Austria",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/mark-mateschitz/"
+  },
+  "abigail-johnson": {
+    "rank": 46,
+    "net_worth_usd": 41635256000,
+    "forbes_source": "Fidelity",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/abigail-johnson/"
+  },
+  "savitri-jindal": {
+    "rank": 47,
+    "net_worth_usd": 40903716000,
+    "forbes_source": "Steel",
+    "country": "India",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/savitri-jindal/"
+  },
+  "thomas-frist-jr": {
+    "rank": 48,
+    "net_worth_usd": 40354647000,
+    "forbes_source": "Hospitals",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/thomas-frist-jr/"
+  },
+  "ma-huateng": {
+    "rank": 49,
+    "net_worth_usd": 40066801000,
+    "forbes_source": "Online games",
+    "country": "China",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/ma-huateng/"
+  },
+  "he-xiangjian": {
+    "rank": 50,
+    "net_worth_usd": 39734196000,
+    "forbes_source": "Home appliances",
+    "country": "China",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/he-xiangjian/"
+  },
+  "andrea-pignataro": {
+    "rank": 51,
+    "net_worth_usd": 39495132000,
+    "forbes_source": "Financial software",
+    "country": "Italy",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/andrea-pignataro/"
+  },
+  "alain-wertheimer": {
+    "rank": 52,
+    "net_worth_usd": 39385986000,
+    "forbes_source": "Chanel",
+    "country": "France",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/alain-wertheimer/"
+  },
+  "gerard-wertheimer": {
+    "rank": 52,
+    "net_worth_usd": 39385986000,
+    "forbes_source": "Chanel",
+    "country": "France",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/gerard-wertheimer-1/"
+  },
+  "masayoshi-son": {
+    "rank": 54,
+    "net_worth_usd": 39376717000,
+    "forbes_source": "Telecom, Investments",
+    "country": "Japan",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/masayoshi-son/"
+  },
+  "jean-louis-van-der-velde": {
+    "rank": 55,
+    "net_worth_usd": 38000000000,
+    "forbes_source": "Cryptocurrency",
+    "country": "Netherlands",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/jean-louis-van-der-velde/"
+  },
+  "paolo-ardoino": {
+    "rank": 55,
+    "net_worth_usd": 38000000000,
+    "forbes_source": "Cryptocurrency",
+    "country": "Italy",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/paolo-ardoino/"
+  },
+  "iris-fontbona": {
+    "rank": 57,
+    "net_worth_usd": 37402192000,
+    "forbes_source": "Mining",
+    "country": "Chile",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/iris-fontbona/"
+  },
+  "robin-zeng": {
+    "rank": 58,
+    "net_worth_usd": 37171728000,
+    "forbes_source": "Batteries",
+    "country": "Hong Kong",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/robin-zeng/"
+  },
+  "alexey-mordashov": {
+    "rank": 59,
+    "net_worth_usd": 36890603000,
+    "forbes_source": "Steel, investments",
+    "country": "Russia",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/alexey-mordashov/"
+  },
+  "william-ding": {
+    "rank": 60,
+    "net_worth_usd": 36680185000,
+    "forbes_source": "Online games",
+    "country": "China",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/william-ding/"
+  },
+  "marilyn-simons": {
+    "rank": 61,
+    "net_worth_usd": 36573100000,
+    "forbes_source": "Hedge funds",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/marilyn-simons/"
+  },
+  "andreas-von-bechtolsheim": {
+    "rank": 62,
+    "net_worth_usd": 35383158000,
+    "forbes_source": "Google",
+    "country": "Germany",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/andreas-von-bechtolsheim/"
+  },
+  "pham-nhat-vuong": {
+    "rank": 63,
+    "net_worth_usd": 35152717000,
+    "forbes_source": "Diversified",
+    "country": "Vietnam",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/pham-nhat-vuong/"
+  },
+  "eduardo-saverin": {
+    "rank": 64,
+    "net_worth_usd": 34953745000,
+    "forbes_source": "Facebook",
+    "country": "Brazil",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/eduardo-saverin/"
+  },
+  "len-blavatnik": {
+    "rank": 65,
+    "net_worth_usd": 34871607000,
+    "forbes_source": "Music, chemicals",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/len-blavatnik/"
+  },
+  "melinda-french-gates": {
+    "rank": 66,
+    "net_worth_usd": 34400515000,
+    "forbes_source": "Microsoft",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/melinda-french-gates/"
+  },
+  "idan-ofer": {
+    "rank": 67,
+    "net_worth_usd": 34176338000,
+    "forbes_source": "Shipping",
+    "country": "Israel",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/idan-ofer/"
+  },
+  "peter-thiel": {
+    "rank": 68,
+    "net_worth_usd": 34102402000,
+    "forbes_source": "Facebook, investments",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/peter-thiel/"
+  },
+  "eyal-ofer": {
+    "rank": 69,
+    "net_worth_usd": 32856037000,
+    "forbes_source": "Real estate, shipping",
+    "country": "Israel",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/eyal-ofer/"
+  },
+  "miriam-adelson": {
+    "rank": 70,
+    "net_worth_usd": 32250758000,
+    "forbes_source": "Casinos",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/miriam-adelson/"
+  },
+  "elaine-marshall": {
+    "rank": 71,
+    "net_worth_usd": 32239000000,
+    "forbes_source": "Koch, Inc.",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/elaine-marshall/"
+  },
+  "shiv-nadar": {
+    "rank": 72,
+    "net_worth_usd": 32135622000,
+    "forbes_source": "Software services",
+    "country": "India",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/shiv-nadar/"
+  },
+  "colin-huang": {
+    "rank": 73,
+    "net_worth_usd": 31165915000,
+    "forbes_source": "E-commerce",
+    "country": "China",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/colin-huang/"
+  },
+  "cyrus-poonawalla": {
+    "rank": 74,
+    "net_worth_usd": 30563057000,
+    "forbes_source": "Vaccines",
+    "country": "India",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/cyrus-poonawalla/"
+  },
+  "chen-tianshi": {
+    "rank": 75,
+    "net_worth_usd": 30238920000,
+    "forbes_source": "Semiconductors",
+    "country": "China",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/chen-tianshi/"
+  },
+  "henry-samueli": {
+    "rank": 76,
+    "net_worth_usd": 30017734000,
+    "forbes_source": "Semiconductors",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/henry-samueli/"
+  },
+  "vladimir-potanin": {
+    "rank": 77,
+    "net_worth_usd": 29740299000,
+    "forbes_source": "Metals",
+    "country": "Russia",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/vladimir-potanin/"
+  },
+  "robert-pera": {
+    "rank": 78,
+    "net_worth_usd": 29624850000,
+    "forbes_source": "Wireless networking",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/robert-pera/"
+  },
+  "vagit-alekperov": {
+    "rank": 79,
+    "net_worth_usd": 29475064000,
+    "forbes_source": "Oil",
+    "country": "Russia",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/vagit-alekperov/"
+  },
+  "lakshmi-mittal": {
+    "rank": 80,
+    "net_worth_usd": 29041507000,
+    "forbes_source": "Steel",
+    "country": "India",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/lakshmi-mittal/"
+  },
+  "lyndal-stephens-greth": {
+    "rank": 81,
+    "net_worth_usd": 28749684000,
+    "forbes_source": "Oil & gas",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/lyndal-stephens-greth/"
+  },
+  "david-tepper": {
+    "rank": 82,
+    "net_worth_usd": 28504000000,
+    "forbes_source": "Hedge funds",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/david-tepper/"
+  },
+  "leonid-mikhelson": {
+    "rank": 83,
+    "net_worth_usd": 28301370000,
+    "forbes_source": "Gas, chemicals",
+    "country": "Russia",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/leonid-mikhelson/"
+  },
+  "dilip-shanghvi": {
+    "rank": 84,
+    "net_worth_usd": 27852348000,
+    "forbes_source": "Pharmaceuticals",
+    "country": "India",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/dilip-shanghvi/"
+  },
+  "mackenzie-scott": {
+    "rank": 85,
+    "net_worth_usd": 27612758000,
+    "forbes_source": "Amazon",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/mackenzie-scott/"
+  },
+  "stanley-kroenke": {
+    "rank": 86,
+    "net_worth_usd": 27588800000,
+    "forbes_source": "Sports, real estate",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/stanley-kroenke/"
+  },
+  "israel-englander": {
+    "rank": 87,
+    "net_worth_usd": 27555932000,
+    "forbes_source": "Hedge funds",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/israel-englander/"
+  },
+  "reinhold-wuerth": {
+    "rank": 88,
+    "net_worth_usd": 27521968000,
+    "forbes_source": "Fasteners",
+    "country": "Germany",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/reinhold-wuerth/"
+  },
+  "vinod-adani": {
+    "rank": 89,
+    "net_worth_usd": 27440818000,
+    "forbes_source": "Infrastructure, commodities",
+    "country": "Cyprus",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/vinod-adani/"
+  },
+  "steve-cohen": {
+    "rank": 90,
+    "net_worth_usd": 26667361000,
+    "forbes_source": "Hedge funds",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/steve-cohen/"
+  },
+  "jay-y-lee": {
+    "rank": 91,
+    "net_worth_usd": 26196114000,
+    "forbes_source": "Samsung",
+    "country": "South Korea",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/jay-y-lee/"
+  },
+  "rupert-murdoch": {
+    "rank": 92,
+    "net_worth_usd": 25814665000,
+    "forbes_source": "Newspapers, TV network",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/rupert-murdoch/"
+  },
+  "suleiman-kerimov": {
+    "rank": 93,
+    "net_worth_usd": 25662204000,
+    "forbes_source": "Gold",
+    "country": "Russia",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/suleiman-kerimov-family/"
+  },
+  "christy-walton": {
+    "rank": 94,
+    "net_worth_usd": 25655903000,
+    "forbes_source": "Walmart",
+    "country": "United States",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/christy-walton/"
+  },
+  "vladimir-lisin": {
+    "rank": 95,
+    "net_worth_usd": 25532466000,
+    "forbes_source": "Steel, transport",
+    "country": "Russia",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/vladimir-lisin/"
+  },
+  "phil-knight": {
+    "rank": 96,
+    "net_worth_usd": 25487024000,
+    "forbes_source": "Nike",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/phil-knight/"
+  },
+  "greg-brockman": {
+    "rank": 97,
+    "net_worth_usd": 25486000000,
+    "forbes_source": "OpenAI",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/greg-brockman/"
+  },
+  "chen-jianhua": {
+    "rank": 98,
+    "net_worth_usd": 24903806000,
+    "forbes_source": "Chemicals",
+    "country": "China",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/chen-jianhua/"
+  },
+  "emmanuel-besnier": {
+    "rank": 99,
+    "net_worth_usd": 24827591000,
+    "forbes_source": "Cheese",
+    "country": "France",
+    "self_made": null,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/emmanuel-besnier/"
+  },
+  "stuart-hoegner": {
+    "rank": 100,
+    "net_worth_usd": 24700000000,
+    "forbes_source": "Cryptocurrency",
+    "country": "Canada",
+    "self_made": true,
+    "as_of": "2026-11-30",
+    "url": "https://www.forbes.com/profile/stuart-hoegner/"
+  },
   "daniel-ek": {
-    "rank": 222,
-    "net_worth_usd": 13529103000,
+    "rank": 220,
+    "net_worth_usd": 13749451000,
     "forbes_source": "Spotify",
-    "as_of": "2026-11-24",
+    "country": "Sweden",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/daniel-ek/"
   },
   "brian-chesky": {
-    "rank": 251,
-    "net_worth_usd": 12103628000,
+    "rank": 250,
+    "net_worth_usd": 12403188000,
     "forbes_source": "Airbnb",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/brian-chesky/"
   },
   "tobi-lutke": {
-    "rank": 275,
-    "net_worth_usd": 11623308000,
+    "rank": 253,
+    "net_worth_usd": 12346599000,
     "forbes_source": "E-commerce",
-    "as_of": "2026-11-24",
+    "country": "Canada",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/tobi-lutke/"
   },
   "marc-benioff": {
-    "rank": 461,
-    "net_worth_usd": 8190895000,
+    "rank": 460,
+    "net_worth_usd": 8300504000,
     "forbes_source": "Business software",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/marc-benioff/"
   },
   "brian-armstrong": {
-    "rank": 746,
-    "net_worth_usd": 5577025000,
+    "rank": 736,
+    "net_worth_usd": 5722641000,
     "forbes_source": "Cryptocurrency",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/brian-armstrong/"
   },
   "reed-hastings": {
-    "rank": 1048,
-    "net_worth_usd": 3992691000,
+    "rank": 1046,
+    "net_worth_usd": 4063436000,
     "forbes_source": "Netflix",
-    "as_of": "2026-11-24",
+    "country": "United States",
+    "self_made": true,
+    "as_of": "2026-11-30",
     "url": "https://www.forbes.com/profile/reed-hastings/"
   }
 }

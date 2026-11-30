@@ -5,13 +5,20 @@ import * as m from "./metrics";
 
 type C = (typeof companies)[keyof typeof companies];
 const co = (k: string) => (companies as Record<string, C>)[k];
-const rows = people.map((p) => ({ id: p.id, ranked: p.ranked, forbesRank: p.forbes.rank, heldByOthers: p.value_held_by_others_usd }));
+const rows = people.map((p) => ({
+  id: p.id,
+  ranked: p.ranked,
+  forbesRank: p.forbes.rank,
+  heldByOthers: p.value_held_by_others_usd,
+  hasCompany: p.company != null,
+}));
 
 describe("parity with the Python pipeline", () => {
-  it.each(people.map((p) => [p.id, p] as const))("%s share kept and held by others", (_, p) => {
-    const cap = co(p.company).market_cap_usd.value;
-    expect(m.shareKeptPct(p.stake_usd.value, cap)).toBeCloseTo(p.share_kept_pct, 6);
-    expect(m.heldByOthers(p.stake_usd.value, cap)).toBeCloseTo(p.value_held_by_others_usd, -3);
+  const publicPeople = people.filter((p) => p.company != null);
+  it.each(publicPeople.map((p) => [p.id, p] as const))("%s share kept and held by others", (_, p) => {
+    const cap = co(p.company!).market_cap_usd.value;
+    expect(m.shareKeptPct(p.stake_usd!.value, cap)).toBeCloseTo(p.share_kept_pct!, 6);
+    expect(m.heldByOthers(p.stake_usd!.value, cap)).toBeCloseTo(p.value_held_by_others_usd!, -3);
   });
   it.each(Object.keys(companies))("%s GDP contribution", (k) => {
     const c = co(k);
@@ -20,22 +27,35 @@ describe("parity with the Python pipeline", () => {
     expect(g == null ? null : Math.round(g)).toBe(c.gdp_contribution_usd ? Math.round(c.gdp_contribution_usd.value) : null);
   });
   it("value rank matches the pipeline", () => {
-    m.valueOrder(rows).filter((r) => r.ranked).forEach((r, i) => {
-      expect(people.find((p) => p.id === r.id)!.value_rank).toBe(i + 1);
-    });
+    m.valueOrder(rows)
+      .filter((r) => r.ranked)
+      .forEach((r, i) => {
+        expect(people.find((p) => p.id === r.id)!.value_rank).toBe(i + 1);
+      });
   });
 });
 
-describe("rank deltas", () => {
+describe("Top-100 anatomy and rank deltas", () => {
   const d = m.rankDeltas(rows);
-  it("are bounded by the list size, never global Forbes rank", () => {
+  it("deltas are bounded by list size and null for unranked rows", () => {
+    const unrankedCount = people.filter((p) => !p.ranked).length;
     for (const v of d.values()) if (v != null) expect(Math.abs(v)).toBeLessThan(people.length);
+    expect([...d.values()].filter((v) => v == null)).toHaveLength(unrankedCount);
   });
-  it("are null for the 5 unranked rows", () => {
-    expect([...d.values()].filter((v) => v == null)).toHaveLength(5);
+  it("Top-100 anatomy buckets sum to exactly 100", () => {
+    const a = m.top100Anatomy(
+      people.map((p) => ({ in_top_100: p.in_top_100, category: p.category, netWorth: p.forbes.net_worth_usd })),
+    );
+    expect(a.total).toBe(100);
+    expect(a.builders + a.heirsAndHired + a.opaque).toBe(100);
+    expect(a.builders).toBe(37);
+    expect(a.heirsAndHired).toBe(33);
+    expect(a.opaque).toBe(30);
   });
-  it("Hastings: 24th in Forbes order, 9th in value order", () => {
-    expect(d.get("reed-hastings")).toBe(24 - 9);
+  it("dedupeByCompany collapses shared companies like Walmart", () => {
+    const { unique, counts } = m.dedupeByCompany(people);
+    expect(unique.length).toBe(Object.keys(companies).length);
+    expect(counts.get("WMT")).toBe(5);
   });
 });
 
@@ -51,13 +71,22 @@ describe("edge cases", () => {
 });
 
 describe("headline totals", () => {
+  const top100People = people.filter((p) => p.in_top_100);
   const t = m.builtTotals(
-    people.map((p) => ({ ranked: p.ranked, company: p.company, stake: p.stake_usd.value })),
-    (k) => ({ cap: co(k).market_cap_usd.value, jobs: co(k).jobs.value }),
+    top100People.map((p) => ({ ranked: p.ranked, company: p.company, stake: p.stake_usd?.value ?? null })),
+    (k) => ({
+      cap: co(k).market_cap_usd.value,
+      jobs: co(k).jobs.value,
+      taxes: co(k).cash_taxes_paid_usd?.value ?? 0,
+      capex: co(k).capex_usd?.value ?? 0,
+      rd: co(k).rd_usd?.value ?? 0,
+    }),
   );
-  it("counts each company once (Alphabet has two founders)", () => {
-    expect(t.people).toBe(19);
-    expect(t.companies).toBe(18);
+  it("counts each Top-100 builder company once (Alphabet and Meta each have 2 ranked co-founders)", () => {
+    expect(t.people).toBe(37);
+    expect(t.companies).toBe(35);
+    expect(t.taxes).toBeGreaterThan(1e11);
+    expect(t.capexAndRd).toBeGreaterThan(4e11);
   });
   it("others + kept = total", () => {
     expect(t.others + t.kept).toBeCloseTo(t.cap, -3);

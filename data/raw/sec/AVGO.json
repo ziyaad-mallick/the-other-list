@@ -1,0 +1,87 @@
+{
+  "key": "AVGO",
+  "cik": 1730168,
+  "entity": "Broadcom Inc.",
+  "annual": {
+    "form": "10-K",
+    "accn": "0001730168-25-000121",
+    "filed": "2025-12-18",
+    "period": "2025-11-02",
+    "doc": "avgo-20251102.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm"
+  },
+  "proxy": {
+    "form": "DEF 14A",
+    "accn": "0001193125-26-085691",
+    "filed": "2026-03-02",
+    "period": "2026-04-20",
+    "doc": "d49254ddef14a.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm"
+  },
+  "values": {
+    "revenue": {
+      "value": 63887000000,
+      "unit": "USD",
+      "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+      "start": "2024-11-04",
+      "end": "2025-11-02"
+    },
+    "operating_income": {
+      "value": 25484000000,
+      "unit": "USD",
+      "concept": "us-gaap:OperatingIncomeLoss",
+      "start": "2024-11-04",
+      "end": "2025-11-02"
+    },
+    "d_and_a": {
+      "value": 8636000000,
+      "unit": "USD",
+      "concept": "us-gaap:Depreciation + us-gaap:AmortizationOfIntangibleAssets",
+      "start": "2024-11-04",
+      "end": "2025-11-02"
+    },
+    "cash_taxes_paid": {
+      "value": 2589000000,
+      "unit": "USD",
+      "concept": "us-gaap:IncomeTaxesPaidNet",
+      "start": "2024-11-04",
+      "end": "2025-11-02"
+    },
+    "rd": {
+      "value": 10977000000,
+      "unit": "USD",
+      "concept": "us-gaap:ResearchAndDevelopmentExpense",
+      "start": "2024-11-04",
+      "end": "2025-11-02"
+    },
+    "personnel_cost": null,
+    "pretax_income": {
+      "value": 22729000000,
+      "unit": "USD",
+      "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "start": "2024-11-04",
+      "end": "2025-11-02"
+    },
+    "stock_based_comp": {
+      "value": 7568000000,
+      "unit": "USD",
+      "concept": "us-gaap:ShareBasedCompensation",
+      "start": "2024-11-04",
+      "end": "2025-11-02"
+    },
+    "capex": {
+      "value": 623000000,
+      "unit": "USD",
+      "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+      "start": "2024-11-04",
+      "end": "2025-11-02"
+    },
+    "dividends_paid": {
+      "value": 11142000000,
+      "unit": "USD",
+      "concept": "us-gaap:PaymentsOfDividendsCommonStock",
+      "start": "2024-11-04",
+      "end": "2025-11-02"
+    }
+  }
+}

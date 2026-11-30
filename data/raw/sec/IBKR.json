@@ -1,0 +1,75 @@
+{
+  "key": "IBKR",
+  "cik": 1381197,
+  "entity": "INTERACTIVE BROKERS GROUP, INC.",
+  "annual": {
+    "form": "10-K",
+    "accn": "0001381197-26-000062",
+    "filed": "2026-02-27",
+    "period": "2025-12-31",
+    "doc": "ibkr-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm"
+  },
+  "proxy": {
+    "form": "DEF 14A",
+    "accn": "0001381197-26-000066",
+    "filed": "2026-03-11",
+    "period": "2026-03-11",
+    "doc": "ibkr-20260311.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm"
+  },
+  "values": {
+    "revenue": {
+      "value": 2440000000,
+      "unit": "USD",
+      "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "operating_income": null,
+    "d_and_a": {
+      "value": 61000000,
+      "unit": "USD",
+      "concept": "us-gaap:DepreciationAmortizationAndAccretionNet",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "cash_taxes_paid": {
+      "value": 316000000,
+      "unit": "USD",
+      "concept": "us-gaap:IncomeTaxesPaidNet",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "rd": null,
+    "personnel_cost": {
+      "value": 626000000,
+      "unit": "USD",
+      "concept": "us-gaap:LaborAndRelatedExpense",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "pretax_income": {
+      "value": 4771000000,
+      "unit": "USD",
+      "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "stock_based_comp": {
+      "value": 118000000,
+      "unit": "USD",
+      "concept": "us-gaap:ShareBasedCompensation",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "capex": null,
+    "dividends_paid": {
+      "value": 134000000,
+      "unit": "USD",
+      "concept": "us-gaap:PaymentsOfDividendsCommonStock",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "key": "MT",
+  "cik": 1243429,
+  "entity": "ArcelorMittal",
+  "annual": {
+    "form": "20-F",
+    "accn": "0001243429-26-000020",
+    "filed": "2026-03-06",
+    "period": "2025-12-31",
+    "doc": "mt-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm"
+  },
+  "proxy": null,
+  "values": {
+    "revenue": null,
+    "operating_income": {
+      "value": 3628000000,
+      "unit": "USD",
+      "concept": "ifrs-full:ProfitLossFromOperatingActivities",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "d_and_a": {
+      "value": 2945000000,
+      "unit": "USD",
+      "concept": "ifrs-full:DepreciationAndAmortisationExpense",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "cash_taxes_paid": {
+      "value": 633000000,
+      "unit": "USD",
+      "concept": "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "rd": {
+      "value": 335000000,
+      "unit": "USD",
+      "concept": "ifrs-full:ResearchAndDevelopmentExpense",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "personnel_cost": {
+      "value": 7171000000,
+      "unit": "USD",
+      "concept": "ifrs-full:EmployeeBenefitsExpense",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "pretax_income": {
+      "value": 3602000000,
+      "unit": "USD",
+      "concept": "ifrs-full:ProfitLossBeforeTax",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "stock_based_comp": null,
+    "capex": null,
+    "dividends_paid": {
+      "value": 542000000,
+      "unit": "USD",
+      "concept": "ifrs-full:DividendsPaidClassifiedAsFinancingActivities",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    }
+  }
+}

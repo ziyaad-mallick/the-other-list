@@ -69,9 +69,11 @@ def pick(facts, names, accn, period):
     return None
 
 
-def run():
+def run(only=None):
     cik_of = tickers()
     for key, c in COMPANIES.items():
+        if only and key not in only:
+            continue
         if c["filer"] not in ("sec10k", "sec20f"):
             continue
         cik = cik_of[c["sec"]]
@@ -105,4 +107,5 @@ def run():
 
 
 if __name__ == "__main__":
-    run()
+    import sys
+    run(set(sys.argv[1:]) or None)

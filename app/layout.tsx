@@ -6,10 +6,14 @@ const sans = Inter({ variable: "--font-sans", subsets: ["latin"] });
 const serif = Newsreader({ variable: "--font-serif", subsets: ["latin"], style: ["normal", "italic"] });
 
 const title = "Forbes, Flipped";
-const description = "Ranking billionaires by what they created, not what they kept. The Forbes list, flipped to the value held by others. Every number sourced.";
+const description = "What the world's 100 richest people actually built — and who owns the rest. Audited against SEC filings and annual reports.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
+  metadataBase: new URL(
+    process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "https://pie-index.vercel.app",
+  ),
   title,
   description,
   openGraph: { title, description, images: ["/api/og"] },

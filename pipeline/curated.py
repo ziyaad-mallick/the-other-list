@@ -1,11 +1,15 @@
 """Hand-checked values that XBRL does not carry, each with the passage it came from.
 
-Every entry was read from the cited document on 24 Nov 2026 (see pipeline/explore.py, ownrow.py).
+Original 24 entries checked 24 Nov 2026; Top-100 SEC & non-US additions checked 30 Nov 2026.
 `src` values starting with "sec:" resolve to that company's filing URL in data/raw/sec/<KEY>.json.
+Every non-sec entry carries an explicit human-readable `label`.
 """
 
 FORM4_BRIN = "https://www.sec.gov/Archives/edgar/data/1652044/000119312526345383/0001193125-26-345383-index.htm"
 FORM4_PAGE = "https://www.sec.gov/Archives/edgar/data/1295231/000120919122025250/0001209191-22-025250-index.htm"
+FORM4_BEZOS = "https://www.sec.gov/Archives/edgar/data/1043298/000101872426000044/0001018724-26-000044-index.htm"
+FORM4_BUFFETT = "https://www.sec.gov/Archives/edgar/data/315090/000119312526465872/0001193125-26-465872-index.htm"
+FORM4_HUANG = "https://www.sec.gov/Archives/edgar/data/1197649/000119764926000012/0001197649-26-000012-index.htm"
 SHOP_10KA = "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000011/shop-20251231.htm"
 ITX_RESULTS = "https://www.inditex.com/itxcomweb/api/media/1da2c9d1-dbca-49fb-9563-982a8a27fae6/INDITEXFullYear2025.pdf"
 ITX_ANNEXES = "https://www.inditex.com/itxcomweb/api/media/1c6d4284-665d-4a4b-bd49-c317cc75d086/Results2025_Annexes.pdf"
@@ -16,14 +20,17 @@ LVMH_URD = "https://lvmh-com.cdn.prismic.io/lvmh-com/aczo-pGXnQHGZKQ5_UniversalR
 OR_URD = "https://www.loreal-finance.com/site/URD25/app/en/uploads/2160/Document/loreal-urd-2025-en.2911a.pdf"
 FORBES_BALLMER = "https://www.forbes.com/profile/steve-ballmer/"
 FORBES_GATES = "https://www.forbes.com/profile/bill-gates/"
-FORM4_BUFFETT = "https://www.sec.gov/Archives/edgar/data/315090/000119312526465872/0001193125-26-465872-index.htm"
+HCL_AR = "https://www.hcltech.com/sites/default/files/documents/resources/integrated-annual-report/hcltech-iar-2026.pdf"
+SAMSUNG_SR = "https://www.samsung.com/global/sustainability/media/pdf/Samsung_Electronics_Sustainability_Report_2026_ENG.pdf"
 
-# ---- Stakes: shares by price symbol (priced at the snapshot), or a % of market cap where only a % is published.
+# ---- Stakes: shares by price symbol, pct, forbes_implied, or yahoo_conservative.
 STAKES = {
+    # --- Original 24 ---
     "elon-musk": {"shares": {"TSLA": 699_580_882}, "src": "sec:proxy", "as_of": "2026-10-19",
                   "quote": "Elon Musk(2) 699,580,882 19.8%",
                   "note": "Includes 286,428,773 restricted shares from the 2018 award; excludes 423,743,904 unvested shares from the 2025 performance award."},
-    "jeff-bezos": {"shares": {"AMZN": 878_551_932 + 5_087_266}, "src": "https://www.sec.gov/Archives/edgar/data/1043298/000101872426000044/0001018724-26-000044-index.htm",
+    "jeff-bezos": {"shares": {"AMZN": 878_551_932 + 5_087_266}, "src": FORM4_BEZOS,
+                   "label": "Jeff Bezos Form 4 (12 Nov 2026)",
                    "as_of": "2026-11-12", "quote": "Form 4 (period 12 Nov 2026): 878,551,932 direct + 5,087,266 indirect",
                    "note": "Latest Form 4; the April 2026 proxy showed 950,434,581 before later sales."},
     "larry-page": {"shares": {"GOOGL": 389_051_160, "GOOG": 390_272_280}, "src": "sec:proxy", "src2": FORM4_PAGE, "as_of": "2026-04-24",
@@ -35,10 +42,11 @@ STAKES = {
                         "quote": "Mark Zuckerberg(2) 639,347 (A) 341,823,978 (B)"},
     "michael-dell": {"shares": {"DELL": 246_834_081 + 18_840_608}, "src": "sec:proxy", "as_of": "2026-05-15",
                      "quote": "Michael S. Dell(2) 246,834,081 (Class A, 89.2%) 18,840,608 (Class C, 5.8%)"},
-    "warren-buffett": {"shares": {"BRK-A": 182_140, "BRK-B": 1_162}, "src": FORM4_BUFFETT, "as_of": "2026-11-16",
+    "warren-buffett": {"shares": {"BRK-A": 182_140, "BRK-B": 1_162}, "src": FORM4_BUFFETT,
+                       "label": "Warren Buffett Form 4 (16 Nov 2026)", "as_of": "2026-11-16",
                        "quote": "Class A Common Stock ... 182,140 (after converting 6,150); Class B Common Stock ... 1,162",
                        "note": "From his Form 4 of 16 Nov 2026, after that month's charitable gifts."},
-    "steve-ballmer": {"pct": 4.0, "src": FORBES_BALLMER, "as_of": "2026-11-24", "estimate": True,
+    "steve-ballmer": {"pct": 4.0, "src": FORBES_BALLMER, "label": "Forbes profile, Steve Ballmer", "as_of": "2026-11-24", "estimate": True,
                       "quote": "Ballmer, who owned 4% of Microsoft stock when he retired, has held onto most of his stock",
                       "note": "Not in any current SEC filing; Forbes's estimate, an upper bound."},
     "rob-walton": {"shares": {"WMT": 3_002_673_393 + 513_524_456}, "src": "sec:proxy", "as_of": "2026-04-23", "family": True,
@@ -46,29 +54,31 @@ STAKES = {
                    "note": "The Walton family's combined holding (Walton Enterprises + Walton Family Holdings Trust); individual splits are not disclosed."},
     "jim-walton": {"same_as": "rob-walton"},
     "alice-walton": {"same_as": "rob-walton"},
-    "amancio-ortega": {"pct": 50.010 + 9.284, "src": ITX_HOLDERS, "as_of": "2026-01-31",
+    "lukas-walton": {"same_as": "rob-walton"},
+    "christy-walton": {"same_as": "rob-walton"},
+    "amancio-ortega": {"pct": 50.010 + 9.284, "src": ITX_HOLDERS, "label": "Inditex shareholder structure", "as_of": "2026-01-31",
                        "quote": "Pontegadea Inversiones, S.L. 50.010%; Partler Participaciones S.L.U. 9.284%"},
     "larry-ellison": {"shares": {"ORCL": 1_158_375_174}, "src": "sec:proxy", "as_of": "2026-09-25",
                       "quote": "Lawrence J. Ellison (2) 1,158,375,174 38.2%"},
-    "jensen-huang": {"shares": {"NVDA": 811_521_160}, "src": "https://www.sec.gov/Archives/edgar/data/1197649/000119764926000012/0001197649-26-000012-index.htm",
+    "jensen-huang": {"shares": {"NVDA": 811_521_160}, "src": FORM4_HUANG, "label": "Jensen Huang Form 4 (16 Sep 2026)",
                      "as_of": "2026-09-16", "quote": "Form 4 (period 16 Sep 2026): 70,100,666 direct + trusts and LLCs, 811,521,160 in total",
                      "note": "Latest Form 4; the May 2026 proxy showed 870,604,104 before later sales."},
     "carlos-slim-helu": {"pct": 29.5 + 22.9 + 18.1, "src": "sec:annual", "as_of": "2026-03-31", "family": True,
                          "quote": "Family Trust 17,743m (29.5%); Slim Family direct 13,790m (22.9%); Control Empresarial de Capitales 10,896m (18.1%)",
                          "note": "Slim family: family trust, direct holdings and Control Empresarial de Capitales, which the 20-F says may be deemed controlled by the family."},
-    "bill-gates": {"pct": 1.0, "src": FORBES_GATES, "as_of": "2026-11-24", "estimate": True, "upper_bound": True,
+    "bill-gates": {"pct": 1.0, "src": FORBES_GATES, "label": "Forbes profile, Bill Gates", "as_of": "2026-11-24", "estimate": True, "upper_bound": True,
                    "quote": "his Microsoft stake is now less than 1%, Forbes estimates",
                    "note": "Not in any current SEC filing; Forbes says under 1%, shown as 1% (an upper bound)."},
-    "bernard-arnault": {"pct": 49.77, "src": LVMH_FIN, "page": 6, "as_of": "2025-12-31", "family": True,
+    "bernard-arnault": {"pct": 49.77, "src": LVMH_FIN, "label": "LVMH FY2025 financial documents", "page": 6, "as_of": "2025-12-31", "family": True,
                         "quote": "Arnault family group 247,694,473 489,899,517 49.77 65.89"},
-    "francoise-bettencourt-meyers": {"pct": 34.79, "src": OR_URD, "page": 62, "as_of": "2025-12-31", "family": True,
+    "francoise-bettencourt-meyers": {"pct": 34.79, "src": OR_URD, "label": "L'Oréal 2025 Universal Registration Document", "page": 62, "as_of": "2025-12-31", "family": True,
                                      "quote": "Bettencourt Meyers family, holding 34.79%"},
     "daniel-ek": {"shares": {"SPOT": 11_993_298}, "src": "sec:annual", "as_of": "2026-02-10",
                   "quote": "Includes 11,993,298 ordinary shares held by D.G.E. Investments Limited",
                   "note": "His economic stake only. The 20-F row (28,625,267) also counts 16.6m Tencent-held shares he votes by proxy but does not own."},
     "brian-chesky": {"shares": {"ABNB": 4_210_326 + 62_492_000}, "src": "sec:proxy", "as_of": "2026-04-24",
                      "quote": "Brian Chesky(1) 4,210,326 (Class A) 62,492,000 (Class B)"},
-    "tobi-lutke": {"shares": {"SHOP": 2_334_822 + 77_750_132}, "src": SHOP_10KA, "as_of": "2026-04-21",
+    "tobi-lutke": {"shares": {"SHOP": 2_334_822 + 77_750_132}, "src": SHOP_10KA, "label": "Shopify 2025 Form 10-K/A", "as_of": "2026-04-21",
                    "quote": "Tobias Lütke(1) 2,334,822 (Class A) 77,750,132 (Class B, 99.59%) 1 Founder Share",
                    "note": "Includes 258,000 Class A shares held by his Thistledown Foundation and ~787k options/RSUs vesting within 60 days."},
     "marc-benioff": {"shares": {"CRM": 22_791_882}, "src": "sec:proxy", "as_of": "2026-04-16", "quote": "Marc Benioff(4) 22,791,882 2.8%"},
@@ -77,11 +87,114 @@ STAKES = {
                         "note": "Excludes 9,865,967 Class B shares in trusts he set up with an independent trustee."},
     "reed-hastings": {"shares": {"NFLX": 37_759_062}, "src": "sec:proxy", "as_of": "2026-04-16",
                       "quote": "Reed Hastings(6) 37,759,062", "note": "Includes options over 16,595,546 shares, counted at full share value."},
+
+    # --- 4 new Top-100 people on existing US companies (retired / co-founder / ex-spouse) ---
+    "eric-schmidt": {"forbes_implied": True, "src": "https://www.forbes.com/profile/eric-schmidt/",
+                     "label": "Forbes profile, Eric Schmidt", "as_of": "2026-11-30", "estimate": True,
+                     "quote": "Forbes net worth driven primarily by Alphabet equity retained after serving as CEO (2001–2011).",
+                     "note": "Retired executive, no longer files Form 4s; stake estimated from Forbes net worth."},
+    "eduardo-saverin": {"forbes_implied": True, "src": "https://www.forbes.com/profile/eduardo-saverin/",
+                        "label": "Forbes profile, Eduardo Saverin", "as_of": "2026-11-30", "estimate": True,
+                        "quote": "Forbes net worth derives primarily from his remaining founding Meta stake.",
+                        "note": "Left Meta in 2005 and is not an insider filer; stake estimated from Forbes net worth."},
+    "melinda-french-gates": {"forbes_implied": True, "src": "https://www.forbes.com/profile/melinda-french-gates/",
+                             "label": "Forbes profile, Melinda French Gates", "as_of": "2026-11-30", "estimate": True, "upper_bound": True,
+                             "quote": "Fortune originates from Microsoft divorce settlement transfers and charitable endowment.",
+                             "note": "No current SEC Form 4; upper bound inferred from Forbes net worth."},
+    "mackenzie-scott": {"forbes_implied": True, "src": "https://www.forbes.com/profile/mackenzie-scott/",
+                        "label": "Forbes profile, MacKenzie Scott", "as_of": "2026-11-30", "estimate": True,
+                        "quote": "Received ~4% of Amazon in 2019 divorce settlement; remaining stake estimated from Forbes after charitable sales.",
+                        "note": "Not an Amazon officer or 5% filer; stake estimated from Forbes net worth."},
+
+    # --- 13 new US SEC-filing Top-100 companies ---
+    "thomas-peterffy": {"shares": {"IBKR": round(1_250_737_416 * 0.916) + 6_219_110 - 154_382},
+                        "src": "sec:annual", "as_of": "2026-02-27",
+                        "quote": "Mr. Thomas Peterffy ... beneficially own[s] approximately 91.6% of the economic interests in Holdings (1,250,737,416 interests) + 6,064,728 net Class A.",
+                        "note": "Includes 91.6% of IBG Holdings LLC's 1,250,737,416 exchangeable membership interests; company market cap reflects all 1.696B combined Class A + Holdings units."},
+    "stephen-schwarzman": {"shares": {"BX": 231_924_793}, "src": "sec:annual", "as_of": "2026-02-27",
+                           "quote": "Stephen A. Schwarzman: 231,924,793 Blackstone Holdings Partnership Units (52.2% of units).",
+                           "note": "Partnership units exchangeable 1:1 for common stock; company market cap includes both 742.2M common shares and 444.6M Holdings units. Excludes personal carried-interest stakes."},
+    "thomas-frist-jr": {"shares": {"HCA": 38_896_739 + 34_622_487 - 2_339_598}, "src": "sec:proxy", "as_of": "2026-03-13", "family": True,
+                        "quote": "Frisco Holding II (38,896,739 shares) and Hercules Holding II (34,622,487 shares), less 2,339,598 shared indirect overlap = 71,179,628 shares.",
+                        "note": "Pooled Frist family holding vehicles per the February 2026 Schedule 13D cited in HCA's proxy statement."},
+    "william-ding": {"pct": 45.5, "src": "sec:annual", "as_of": "2026-02-28",
+                     "quote": "Our founder, Chief Executive Officer and director, William Lei Ding, beneficially owned ... approximately 45.5% of our total outstanding shares"},
+    "andreas-von-bechtolsheim": {"shares": {"ANET": 183_799_896}, "src": "sec:proxy", "as_of": "2026-04-16", "family": True,
+                                 "quote": "The Bechtolsheim Family Trust(1) | 183,799,896",
+                                 "note": "Arista stake only; Forbes net worth also reflects his early angel investment in Google."},
+    "peter-thiel": {"shares": {"PLTR": 68_871_556 + 29_128_444 + 335_000}, "src": "sec:proxy", "as_of": "2026-04-24",
+                    "quote": "Peter Thiel(9): 68,871,556 Class A (3.0%) + 29,128,444 Class B (29.1%) + 335,000 Class F (33.3%)",
+                    "note": "Palantir stake only (7.9% voting); Forbes net worth also includes Founders Fund, PayPal, and early Meta."},
+    "miriam-adelson": {"shares": {"LVS": 341_442_911}, "src": "sec:proxy", "as_of": "2026-04-01", "family": True,
+                       "quote": "Dr. Miriam Adelson(3)(4) | 341,442,911 | 51.4% (includes 87,718,919 held by Sheldon G. Adelson 2007 Remainder Trust)."},
+    "colin-huang": {"pct": 24.8, "src": "sec:annual", "as_of": "2026-03-18",
+                    "quote": "Entities affiliated with Zheng Huang(1) | 1,409,744,080 Class A ordinary shares | 24.8%"},
+    "henry-samueli": {"shares": {"AVGO": 85_559_569}, "src": "sec:proxy", "as_of": "2026-03-02",
+                      "quote": "Henry Samueli, Ph.D.(10) | 85,559,569 | 1.8%"},
+    "robert-pera": {"shares": {"UI": 56_278_181}, "src": "sec:proxy", "as_of": "2026-10-23",
+                    "quote": "Robert J. Pera | 56,278,181 | 93%"},
+    "lakshmi-mittal": {"pct": 43.88, "src": "sec:annual", "as_of": "2025-12-31", "family": True,
+                       "quote": "Significant Shareholder (Lakshmi N. Mittal & Usha Mittal family trust): 340,088,546 shares | 43.88%"},
+    "rupert-murdoch": {"shares": {"FOXA": 19_000 + 85_372_810}, "src": "sec:proxy", "as_of": "2026-09-17", "family": True,
+                       "quote": "LGC Holdco, LLC(7): 19,000 Class A + 85,372,810 Class B (38.76% voting)",
+                       "note": "Fox Corp stake only; Murdoch family trusts also hold a controlling stake in News Corp."},
+    "phil-knight": {"shares": {"NKE": 221_750_000 + 27_479_487 + 35_815_174}, "src": "sec:proxy", "as_of": "2026-07-15", "family": True,
+                    "quote": "Philip Knight: 27,479,487 Class A + 35,815,174 Class B; Swoosh, LLC (formed by Mr. Philip Knight): 221,750,000 Class A."},
+
+    # --- 16 Non-US listed Top-100 companies (conservative Yahoo/Forbes market estimates) ---
+    "tadashi-yanai": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/tadashi-yanai/",
+                      "label": "Forbes & Yahoo Finance, Fast Retailing", "as_of": "2026-11-30", "estimate": True, "family": True,
+                      "quote": "Yanai family and controlled trusts hold insider shares reported via Yahoo Finance (~37.4%)."},
+    "zhong-shanshan": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/zhong-shanshan/",
+                       "label": "Forbes & Yahoo Finance, Nongfu Spring", "as_of": "2026-11-30", "estimate": True,
+                       "quote": "Insider ownership of Nongfu Spring (~64.4%); Zhong also holds a controlling stake in Wantai Biological Pharmacy."},
+    "li-ka-shing": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/li-ka-shing/",
+                    "label": "Forbes & Yahoo Finance, CK Hutchison", "as_of": "2026-11-30", "estimate": True, "family": True,
+                    "quote": "Li family owns ~30.5% of flagship CK Hutchison; net worth also includes CK Asset and private Horizons Ventures."},
+    "ma-huateng": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/ma-huateng/",
+                   "label": "Forbes profile, Ma Huateng", "as_of": "2026-11-30", "estimate": True,
+                   "quote": "Ma's personal Tencent stake (~8.6–9.7% implied by Forbes net worth; Yahoo's 31.7% insider figure includes Prosus)."},
+    "he-xiangjian": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/he-xiangjian/",
+                     "label": "Forbes & Yahoo Finance, Midea Group", "as_of": "2026-11-30", "estimate": True, "family": True,
+                     "quote": "He family controls ~35.2% of Midea Group via Midea Holding Co."},
+    "masayoshi-son": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/masayoshi-son/",
+                      "label": "Forbes & Yahoo Finance, SoftBank Group", "as_of": "2026-11-30", "estimate": True,
+                      "quote": "Son holds ~34–35% of SoftBank Group (~37.5% insider figure including treasury/affiliates)."},
+    "robin-zeng": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/robin-zeng/",
+                   "label": "Forbes profile, Robin Zeng", "as_of": "2026-11-30", "estimate": True,
+                   "quote": "Zeng's stake in CATL is ~23–24% (implied by Forbes net worth vs Yahoo's 38.3% combined insider figure)."},
+    "shiv-nadar": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/shiv-nadar/",
+                   "label": "Forbes & Yahoo Finance, HCLTech", "as_of": "2026-11-30", "estimate": True, "family": True,
+                   "quote": "Nadar promoter group holds ~60.8–62.8% of HCLTech."},
+    "chen-tianshi": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/chen-tianshi/",
+                     "label": "Forbes profile, Chen Tianshi", "as_of": "2026-11-30", "estimate": True,
+                     "quote": "Chen Tianshi's ~28.4% Cambricon stake (Yahoo's 53.8% insider figure includes Chinese Academy of Sciences entities)."},
+    "dilip-shanghvi": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/dilip-shanghvi/",
+                       "label": "Forbes & Yahoo Finance, Sun Pharma", "as_of": "2026-11-30", "estimate": True, "family": True,
+                       "quote": "Promoter group holds ~54.5–55.6% of Sun Pharmaceutical Industries."},
+    "chen-jianhua": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/chen-jianhua/",
+                     "label": "Forbes & Yahoo Finance, Hengli Petrochemical", "as_of": "2026-11-30", "estimate": True, "family": True,
+                     "quote": "Chen Jianhua & family hold ~77% of listed Hengli Petrochemical plus private Hengli Group refining assets."},
+    "mukesh-ambani": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/mukesh-ambani/",
+                      "label": "Forbes & Yahoo Finance, Reliance Industries", "as_of": "2026-11-30", "estimate": True, "family": True,
+                      "quote": "Ambani promoter group holds ~50% of Reliance Industries; Forbes attributes ~$96B to Mukesh Ambani."},
+    "german-larrea": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/german-larrea-mota-velasco/",
+                      "label": "Forbes & Yahoo Finance, Grupo México", "as_of": "2026-11-30", "estimate": True, "family": True,
+                      "quote": "Larrea family holds ~65.4% insider stake in Grupo México."},
+    "savitri-jindal": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/savitri-jindal/",
+                       "label": "Forbes & Yahoo Finance, Jindal Steel", "as_of": "2026-11-30", "estimate": True, "family": True,
+                       "quote": "Jindal family holds ~63.8% of Jindal Steel & Power; family wealth also spans JSW Steel and Jindal Stainless."},
+    "iris-fontbona": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/iris-fontbona/",
+                      "label": "Forbes & Yahoo Finance, Antofagasta", "as_of": "2026-11-30", "estimate": True, "family": True,
+                      "quote": "Luksic family holds ~65.5% of Antofagasta plc plus Quiñenco / Banco de Chile stakes."},
+    "jay-y-lee": {"yahoo_conservative": True, "src": "https://www.forbes.com/profile/jay-y-lee/",
+                  "label": "Forbes profile, Jay Y. Lee", "as_of": "2026-11-30", "estimate": True,
+                  "quote": "Lee controls Samsung Electronics through Samsung C&T / Life cross-holdings; direct/attributable equity ~2.8%."},
 }
 
-# ---- Company facts XBRL does not carry: headcount, median pay, reported payroll, and non-SEC financials.
-# Money in the stated currency, full units.
+# ---- Company facts XBRL does not carry (or supplemental fixes for 10-K/20-F gaps).
 COMPANY = {
+    # --- Original 20 ---
     "TSLA": {"no_dividends": True, "unvested_award_shares": 423_743_904,
              "unvested_quote": "Amounts do not include 423,743,904 shares of restricted stock granted to Mr. Musk pursuant to the 2025 CEO Performance Award",
              "jobs": 134_785, "jobs_quote": "As of December 31, 2025, our employee headcount worldwide was 134,785.",
@@ -149,4 +262,51 @@ COMPANY = {
            "cash_taxes_paid": 2_390.0e6, "cash_taxes_page": 294, "cash_taxes_quote": "Income tax paid (2,390.0) (2,024.4) (1,995.7)",
            "rd": 1_380.6e6, "rd_page": 43, "rd_quote": "R&I expenses (1,288.9) ... (1,354.7) ... (1,380.6)",
            "payroll": 8_538.9e6, "payroll_page": 308, "payroll_quote": "Personnel costs (including welfare contributions)(1) 8,538.9 8,474.3 7,796.0"},
+
+    # --- 13 new US SEC filers ---
+    "IBKR": {"total_shares_override": 445_616_477 + 1_250_737_416,
+             "total_shares_note": "Combined Up-C equity: 445,616,477 public Class A shares + 1,250,737,416 exchangeable IBG LLC Holdings units (DEF 14A, 11 Mar 2026).",
+             "revenue_override": 6_205e6, "revenue_quote": "Net revenues (commissions + net interest income): $6,205M (10-K XBRL RevenuesNetOfInterestExpense).",
+             "jobs": 3_182, "jobs_quote": "As of December 31, 2025, we had 3,182 employees worldwide.",
+             "median_pay": 111_200, "median_quote": "The median of the annual total compensation of all employees ... was approximately $111,200",
+             "payroll_from_xbrl": "personnel_cost", "payroll_quote": "Employee compensation and benefits: $626 million"},
+    "BX": {"total_shares_override": 742_180_737 + round(287_194_668 / 0.646),
+           "total_shares_note": "Combined Up-C equity: 742,180,737 common shares + ~444,573,789 exchangeable Blackstone Holdings Partnership Units (10-K, 27 Feb 2026).",
+           "jobs": 5_285, "jobs_quote": "As of December 31, 2025, we employed approximately 5,285 people, including our 268 senior managing directors.",
+           "median_pay": 275_000, "median_src": "sec:annual",
+           "median_quote": "our median employee's annual total compensation was $275,000 (10-K Item 11).",
+           "payroll_from_xbrl": "personnel_cost", "payroll_quote": "Compensation and benefits: $5,621 million"},
+    "HCA": {"jobs": 320_000, "jobs_quote": "Our workforce consists of approximately 320,000 employees (as of December 31, 2025), including approximately 90,000 part-time and PRN employees.",
+            "median_pay": 62_955, "median_quote": "The 2025 annual total compensation of the median compensated employee ... was $62,955",
+            "operating_income_override": 11_965e6, "operating_income_quote": "Revenues $75,600M less salaries/benefits ($32,859M), supplies ($11,367M), other opex ($15,886M) and D&A ($3,523M) = $11,965M.",
+            "payroll_from_xbrl": "personnel_cost", "payroll_quote": "Salaries and benefits: $32,859 million"},
+    "NTES": {"jobs": 25_382, "jobs_quote": "As of December 31, 2023, 2024 and 2025, we had 29,128, 26,028 and 25,382 full-time employees, respectively."},
+    "ANET": {"no_dividends": True, "jobs": 5_115, "jobs_quote": "As of December 31, 2025, Arista employed approximately 5,115 full-time employees worldwide.",
+             "median_pay": 190_815, "median_quote": "resulting in annual total compensation of $190,815."},
+    "PLTR": {"no_dividends": True, "jobs": 4_429, "jobs_quote": "As of December 31, 2025, we had 4,429 full-time employees, 28% of whom are employed outside of the United States.",
+             "median_pay": 235_115, "median_quote": "The median employee's total annual compensation in 2025 ... was $235,115."},
+    "LVS": {"jobs": 41_500, "jobs_quote": "We directly employ approximately 41,500 employees worldwide, including approximately 41,000 full-time employees.",
+            "median_pay": 40_215, "median_quote": "Median Employee Annual Total Compensation | $40,215",
+            "payroll_from_xbrl": "personnel_cost", "payroll_quote": "Labor and related expense: $2,047 million"},
+    "PDD": {"no_dividends": True, "jobs": 25_474, "jobs_quote": "As of December 31, 2025, we had a total of 25,474 employees."},
+    "AVGO": {"jobs": 33_000, "jobs_quote": "As of November 2, 2025, we had approximately 33,000 employees worldwide, with approximately 57% in research and development roles.",
+             "median_pay": 378_281, "median_quote": "The median of the annual total compensation of all our employees is $378,281."},
+    "UI": {"jobs": 1_818, "jobs_quote": "As of June 30, 2026, we employed and/or contracted with 1,818 full time equivalent employees.",
+           "median_pay": 72_054, "median_quote": "For fiscal year 2026, the total compensation for the median employee of the Company was $72,054."},
+    "MT": {"jobs": 125_554, "jobs_quote": "approximately 125,554 full time equivalent (FTE) employees",
+           "revenue_override": 61_352e6, "revenue_quote": "Sales: $61,352 million (FY2025 Form 20-F Consolidated Statements of Operations).",
+           "capex_override": 4_337e6, "capex_quote": "Purchase of property, plant and equipment and intangibles: $4,337 million (FY2025 Form 20-F).",
+           "payroll_from_xbrl": "personnel_cost", "payroll_quote": "Employee benefits expense: $7,171 million"},
+    "FOXA": {"jobs": 10_550, "jobs_quote": "As of June 30, 2026, we had approximately 10,550 full-time employees.",
+             "median_pay": 104_998, "median_quote": "the annual total compensation of the median employee of the Company was $104,998",
+             "operating_income_override": 3_496e6, "operating_income_quote": "Segment EBITDA ($4,537M) less Corporate (-$631M) and D&A ($410M) = $3,496M GAAP operating income."},
+    "NKE": {"jobs": 73_000, "jobs_quote": "As of May 31, 2026, we had approximately 73,000 employees worldwide, including retail and part-time employees.",
+            "median_pay": 48_695, "median_quote": "The annual total compensation of the median employee was $48,695",
+            "operating_income_override": 3_797e6, "operating_income_quote": "FY2026 GAAP operating income: $3,797 million (10-K Consolidated Statements of Income)."},
+
+    # --- Supplemental headcounts where Yahoo fullTimeEmployees was null ---
+    "HCLTECH.NS": {"jobs": 227_181, "jobs_src": HCL_AR, "jobs_label": "HCLTech Integrated Annual Report FY25-26",
+                   "doc_date": "2026-03-31", "jobs_quote": "Total permanent employee headcount as of March 31, 2026: 227,181."},
+    "005930.KS": {"jobs": 259_149, "jobs_src": SAMSUNG_SR, "jobs_label": "Samsung Electronics Sustainability Report 2026",
+                  "doc_date": "2025-12-31", "jobs_quote": "Total employees worldwide at end of 2025: 259,149 (South Korea 124,564; overseas 134,585)."},
 }

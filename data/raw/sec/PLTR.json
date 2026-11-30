@@ -1,0 +1,81 @@
+{
+  "key": "PLTR",
+  "cik": 1321655,
+  "entity": "Palantir Technologies Inc.",
+  "annual": {
+    "form": "10-K",
+    "accn": "0001321655-26-000011",
+    "filed": "2026-02-17",
+    "period": "2025-12-31",
+    "doc": "pltr-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm"
+  },
+  "proxy": {
+    "form": "DEF 14A",
+    "accn": "0001321655-26-000019",
+    "filed": "2026-04-24",
+    "period": "2026-06-03",
+    "doc": "pltr-20260423.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm"
+  },
+  "values": {
+    "revenue": {
+      "value": 4475446000,
+      "unit": "USD",
+      "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "operating_income": {
+      "value": 1414015000,
+      "unit": "USD",
+      "concept": "us-gaap:OperatingIncomeLoss",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "d_and_a": {
+      "value": 26145000,
+      "unit": "USD",
+      "concept": "us-gaap:DepreciationDepletionAndAmortization",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "cash_taxes_paid": {
+      "value": 21686000,
+      "unit": "USD",
+      "concept": "us-gaap:IncomeTaxesPaidNet",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "rd": {
+      "value": 557677000,
+      "unit": "USD",
+      "concept": "us-gaap:ResearchAndDevelopmentExpense",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "personnel_cost": null,
+    "pretax_income": {
+      "value": 1657368000,
+      "unit": "USD",
+      "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "stock_based_comp": {
+      "value": 684033000,
+      "unit": "USD",
+      "concept": "us-gaap:ShareBasedCompensation",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "capex": {
+      "value": 33882000,
+      "unit": "USD",
+      "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "dividends_paid": null
+  }
+}

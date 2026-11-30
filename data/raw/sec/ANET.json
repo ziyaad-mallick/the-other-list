@@ -1,0 +1,81 @@
+{
+  "key": "ANET",
+  "cik": 1596532,
+  "entity": "Arista Networks, Inc.",
+  "annual": {
+    "form": "10-K",
+    "accn": "0001596532-26-000013",
+    "filed": "2026-02-17",
+    "period": "2025-12-31",
+    "doc": "anet-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm"
+  },
+  "proxy": {
+    "form": "DEF 14A",
+    "accn": "0001193125-26-158942",
+    "filed": "2026-04-16",
+    "period": "2026-05-29",
+    "doc": "d66465ddef14a.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1596532/000119312526158942/d66465ddef14a.htm"
+  },
+  "values": {
+    "revenue": {
+      "value": 9005700000,
+      "unit": "USD",
+      "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "operating_income": {
+      "value": 3856100000,
+      "unit": "USD",
+      "concept": "us-gaap:OperatingIncomeLoss",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "d_and_a": {
+      "value": 72600000,
+      "unit": "USD",
+      "concept": "us-gaap:DepreciationDepletionAndAmortization",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "cash_taxes_paid": {
+      "value": 1095900000,
+      "unit": "USD",
+      "concept": "us-gaap:IncomeTaxesPaidNet",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "rd": {
+      "value": 1237300000,
+      "unit": "USD",
+      "concept": "us-gaap:ResearchAndDevelopmentExpense",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "personnel_cost": null,
+    "pretax_income": {
+      "value": 4249700000,
+      "unit": "USD",
+      "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "stock_based_comp": {
+      "value": 439200000,
+      "unit": "USD",
+      "concept": "us-gaap:ShareBasedCompensation",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "capex": {
+      "value": 119500000,
+      "unit": "USD",
+      "concept": "us-gaap:PaymentsToAcquireProductiveAssets",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "dividends_paid": null
+  }
+}

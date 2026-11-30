@@ -1,0 +1,68 @@
+{
+  "key": "PDD",
+  "cik": 1737806,
+  "entity": "PDD Holdings Inc.",
+  "annual": {
+    "form": "20-F",
+    "accn": "0001104659-26-050727",
+    "filed": "2026-04-29",
+    "period": "2025-12-31",
+    "doc": "pdd-20251231x20f.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm"
+  },
+  "proxy": null,
+  "values": {
+    "revenue": {
+      "value": 431845713000,
+      "unit": "CNY",
+      "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "operating_income": {
+      "value": 93102131000,
+      "unit": "CNY",
+      "concept": "us-gaap:OperatingIncomeLoss",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "d_and_a": {
+      "value": 601483000,
+      "unit": "CNY",
+      "concept": "us-gaap:DepreciationAndAmortization",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "cash_taxes_paid": {
+      "value": 21602615000,
+      "unit": "CNY",
+      "concept": "us-gaap:IncomeTaxesPaid",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "rd": {
+      "value": 16496164000,
+      "unit": "CNY",
+      "concept": "us-gaap:ResearchAndDevelopmentExpense",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "personnel_cost": null,
+    "pretax_income": {
+      "value": 119575295000,
+      "unit": "CNY",
+      "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "stock_based_comp": {
+      "value": 7936971000,
+      "unit": "CNY",
+      "concept": "us-gaap:ShareBasedCompensation",
+      "start": "2025-01-01",
+      "end": "2025-12-31"
+    },
+    "capex": null,
+    "dividends_paid": null
+  }
+}

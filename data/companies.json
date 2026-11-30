@@ -3,6 +3,7 @@
     "key": "TSLA",
     "name": "Tesla",
     "ticker": "TSLA",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Martin Eberhard",
       "Marc Tarpenning",
@@ -15,28 +16,28 @@
       "Market cap excludes 423,743,904 unvested 2025 performance-award shares, matching the proxy's ownership basis."
     ],
     "market_cap_usd": {
-      "value": 1353094611370.3032,
+      "value": 1411605616800.0,
       "src": {
         "label": "Yahoo Finance quote, TSLA",
         "url": "https://finance.yahoo.com/quote/TSLA/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 383.4200134277344,
+      "value": 400.0,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, TSLA",
         "url": "https://finance.yahoo.com/quote/TSLA/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 44.779,
+      "value": 44.783001999999996,
       "src": {
         "label": "Yahoo Finance holders, TSLA",
         "url": "https://finance.yahoo.com/quote/TSLA/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -145,7 +146,7 @@
       "value": 8462611010,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926116700/tm267596-1_def14a.htm",
         "as_of": "2026-10-19"
       }
@@ -167,6 +168,7 @@
     "key": "AMZN",
     "name": "Amazon",
     "ticker": "AMZN",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Jeff Bezos"
     ],
@@ -175,28 +177,28 @@
       "Amazon reports 'technology and infrastructure' rather than a separate R&D line."
     ],
     "market_cap_usd": {
-      "value": 2728098564172.668,
+      "value": 2747834653522.1934,
       "src": {
         "label": "Yahoo Finance quote, AMZN",
         "url": "https://finance.yahoo.com/quote/AMZN/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 252.2947998046875,
+      "value": 254.1199951171875,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, AMZN",
         "url": "https://finance.yahoo.com/quote/AMZN/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 69.069,
+      "value": 69.074,
       "src": {
         "label": "Yahoo Finance holders, AMZN",
         "url": "https://finance.yahoo.com/quote/AMZN/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -297,7 +299,7 @@
       "value": 63364656000,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926041026/tm261382-1_def14a.htm",
         "as_of": "2026-04-09"
       }
@@ -319,6 +321,7 @@
     "key": "GOOGL",
     "name": "Alphabet",
     "ticker": "GOOGL",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Larry Page",
       "Sergey Brin"
@@ -326,28 +329,28 @@
     "financial_holding": false,
     "notes": [],
     "market_cap_usd": {
-      "value": 3430026000000.0,
+      "value": 3380358134948.7305,
       "src": {
         "label": "Yahoo Finance quote, GOOGL",
         "url": "https://finance.yahoo.com/quote/GOOGL/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 279.0,
+      "value": 274.9599914550781,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, GOOGL",
         "url": "https://finance.yahoo.com/quote/GOOGL/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 80.821997,
+      "value": 80.829,
       "src": {
         "label": "Yahoo Finance holders, GOOGL",
         "url": "https://finance.yahoo.com/quote/GOOGL/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -456,7 +459,7 @@
       "value": 59311817320,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/1652044/000130817926000342/goog-20260424.htm",
         "as_of": "2026-04-24"
       }
@@ -478,6 +481,7 @@
     "key": "META",
     "name": "Meta",
     "ticker": "META",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Mark Zuckerberg",
       "Eduardo Saverin",
@@ -488,28 +492,28 @@
     "financial_holding": false,
     "notes": [],
     "market_cap_usd": {
-      "value": 1513742132791.1582,
+      "value": 1607773554654.2903,
       "src": {
         "label": "Yahoo Finance quote, META",
         "url": "https://finance.yahoo.com/quote/META/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 592.1749877929688,
+      "value": 628.9600219726562,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, META",
         "url": "https://finance.yahoo.com/quote/META/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 78.692,
+      "value": 78.707004,
       "src": {
         "label": "Yahoo Finance holders, META",
         "url": "https://finance.yahoo.com/quote/META/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -642,34 +646,35 @@
     "key": "DELL",
     "name": "Dell Technologies",
     "ticker": "DELL",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Michael Dell"
     ],
     "financial_holding": false,
     "notes": [],
     "market_cap_usd": {
-      "value": 189014413543.8614,
+      "value": 201527203807.02972,
       "src": {
         "label": "Yahoo Finance quote, DELL",
         "url": "https://finance.yahoo.com/quote/DELL/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 297.2799987792969,
+      "value": 316.9599914550781,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, DELL",
         "url": "https://finance.yahoo.com/quote/DELL/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 75.57599499999999,
+      "value": 75.58,
       "src": {
         "label": "Yahoo Finance holders, DELL",
         "url": "https://finance.yahoo.com/quote/DELL/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -778,7 +783,7 @@
       "value": 7643212000,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526226734/d132444ddef14a.htm",
         "as_of": "2026-05-15"
       }
@@ -800,34 +805,35 @@
     "key": "BRK",
     "name": "Berkshire Hathaway",
     "ticker": "BRK-B",
+    "source_tier": "sec_filing",
     "cofounders": [],
     "financial_holding": true,
     "notes": [
-      "Berkshire's reported income mixes insurance and investment gains with operating results, so EBITDA and GDP contribution are not shown."
+      "Berkshire Hathaway mixes investment or client-interest results with operating income, so EBITDA and GDP contribution are omitted."
     ],
     "market_cap_usd": {
-      "value": 1226389360219.044,
+      "value": 1233899478652.7393,
       "src": {
         "label": "Yahoo Finance quote, BRK-B",
         "url": "https://finance.yahoo.com/quote/BRK-B/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 577.2550048828125,
+      "value": 580.7899780273438,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, BRK-B",
         "url": "https://finance.yahoo.com/quote/BRK-B/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 67.525,
+      "value": 67.530996,
       "src": {
         "label": "Yahoo Finance holders, BRK-B",
         "url": "https://finance.yahoo.com/quote/BRK-B/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -912,7 +918,7 @@
       "value": 36340350200,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526106253/d882687ddef14a.htm",
         "as_of": "2026-03-13"
       }
@@ -924,6 +930,7 @@
     "key": "MSFT",
     "name": "Microsoft",
     "ticker": "MSFT",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Bill Gates",
       "Paul Allen"
@@ -931,28 +938,28 @@
     "financial_holding": false,
     "notes": [],
     "market_cap_usd": {
-      "value": 3687588315844.238,
+      "value": 3660000030279.0947,
       "src": {
         "label": "Yahoo Finance quote, MSFT",
         "url": "https://finance.yahoo.com/quote/MSFT/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 496.56500244140625,
+      "value": 492.8500061035156,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, MSFT",
         "url": "https://finance.yahoo.com/quote/MSFT/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 76.91799999999999,
+      "value": 76.928,
       "src": {
         "label": "Yahoo Finance holders, MSFT",
         "url": "https://finance.yahoo.com/quote/MSFT/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -1061,7 +1068,7 @@
       "value": 47957711000,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526427849/d61756ddef14a.htm",
         "as_of": "2026-10-21"
       }
@@ -1083,6 +1090,7 @@
     "key": "WMT",
     "name": "Walmart",
     "ticker": "WMT",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Sam Walton",
       "Bud Walton"
@@ -1090,28 +1098,28 @@
     "financial_holding": false,
     "notes": [],
     "market_cap_usd": {
-      "value": 1046223078061.6747,
+      "value": 1056219675803.3253,
       "src": {
         "label": "Yahoo Finance quote, WMT",
         "url": "https://finance.yahoo.com/quote/WMT/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 131.8699951171875,
+      "value": 133.1300048828125,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, WMT",
         "url": "https://finance.yahoo.com/quote/WMT/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 37.815,
+      "value": 37.865,
       "src": {
         "label": "Yahoo Finance holders, WMT",
         "url": "https://finance.yahoo.com/quote/WMT/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -1212,7 +1220,7 @@
       "value": 64092000000,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/104169/000119312526173673/wmt-20260423.htm",
         "as_of": "2026-04-23"
       }
@@ -1234,44 +1242,45 @@
     "key": "ITX",
     "name": "Inditex",
     "ticker": "ITX.MC",
+    "source_tier": "annual_report",
     "cofounders": [
       "Amancio Ortega",
       "Rosalía Mera"
     ],
     "financial_holding": false,
     "notes": [
-      "Converted from EUR at the snapshot rate (1.0973 USD)."
+      "Converted from EUR at the snapshot rate (1.0917 USD)."
     ],
     "market_cap_usd": {
-      "value": 199281275711.95428,
+      "value": 199414998100.70993,
       "src": {
         "label": "Yahoo Finance quote, ITX.MC",
         "url": "https://finance.yahoo.com/quote/ITX.MC/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 58.29999923706055,
+      "value": 58.63999938964844,
       "currency": "EUR",
       "src": {
         "label": "Yahoo Finance quote, ITX.MC",
         "url": "https://finance.yahoo.com/quote/ITX.MC/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 17.291999999999998,
+      "value": 17.316000000000003,
       "src": {
         "label": "Yahoo Finance holders, ITX.MC",
         "url": "https://finance.yahoo.com/quote/ITX.MC/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": null,
     "fiscal_year_end": "2026-01-31",
     "reporting_currency": "EUR",
     "revenue_usd": {
-      "value": 43744099903.10669,
+      "value": 43519650675.77362,
       "src": {
         "label": "Inditex FY2026 report",
         "url": "https://www.inditex.com/itxcomweb/api/media/1c6d4284-665d-4a4b-bd49-c317cc75d086/Results2025_Annexes.pdf",
@@ -1281,7 +1290,7 @@
       }
     },
     "operating_income_usd": {
-      "value": 8775375449.65744,
+      "value": 8730349349.14112,
       "src": {
         "label": "Inditex FY2026 report",
         "url": "https://www.inditex.com/itxcomweb/api/media/1c6d4284-665d-4a4b-bd49-c317cc75d086/Results2025_Annexes.pdf",
@@ -1291,7 +1300,7 @@
       }
     },
     "d_and_a_usd": {
-      "value": 3588280320.1675415,
+      "value": 3569868997.335434,
       "src": {
         "label": "Inditex FY2026 report",
         "url": "https://www.inditex.com/itxcomweb/api/media/1c6d4284-665d-4a4b-bd49-c317cc75d086/Results2025_Annexes.pdf",
@@ -1301,7 +1310,7 @@
       }
     },
     "cash_taxes_paid_usd": {
-      "value": 1739273488.521576,
+      "value": 1730349345.8032608,
       "src": {
         "label": "Inditex FY2026 report",
         "url": "https://www.inditex.com/itxcomweb/api/media/1c6d4284-665d-4a4b-bd49-c317cc75d086/Results2025_Annexes.pdf",
@@ -1313,7 +1322,7 @@
     "rd_usd": null,
     "stock_based_comp_usd": null,
     "capex_usd": {
-      "value": 2975968265.5334473,
+      "value": 2960698691.368103,
       "src": {
         "label": "Inditex FY2026 report",
         "url": "https://www.inditex.com/itxcomweb/api/media/1da2c9d1-dbca-49fb-9563-982a8a27fae6/INDITEXFullYear2025.pdf",
@@ -1323,7 +1332,7 @@
       }
     },
     "dividends_paid_usd": {
-      "value": 5744540512.561798,
+      "value": 5715065504.908562,
       "src": {
         "label": "Inditex FY2026 report",
         "url": "https://www.inditex.com/itxcomweb/api/media/1c6d4284-665d-4a4b-bd49-c317cc75d086/Results2025_Annexes.pdf",
@@ -1333,7 +1342,7 @@
       }
     },
     "payroll_usd": {
-      "value": 6489629912.376404,
+      "value": 6456331880.807877,
       "src": {
         "label": "Inditex FY2026 report",
         "url": "https://www.inditex.com/itxcomweb/api/media/1da2c9d1-dbca-49fb-9563-982a8a27fae6/INDITEXFullYear2025.pdf",
@@ -1356,7 +1365,7 @@
     },
     "median_pay_usd": null,
     "average_pay_usd": {
-      "value": 34840.33644199371,
+      "value": 34661.57206892967,
       "src": {
         "label": "Inditex Annual Report 2025, Our drivers",
         "url": "https://annualreport.inditex.com/anrpxxvui/en/our-drivers",
@@ -1365,7 +1374,7 @@
       }
     },
     "ebitda_usd": {
-      "value": 12363655769.824982,
+      "value": 12300218346.476555,
       "src": {
         "label": "operating income + depreciation & amortisation",
         "url": "https://www.inditex.com/itxcomweb/api/media/1c6d4284-665d-4a4b-bd49-c317cc75d086/Results2025_Annexes.pdf",
@@ -1373,7 +1382,7 @@
       }
     },
     "gdp_contribution_usd": {
-      "value": 18853285682.201385,
+      "value": 18756550227.28443,
       "method": "reported"
     }
   },
@@ -1381,6 +1390,7 @@
     "key": "ORCL",
     "name": "Oracle",
     "ticker": "ORCL",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Larry Ellison",
       "Bob Miner",
@@ -1389,28 +1399,28 @@
     "financial_holding": false,
     "notes": [],
     "market_cap_usd": {
-      "value": 343306414825.1471,
+      "value": 334000054404.9391,
       "src": {
         "label": "Yahoo Finance quote, ORCL",
         "url": "https://finance.yahoo.com/quote/ORCL/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 110.11499786376953,
+      "value": 107.12999725341797,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, ORCL",
         "url": "https://finance.yahoo.com/quote/ORCL/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 44.582,
+      "value": 44.579,
       "src": {
         "label": "Yahoo Finance holders, ORCL",
         "url": "https://finance.yahoo.com/quote/ORCL/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -1519,7 +1529,7 @@
       "value": 13358340000,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526402816/orcl-20260925.htm",
         "as_of": "2026-09-25"
       }
@@ -1541,6 +1551,7 @@
     "key": "NVDA",
     "name": "Nvidia",
     "ticker": "NVDA",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Jensen Huang",
       "Chris Malachowsky",
@@ -1549,28 +1560,28 @@
     "financial_holding": false,
     "notes": [],
     "market_cap_usd": {
-      "value": 3719603717880.249,
+      "value": 3633882162643.4326,
       "src": {
         "label": "Yahoo Finance quote, NVDA",
         "url": "https://finance.yahoo.com/quote/NVDA/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 154.0399932861328,
+      "value": 150.49000549316406,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, NVDA",
         "url": "https://finance.yahoo.com/quote/NVDA/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 71.59100000000001,
+      "value": 71.597,
       "src": {
         "label": "Yahoo Finance holders, NVDA",
         "url": "https://finance.yahoo.com/quote/NVDA/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -1679,7 +1690,7 @@
       "value": 11846100000,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm",
         "as_of": "2026-05-12"
       }
@@ -1701,34 +1712,35 @@
     "key": "AMX",
     "name": "América Movil",
     "ticker": "AMX",
+    "source_tier": "sec_filing",
     "cofounders": [],
     "financial_holding": false,
     "notes": [
       "US$ convenience translation in the 20-F at Ps.17.9667 per US$ (Banco de México, 31 Dec 2025)"
     ],
     "market_cap_usd": {
-      "value": 73881225000.0,
+      "value": 73994558182.71637,
       "src": {
         "label": "Yahoo Finance quote, AMX",
         "url": "https://finance.yahoo.com/quote/AMX/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 24.75,
+      "value": 24.790000915527344,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, AMX",
         "url": "https://finance.yahoo.com/quote/AMX/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 5.726,
+      "value": 5.732,
       "src": {
         "label": "Yahoo Finance holders, AMX",
         "url": "https://finance.yahoo.com/quote/AMX/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": null,
@@ -1817,41 +1829,42 @@
     "key": "MC",
     "name": "LVMH",
     "ticker": "MC.PA",
+    "source_tier": "annual_report",
     "cofounders": [],
     "financial_holding": false,
     "notes": [
-      "Converted from EUR at the snapshot rate (1.0973 USD)."
+      "Converted from EUR at the snapshot rate (1.0917 USD)."
     ],
     "market_cap_usd": {
-      "value": 212500523565.73697,
+      "value": 214757832257.90436,
       "src": {
         "label": "Yahoo Finance quote, MC.PA",
         "url": "https://finance.yahoo.com/quote/MC.PA/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 394.70001220703125,
+      "value": 400.95001220703125,
       "currency": "EUR",
       "src": {
         "label": "Yahoo Finance quote, MC.PA",
         "url": "https://finance.yahoo.com/quote/MC.PA/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 18.159,
+      "value": 18.173000000000002,
       "src": {
         "label": "Yahoo Finance holders, MC.PA",
         "url": "https://finance.yahoo.com/quote/MC.PA/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": null,
     "fiscal_year_end": "2025-12-31",
     "reporting_currency": "EUR",
     "revenue_usd": {
-      "value": 88672222578.52554,
+      "value": 88217248950.36221,
       "src": {
         "label": "LVMH FY2025 report",
         "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/aXjqHgIvOtkhB_8I_Financialdocuments-December31%2C2025.pdf",
@@ -1861,7 +1874,7 @@
       }
     },
     "operating_income_usd": {
-      "value": 18763304340.839386,
+      "value": 18667030576.586723,
       "src": {
         "label": "LVMH FY2025 report",
         "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/aXjqHgIvOtkhB_8I_Financialdocuments-December31%2C2025.pdf",
@@ -1871,7 +1884,7 @@
       }
     },
     "d_and_a_usd": {
-      "value": 8779764783.382416,
+      "value": 8734716161.370277,
       "src": {
         "label": "LVMH FY2025 report",
         "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/aXjqHgIvOtkhB_8I_Financialdocuments-December31%2C2025.pdf",
@@ -1881,7 +1894,7 @@
       }
     },
     "cash_taxes_paid_usd": {
-      "value": 5378031146.526337,
+      "value": 5350436683.773994,
       "src": {
         "label": "LVMH FY2025 report",
         "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/aXjqHgIvOtkhB_8I_Financialdocuments-December31%2C2025.pdf",
@@ -1892,7 +1905,7 @@
     },
     "rd_usd": null,
     "stock_based_comp_usd": {
-      "value": 181060016.15524292,
+      "value": 180131004.45270538,
       "src": {
         "label": "LVMH FY2025 report",
         "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/aXjqHgIvOtkhB_8I_Financialdocuments-December31%2C2025.pdf",
@@ -1902,7 +1915,7 @@
       }
     },
     "capex_usd": {
-      "value": 4225831043.7202454,
+      "value": 4204148473.6204147,
       "src": {
         "label": "LVMH FY2025 report",
         "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/aXjqHgIvOtkhB_8I_Financialdocuments-December31%2C2025.pdf",
@@ -1912,7 +1925,7 @@
       }
     },
     "dividends_paid_usd": {
-      "value": 7094260632.991791,
+      "value": 7057860265.374184,
       "src": {
         "label": "LVMH FY2025 report",
         "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/aXjqHgIvOtkhB_8I_Financialdocuments-December31%2C2025.pdf",
@@ -1922,7 +1935,7 @@
       }
     },
     "payroll_usd": {
-      "value": 16699220156.669617,
+      "value": 16613537125.825882,
       "src": {
         "label": "LVMH FY2025 report",
         "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/aczo-pGXnQHGZKQ5_UniversalRegistrationDocument2025.pdf",
@@ -1946,7 +1959,7 @@
     },
     "median_pay_usd": null,
     "ebitda_usd": {
-      "value": 27543069124.2218,
+      "value": 27401746737.957,
       "src": {
         "label": "operating income + depreciation & amortisation",
         "url": "https://lvmh-com.cdn.prismic.io/lvmh-com/aXjqHgIvOtkhB_8I_Financialdocuments-December31%2C2025.pdf",
@@ -1954,7 +1967,7 @@
       }
     },
     "gdp_contribution_usd": {
-      "value": 44242289280.89142,
+      "value": 44015283863.78288,
       "method": "reported"
     }
   },
@@ -1962,43 +1975,44 @@
     "key": "OR",
     "name": "L'Oréal",
     "ticker": "OR.PA",
+    "source_tier": "annual_report",
     "cofounders": [
       "Eugène Schueller"
     ],
     "financial_holding": false,
     "notes": [
-      "Converted from EUR at the snapshot rate (1.0973 USD)."
+      "Converted from EUR at the snapshot rate (1.0917 USD)."
     ],
     "market_cap_usd": {
-      "value": 258025408628.272,
+      "value": 258389929599.8557,
       "src": {
         "label": "Yahoo Finance quote, OR.PA",
         "url": "https://finance.yahoo.com/quote/OR.PA/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 440.8999938964844,
+      "value": 443.79998779296875,
       "currency": "EUR",
       "src": {
         "label": "Yahoo Finance quote, OR.PA",
         "url": "https://finance.yahoo.com/quote/OR.PA/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 16.713,
+      "value": 16.744,
       "src": {
         "label": "Yahoo Finance holders, OR.PA",
         "url": "https://finance.yahoo.com/quote/OR.PA/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": null,
     "fiscal_year_end": "2025-12-31",
     "reporting_currency": "EUR",
     "revenue_usd": {
-      "value": 48339732313.15613,
+      "value": 48091703079.70047,
       "src": {
         "label": "L'Oréal FY2025 report",
         "url": "https://www.loreal-finance.com/site/URD25/app/en/uploads/2160/Document/loreal-urd-2025-en.2911a.pdf",
@@ -2008,7 +2022,7 @@
       }
     },
     "operating_income_usd": {
-      "value": 9757379137.277603,
+      "value": 9707314415.109158,
       "src": {
         "label": "L'Oréal FY2025 report",
         "url": "https://www.loreal-finance.com/site/URD25/app/en/uploads/2160/Document/loreal-urd-2025-en.2911a.pdf",
@@ -2018,7 +2032,7 @@
       }
     },
     "d_and_a_usd": {
-      "value": 1994293777.9426575,
+      "value": 1984061136.317253,
       "src": {
         "label": "L'Oréal FY2025 report",
         "url": "https://www.loreal-finance.com/site/URD25/app/en/uploads/2160/Document/loreal-urd-2025-en.2911a.pdf",
@@ -2028,7 +2042,7 @@
       }
     },
     "cash_taxes_paid_usd": {
-      "value": 2622626900.6729126,
+      "value": 2609170306.9210052,
       "src": {
         "label": "L'Oréal FY2025 report",
         "url": "https://www.loreal-finance.com/site/URD25/app/en/uploads/2160/Document/loreal-urd-2025-en.2911a.pdf",
@@ -2038,7 +2052,7 @@
       }
     },
     "rd_usd": {
-      "value": 1514978535.1753235,
+      "value": 1507205240.893364,
       "src": {
         "label": "L'Oréal FY2025 report",
         "url": "https://www.loreal-finance.com/site/URD25/app/en/uploads/2160/Document/loreal-urd-2025-en.2911a.pdf",
@@ -2048,7 +2062,7 @@
       }
     },
     "stock_based_comp_usd": {
-      "value": 272467890.9778595,
+      "value": 271069869.1248894,
       "src": {
         "label": "L'Oréal FY2025 report",
         "url": "https://www.loreal-finance.com/site/URD25/app/en/uploads/2160/Document/loreal-urd-2025-en.2911a.pdf",
@@ -2058,7 +2072,7 @@
       }
     },
     "capex_usd": {
-      "value": 1640842679.7389984,
+      "value": 1632423581.5644264,
       "src": {
         "label": "L'Oréal FY2025 report",
         "url": "https://www.loreal-finance.com/site/URD25/app/en/uploads/2160/Document/loreal-urd-2025-en.2911a.pdf",
@@ -2068,7 +2082,7 @@
       }
     },
     "dividends_paid_usd": {
-      "value": 4298255050.182343,
+      "value": 4276200875.401497,
       "src": {
         "label": "L'Oréal FY2025 report",
         "url": "https://www.loreal-finance.com/site/URD25/app/en/uploads/2160/Document/loreal-urd-2025-en.2911a.pdf",
@@ -2078,7 +2092,7 @@
       }
     },
     "payroll_usd": {
-      "value": 9370020436.048508,
+      "value": 9321943235.886097,
       "src": {
         "label": "L'Oréal FY2025 report",
         "url": "https://www.loreal-finance.com/site/URD25/app/en/uploads/2160/Document/loreal-urd-2025-en.2911a.pdf",
@@ -2102,7 +2116,7 @@
     },
     "median_pay_usd": null,
     "ebitda_usd": {
-      "value": 11751672915.22026,
+      "value": 11691375551.42641,
       "src": {
         "label": "operating income + depreciation & amortisation",
         "url": "https://www.loreal-finance.com/site/URD25/app/en/uploads/2160/Document/loreal-urd-2025-en.2911a.pdf",
@@ -2110,7 +2124,7 @@
       }
     },
     "gdp_contribution_usd": {
-      "value": 21121693351.26877,
+      "value": 21013318787.312508,
       "method": "reported"
     }
   },
@@ -2118,44 +2132,45 @@
     "key": "SPOT",
     "name": "Spotify",
     "ticker": "SPOT",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Daniel Ek",
       "Martin Lorentzon"
     ],
     "financial_holding": false,
     "notes": [
-      "Converted from EUR at the snapshot rate (1.0973 USD)."
+      "Converted from EUR at the snapshot rate (1.0917 USD)."
     ],
     "market_cap_usd": {
-      "value": 123358437261.28015,
+      "value": 127503882156.06226,
       "src": {
         "label": "Yahoo Finance quote, SPOT",
         "url": "https://finance.yahoo.com/quote/SPOT/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 600.2100219726562,
+      "value": 620.3800048828125,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, SPOT",
         "url": "https://finance.yahoo.com/quote/SPOT/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 70.22,
+      "value": 70.225996,
       "src": {
         "label": "Yahoo Finance holders, SPOT",
         "url": "https://finance.yahoo.com/quote/SPOT/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": null,
     "fiscal_year_end": "2025-12-31",
     "reporting_currency": "EUR",
     "revenue_usd": {
-      "value": 18858772349.357605,
+      "value": 18762008742.570877,
       "src": {
         "label": "Spotify annual report (20-F), filed 2026-02-10",
         "url": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm",
@@ -2164,7 +2179,7 @@
       }
     },
     "operating_income_usd": {
-      "value": 2411938881.8740845,
+      "value": 2399563319.9214935,
       "src": {
         "label": "Spotify annual report (20-F), filed 2026-02-10",
         "url": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm",
@@ -2173,7 +2188,7 @@
       }
     },
     "d_and_a_usd": {
-      "value": 111928009.98687744,
+      "value": 111353711.8434906,
       "src": {
         "label": "Spotify annual report (20-F), filed 2026-02-10",
         "url": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm",
@@ -2182,7 +2197,7 @@
       }
     },
     "cash_taxes_paid_usd": {
-      "value": 94370675.0869751,
+      "value": 93886462.92686462,
       "src": {
         "label": "Spotify annual report (20-F), filed 2026-02-10",
         "url": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm",
@@ -2191,7 +2206,7 @@
       }
     },
     "rd_usd": {
-      "value": 1528585469.7227478,
+      "value": 1520742358.803749,
       "src": {
         "label": "Spotify annual report (20-F), filed 2026-02-10",
         "url": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm",
@@ -2200,7 +2215,7 @@
       }
     },
     "stock_based_comp_usd": {
-      "value": 271041357.51724243,
+      "value": 269650655.1504135,
       "src": {
         "label": "Spotify annual report (20-F), filed 2026-02-10",
         "url": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm",
@@ -2209,7 +2224,7 @@
       }
     },
     "capex_usd": {
-      "value": 66937339.305877686,
+      "value": 66593886.494636536,
       "src": {
         "label": "Spotify annual report (20-F), filed 2026-02-10",
         "url": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm",
@@ -2227,7 +2242,7 @@
       }
     },
     "payroll_usd": {
-      "value": 2111269521.7132568,
+      "value": 2100436682.2242737,
       "src": {
         "label": "Spotify annual report (20-F), filed 2026-02-10",
         "url": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm",
@@ -2250,7 +2265,7 @@
     },
     "median_pay_usd": null,
     "ebitda_usd": {
-      "value": 2523866891.860962,
+      "value": 2510917031.764984,
       "src": {
         "label": "operating income + depreciation & amortisation",
         "url": "https://www.sec.gov/Archives/edgar/data/1639920/000162828026006874/ck0001639920-20251231.htm",
@@ -2258,7 +2273,7 @@
       }
     },
     "gdp_contribution_usd": {
-      "value": 4635136413.574219,
+      "value": 4611353713.989258,
       "method": "reported"
     }
   },
@@ -2266,6 +2281,7 @@
     "key": "ABNB",
     "name": "Airbnb",
     "ticker": "ABNB",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Brian Chesky",
       "Joe Gebbia",
@@ -2274,28 +2290,28 @@
     "financial_holding": false,
     "notes": [],
     "market_cap_usd": {
-      "value": 102449730022.03162,
+      "value": 105264062166.16379,
       "src": {
         "label": "Yahoo Finance quote, ABNB",
         "url": "https://finance.yahoo.com/quote/ABNB/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 174.3699951171875,
+      "value": 179.16000366210938,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, ABNB",
         "url": "https://finance.yahoo.com/quote/ABNB/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 92.300004,
+      "value": 92.370003,
       "src": {
         "label": "Yahoo Finance holders, ABNB",
         "url": "https://finance.yahoo.com/quote/ABNB/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -2396,7 +2412,7 @@
       "value": 1930411200,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526175062/d936646ddef14a.htm",
         "as_of": "2026-04-24"
       }
@@ -2418,6 +2434,7 @@
     "key": "SHOP",
     "name": "Shopify",
     "ticker": "SHOP",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Tobi Lütke",
       "Scott Lake",
@@ -2426,28 +2443,28 @@
     "financial_holding": false,
     "notes": [],
     "market_cap_usd": {
-      "value": 170419133608.19568,
+      "value": 182403089290.89856,
       "src": {
         "label": "Yahoo Finance quote, SHOP",
         "url": "https://finance.yahoo.com/quote/SHOP/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 132.46499633789062,
+      "value": 141.77999877929688,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, SHOP",
         "url": "https://finance.yahoo.com/quote/SHOP/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 74.383,
+      "value": 74.386,
       "src": {
         "label": "Yahoo Finance holders, SHOP",
         "url": "https://finance.yahoo.com/quote/SHOP/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": null,
@@ -2552,6 +2569,7 @@
     "key": "CRM",
     "name": "Salesforce",
     "ticker": "CRM",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Marc Benioff",
       "Parker Harris",
@@ -2561,28 +2579,28 @@
     "financial_holding": false,
     "notes": [],
     "market_cap_usd": {
-      "value": 159271069976.80664,
+      "value": 163126835525.5127,
       "src": {
         "label": "Yahoo Finance quote, CRM",
         "url": "https://finance.yahoo.com/quote/CRM/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 193.52499389648438,
+      "value": 198.2100067138672,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, CRM",
         "url": "https://finance.yahoo.com/quote/CRM/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 83.855003,
+      "value": 83.879,
       "src": {
         "label": "Yahoo Finance holders, CRM",
         "url": "https://finance.yahoo.com/quote/CRM/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -2691,7 +2709,7 @@
       "value": 13896194502,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000085/crm-20260416.htm",
         "as_of": "2026-04-16"
       }
@@ -2713,6 +2731,7 @@
     "key": "COIN",
     "name": "Coinbase",
     "ticker": "COIN",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Brian Armstrong",
       "Fred Ehrsam"
@@ -2720,28 +2739,28 @@
     "financial_holding": false,
     "notes": [],
     "market_cap_usd": {
-      "value": 27530101092.433212,
+      "value": 28340276505.11815,
       "src": {
         "label": "Yahoo Finance quote, COIN",
         "url": "https://finance.yahoo.com/quote/COIN/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 103.9800033569336,
+      "value": 107.04000091552734,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, COIN",
         "url": "https://finance.yahoo.com/quote/COIN/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 66.503,
+      "value": 66.559,
       "src": {
         "label": "Yahoo Finance holders, COIN",
         "url": "https://finance.yahoo.com/quote/COIN/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -2842,7 +2861,7 @@
       "value": 1076971226,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000045/coin-20260424.htm",
         "as_of": "2026-04-24"
       }
@@ -2864,6 +2883,7 @@
     "key": "NFLX",
     "name": "Netflix",
     "ticker": "NFLX",
+    "source_tier": "sec_filing",
     "cofounders": [
       "Reed Hastings",
       "Marc Randolph"
@@ -2871,28 +2891,28 @@
     "financial_holding": false,
     "notes": [],
     "market_cap_usd": {
-      "value": 242725333906.77747,
+      "value": 250198438522.94122,
       "src": {
         "label": "Yahoo Finance quote, NFLX",
         "url": "https://finance.yahoo.com/quote/NFLX/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "price": {
-      "value": 59.11009979248047,
+      "value": 60.93000030517578,
       "currency": "USD",
       "src": {
         "label": "Yahoo Finance quote, NFLX",
         "url": "https://finance.yahoo.com/quote/NFLX/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "institutional_pct": {
-      "value": 82.72,
+      "value": 82.728994,
       "src": {
         "label": "Yahoo Finance holders, NFLX",
         "url": "https://finance.yahoo.com/quote/NFLX/holders/",
-        "as_of": "2026-11-24"
+        "as_of": "2026-11-30"
       }
     },
     "sp500_weight_pct": {
@@ -3001,7 +3021,7 @@
       "value": 3379216000,
       "method": "floor",
       "src": {
-        "label": "jobs x median pay (both cited above)",
+        "label": "jobs × median pay (both cited above)",
         "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312526159286/d20613ddef14a.htm",
         "as_of": "2026-04-16"
       }
@@ -3018,5 +3038,3793 @@
       "value": 17039208000.0,
       "method": "floor"
     }
+  },
+  "IBKR": {
+    "key": "IBKR",
+    "name": "Interactive Brokers",
+    "ticker": "IBKR",
+    "source_tier": "sec_filing",
+    "cofounders": [
+      "Thomas Peterffy"
+    ],
+    "financial_holding": true,
+    "notes": [
+      "Combined Up-C equity: 445,616,477 public Class A shares + 1,250,737,416 exchangeable IBG LLC Holdings units (DEF 14A, 11 Mar 2026).",
+      "Interactive Brokers mixes investment or client-interest results with operating income, so EBITDA and GDP contribution are omitted."
+    ],
+    "market_cap_usd": {
+      "value": 132705770743.93738,
+      "src": {
+        "label": "Yahoo Finance quote, IBKR",
+        "url": "https://finance.yahoo.com/quote/IBKR/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 78.2300033569336,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, IBKR",
+        "url": "https://finance.yahoo.com/quote/IBKR/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 90.211,
+      "src": {
+        "label": "Yahoo Finance holders, IBKR",
+        "url": "https://finance.yahoo.com/quote/IBKR/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": {
+      "value": 0.055463,
+      "src": {
+        "label": "SPDR S&P 500 ETF (SPY) daily holdings",
+        "as_of": "As of 23-Nov-2026",
+        "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy"
+      }
+    },
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 6205000000.0,
+      "src": {
+        "label": "Interactive Brokers annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+        "as_of": "2026-02-27",
+        "quote": "Net revenues (commissions + net interest income): $6,205M (10-K XBRL RevenuesNetOfInterestExpense)."
+      }
+    },
+    "operating_income_usd": null,
+    "d_and_a_usd": {
+      "value": 61000000.0,
+      "src": {
+        "label": "Interactive Brokers annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+        "as_of": "2026-02-27",
+        "concept": "us-gaap:DepreciationAmortizationAndAccretionNet"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 316000000.0,
+      "src": {
+        "label": "Interactive Brokers annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+        "as_of": "2026-02-27",
+        "concept": "us-gaap:IncomeTaxesPaidNet"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": {
+      "value": 118000000.0,
+      "src": {
+        "label": "Interactive Brokers annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+        "as_of": "2026-02-27",
+        "concept": "us-gaap:ShareBasedCompensation"
+      }
+    },
+    "capex_usd": null,
+    "dividends_paid_usd": {
+      "value": 134000000.0,
+      "src": {
+        "label": "Interactive Brokers annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+        "as_of": "2026-02-27",
+        "concept": "us-gaap:PaymentsOfDividendsCommonStock"
+      }
+    },
+    "payroll_usd": {
+      "value": 626000000.0,
+      "src": {
+        "label": "Interactive Brokers annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+        "as_of": "2026-02-27",
+        "concept": "us-gaap:LaborAndRelatedExpense",
+        "quote": "Employee compensation and benefits: $626 million"
+      },
+      "method": "reported"
+    },
+    "jobs": {
+      "value": 3182,
+      "src": {
+        "label": "Interactive Brokers annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000062/ibkr-20251231.htm",
+        "as_of": "2026-02-27",
+        "quote": "As of December 31, 2025, we had 3,182 employees worldwide."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": {
+      "value": 111200,
+      "src": {
+        "label": "Interactive Brokers proxy statement (DEF 14A), filed 2026-03-11",
+        "url": "https://www.sec.gov/Archives/edgar/data/1381197/000138119726000066/ibkr-20260311.htm",
+        "as_of": "2026-03-11",
+        "quote": "The median of the annual total compensation of all employees ... was approximately $111,200"
+      }
+    },
+    "ebitda_usd": null,
+    "gdp_contribution_usd": null
+  },
+  "BX": {
+    "key": "BX",
+    "name": "Blackstone",
+    "ticker": "BX",
+    "source_tier": "sec_filing",
+    "cofounders": [
+      "Stephen Schwarzman",
+      "Peter G. Peterson"
+    ],
+    "financial_holding": true,
+    "notes": [
+      "Combined Up-C equity: 742,180,737 common shares + ~444,573,789 exchangeable Blackstone Holdings Partnership Units (10-K, 27 Feb 2026).",
+      "Blackstone mixes investment or client-interest results with operating income, so EBITDA and GDP contribution are omitted."
+    ],
+    "market_cap_usd": {
+      "value": 144736580904.4538,
+      "src": {
+        "label": "Yahoo Finance quote, BX",
+        "url": "https://finance.yahoo.com/quote/BX/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 121.95999908447266,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, BX",
+        "url": "https://finance.yahoo.com/quote/BX/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 73.542,
+      "src": {
+        "label": "Yahoo Finance holders, BX",
+        "url": "https://finance.yahoo.com/quote/BX/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": {
+      "value": 0.139216,
+      "src": {
+        "label": "SPDR S&P 500 ETF (SPY) daily holdings",
+        "as_of": "As of 23-Nov-2026",
+        "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy"
+      }
+    },
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 14450265000.0,
+      "src": {
+        "label": "Blackstone annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+        "as_of": "2026-02-27",
+        "concept": "us-gaap:Revenues"
+      }
+    },
+    "operating_income_usd": null,
+    "d_and_a_usd": {
+      "value": 134023000.0,
+      "src": {
+        "label": "Blackstone annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+        "as_of": "2026-02-27",
+        "concept": "us-gaap:Depreciation + us-gaap:AmortizationOfIntangibleAssets"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 562560000.0,
+      "src": {
+        "label": "Blackstone annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+        "as_of": "2026-02-27",
+        "concept": "us-gaap:IncomeTaxesPaidNet"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": {
+      "value": 1445352000.0,
+      "src": {
+        "label": "Blackstone annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+        "as_of": "2026-02-27",
+        "concept": "us-gaap:ShareBasedCompensation"
+      }
+    },
+    "capex_usd": {
+      "value": 115703000.0,
+      "src": {
+        "label": "Blackstone annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+        "as_of": "2026-02-27",
+        "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 6013385000.0,
+      "src": {
+        "label": "Blackstone annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+        "as_of": "2026-02-27",
+        "concept": "us-gaap:PaymentsOfDividendsCommonStock"
+      }
+    },
+    "payroll_usd": {
+      "value": 5620529000.0,
+      "src": {
+        "label": "Blackstone annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+        "as_of": "2026-02-27",
+        "concept": "us-gaap:LaborAndRelatedExpense",
+        "quote": "Compensation and benefits: $5,621 million"
+      },
+      "method": "reported"
+    },
+    "jobs": {
+      "value": 5285,
+      "src": {
+        "label": "Blackstone annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+        "as_of": "2026-02-27",
+        "quote": "As of December 31, 2025, we employed approximately 5,285 people, including our 268 senior managing directors."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": {
+      "value": 275000,
+      "src": {
+        "label": "Blackstone annual report (10-K), filed 2026-02-27",
+        "url": "https://www.sec.gov/Archives/edgar/data/1393818/000119312526082531/d48618d10k.htm",
+        "as_of": "2026-02-27",
+        "quote": "our median employee's annual total compensation was $275,000 (10-K Item 11)."
+      }
+    },
+    "ebitda_usd": null,
+    "gdp_contribution_usd": null
+  },
+  "HCA": {
+    "key": "HCA",
+    "name": "HCA Healthcare",
+    "ticker": "HCA",
+    "source_tier": "sec_filing",
+    "cofounders": [
+      "Thomas F. Frist Jr.",
+      "Thomas F. Frist Sr.",
+      "Jack C. Massey"
+    ],
+    "financial_holding": false,
+    "notes": [],
+    "market_cap_usd": {
+      "value": 104648875979.99573,
+      "src": {
+        "label": "Yahoo Finance quote, HCA",
+        "url": "https://finance.yahoo.com/quote/HCA/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 500.9700012207031,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, HCA",
+        "url": "https://finance.yahoo.com/quote/HCA/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 78.476,
+      "src": {
+        "label": "Yahoo Finance holders, HCA",
+        "url": "https://finance.yahoo.com/quote/HCA/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": {
+      "value": 0.113104,
+      "src": {
+        "label": "SPDR S&P 500 ETF (SPY) daily holdings",
+        "as_of": "As of 23-Nov-2026",
+        "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy"
+      }
+    },
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 75600000000.0,
+      "src": {
+        "label": "HCA Healthcare annual report (10-K), filed 2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+        "as_of": "2026-02-10",
+        "concept": "us-gaap:Revenues"
+      }
+    },
+    "operating_income_usd": {
+      "value": 11965000000.0,
+      "src": {
+        "label": "HCA Healthcare annual report (10-K), filed 2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+        "as_of": "2026-02-10",
+        "quote": "Revenues $75,600M less salaries/benefits ($32,859M), supplies ($11,367M), other opex ($15,886M) and D&A ($3,523M) = $11,965M."
+      }
+    },
+    "d_and_a_usd": {
+      "value": 3523000000.0,
+      "src": {
+        "label": "HCA Healthcare annual report (10-K), filed 2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+        "as_of": "2026-02-10",
+        "concept": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 1740000000.0,
+      "src": {
+        "label": "HCA Healthcare annual report (10-K), filed 2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+        "as_of": "2026-02-10",
+        "concept": "us-gaap:IncomeTaxesPaidNet"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": {
+      "value": 401000000.0,
+      "src": {
+        "label": "HCA Healthcare annual report (10-K), filed 2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+        "as_of": "2026-02-10",
+        "concept": "us-gaap:ShareBasedCompensation"
+      }
+    },
+    "capex_usd": {
+      "value": 4944000000.0,
+      "src": {
+        "label": "HCA Healthcare annual report (10-K), filed 2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+        "as_of": "2026-02-10",
+        "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 679000000.0,
+      "src": {
+        "label": "HCA Healthcare annual report (10-K), filed 2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+        "as_of": "2026-02-10",
+        "concept": "us-gaap:PaymentsOfDividends"
+      }
+    },
+    "payroll_usd": {
+      "value": 32859000000.0,
+      "src": {
+        "label": "HCA Healthcare annual report (10-K), filed 2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+        "as_of": "2026-02-10",
+        "concept": "us-gaap:LaborAndRelatedExpense",
+        "quote": "Salaries and benefits: $32,859 million"
+      },
+      "method": "reported"
+    },
+    "jobs": {
+      "value": 320000,
+      "src": {
+        "label": "HCA Healthcare annual report (10-K), filed 2026-02-10",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+        "as_of": "2026-02-10",
+        "quote": "Our workforce consists of approximately 320,000 employees (as of December 31, 2025), including approximately 90,000 part-time and PRN employees."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": {
+      "value": 62955,
+      "src": {
+        "label": "HCA Healthcare proxy statement (DEF 14A), filed 2026-03-13",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526106142/d939252ddef14a.htm",
+        "as_of": "2026-03-13",
+        "quote": "The 2025 annual total compensation of the median compensated employee ... was $62,955"
+      }
+    },
+    "ebitda_usd": {
+      "value": 15488000000.0,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://www.sec.gov/Archives/edgar/data/860730/000119312526044769/hca-20251231.htm",
+        "as_of": "2026-02-10"
+      }
+    },
+    "gdp_contribution_usd": {
+      "value": 48347000000.0,
+      "method": "reported"
+    }
+  },
+  "NTES": {
+    "key": "NTES",
+    "name": "NetEase",
+    "ticker": "NTES",
+    "source_tier": "sec_filing",
+    "cofounders": [
+      "William Ding"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from CNY at the snapshot rate (0.1506 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 68410491839.45917,
+      "src": {
+        "label": "Yahoo Finance quote, NTES",
+        "url": "https://finance.yahoo.com/quote/NTES/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 106.8499984741211,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, NTES",
+        "url": "https://finance.yahoo.com/quote/NTES/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 8.918,
+      "src": {
+        "label": "Yahoo Finance holders, NTES",
+        "url": "https://finance.yahoo.com/quote/NTES/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "CNY",
+    "revenue_usd": {
+      "value": 16958397281.257004,
+      "src": {
+        "label": "NetEase annual report (20-F), filed 2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
+        "as_of": "2026-04-15",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+    },
+    "operating_income_usd": {
+      "value": 5395760770.06051,
+      "src": {
+        "label": "NetEase annual report (20-F), filed 2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
+        "as_of": "2026-04-15",
+        "concept": "us-gaap:OperatingIncomeLoss"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 338401658.9255035,
+      "src": {
+        "label": "NetEase annual report (20-F), filed 2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
+        "as_of": "2026-04-15",
+        "concept": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 967763362.7510965,
+      "src": {
+        "label": "NetEase annual report (20-F), filed 2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
+        "as_of": "2026-04-15",
+        "concept": "us-gaap:IncomeTaxesPaidNet"
+      }
+    },
+    "rd_usd": {
+      "value": 2668018235.3791595,
+      "src": {
+        "label": "NetEase annual report (20-F), filed 2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
+        "as_of": "2026-04-15",
+        "concept": "us-gaap:ResearchAndDevelopmentExpense"
+      }
+    },
+    "stock_based_comp_usd": {
+      "value": 549239139.6915317,
+      "src": {
+        "label": "NetEase annual report (20-F), filed 2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
+        "as_of": "2026-04-15",
+        "concept": "us-gaap:ShareBasedCompensation"
+      }
+    },
+    "capex_usd": {
+      "value": 160416781.40354156,
+      "src": {
+        "label": "NetEase annual report (20-F), filed 2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
+        "as_of": "2026-04-15",
+        "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 2081773239.4310534,
+      "src": {
+        "label": "NetEase annual report (20-F), filed 2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
+        "as_of": "2026-04-15",
+        "concept": "us-gaap:PaymentsOfDividendsCommonStock"
+      }
+    },
+    "jobs": {
+      "value": 25382,
+      "src": {
+        "label": "NetEase annual report (20-F), filed 2026-04-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
+        "as_of": "2026-04-15",
+        "quote": "As of December 31, 2023, 2024 and 2025, we had 29,128, 26,028 and 25,382 full-time employees, respectively."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 5734162428.986013,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1110646/000110465926043468/ntes-20251231x20f.htm",
+        "as_of": "2026-04-15"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "ANET": {
+    "key": "ANET",
+    "name": "Arista Networks",
+    "ticker": "ANET",
+    "source_tier": "sec_filing",
+    "cofounders": [
+      "Andreas von Bechtolsheim",
+      "David Cheriton",
+      "Kenneth Duda"
+    ],
+    "financial_holding": false,
+    "notes": [],
+    "market_cap_usd": {
+      "value": 220754284596.7129,
+      "src": {
+        "label": "Yahoo Finance quote, ANET",
+        "url": "https://finance.yahoo.com/quote/ANET/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 174.72999572753906,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, ANET",
+        "url": "https://finance.yahoo.com/quote/ANET/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 73.190004,
+      "src": {
+        "label": "Yahoo Finance holders, ANET",
+        "url": "https://finance.yahoo.com/quote/ANET/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": {
+      "value": 0.298793,
+      "src": {
+        "label": "SPDR S&P 500 ETF (SPY) daily holdings",
+        "as_of": "As of 23-Nov-2026",
+        "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy"
+      }
+    },
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 9005700000.0,
+      "src": {
+        "label": "Arista Networks annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+    },
+    "operating_income_usd": {
+      "value": 3856100000.0,
+      "src": {
+        "label": "Arista Networks annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:OperatingIncomeLoss"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 72600000.0,
+      "src": {
+        "label": "Arista Networks annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 1095900000.0,
+      "src": {
+        "label": "Arista Networks annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:IncomeTaxesPaidNet"
+      }
+    },
+    "rd_usd": {
+      "value": 1237300000.0,
+      "src": {
+        "label": "Arista Networks annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:ResearchAndDevelopmentExpense"
+      }
+    },
+    "stock_based_comp_usd": {
+      "value": 439200000.0,
+      "src": {
+        "label": "Arista Networks annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:ShareBasedCompensation"
+      }
+    },
+    "capex_usd": {
+      "value": 119500000.0,
+      "src": {
+        "label": "Arista Networks annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:PaymentsToAcquireProductiveAssets"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 0,
+      "src": {
+        "label": "Arista Networks annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+        "as_of": "2026-02-17",
+        "quote": "No dividend payments in the cash-flow statement"
+      }
+    },
+    "jobs": {
+      "value": 5115,
+      "src": {
+        "label": "Arista Networks annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+        "as_of": "2026-02-17",
+        "quote": "As of December 31, 2025, Arista employed approximately 5,115 full-time employees worldwide."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": {
+      "value": 190815,
+      "src": {
+        "label": "Arista Networks proxy statement (DEF 14A), filed 2026-04-16",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000119312526158942/d66465ddef14a.htm",
+        "as_of": "2026-04-16",
+        "quote": "resulting in annual total compensation of $190,815."
+      }
+    },
+    "payroll_usd": {
+      "value": 976018725,
+      "method": "floor",
+      "src": {
+        "label": "jobs × median pay (both cited above)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000119312526158942/d66465ddef14a.htm",
+        "as_of": "2026-04-16"
+      }
+    },
+    "ebitda_usd": {
+      "value": 3928700000.0,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+        "as_of": "2026-02-17"
+      }
+    },
+    "gdp_contribution_usd": {
+      "value": 4904718725.0,
+      "method": "floor"
+    }
+  },
+  "PLTR": {
+    "key": "PLTR",
+    "name": "Palantir Technologies",
+    "ticker": "PLTR",
+    "source_tier": "sec_filing",
+    "cofounders": [
+      "Peter Thiel",
+      "Alex Karp",
+      "Joe Lonsdale",
+      "Stephen Cohen",
+      "Nathan Gettings"
+    ],
+    "financial_holding": false,
+    "notes": [],
+    "market_cap_usd": {
+      "value": 414843175686.6583,
+      "src": {
+        "label": "Yahoo Finance quote, PLTR",
+        "url": "https://finance.yahoo.com/quote/PLTR/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 172.1699981689453,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, PLTR",
+        "url": "https://finance.yahoo.com/quote/PLTR/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 66.668,
+      "src": {
+        "label": "Yahoo Finance holders, PLTR",
+        "url": "https://finance.yahoo.com/quote/PLTR/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": {
+      "value": 0.586838,
+      "src": {
+        "label": "SPDR S&P 500 ETF (SPY) daily holdings",
+        "as_of": "As of 23-Nov-2026",
+        "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy"
+      }
+    },
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 4475446000.0,
+      "src": {
+        "label": "Palantir Technologies annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+    },
+    "operating_income_usd": {
+      "value": 1414015000.0,
+      "src": {
+        "label": "Palantir Technologies annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:OperatingIncomeLoss"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 26145000.0,
+      "src": {
+        "label": "Palantir Technologies annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 21686000.0,
+      "src": {
+        "label": "Palantir Technologies annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:IncomeTaxesPaidNet"
+      }
+    },
+    "rd_usd": {
+      "value": 557677000.0,
+      "src": {
+        "label": "Palantir Technologies annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:ResearchAndDevelopmentExpense"
+      }
+    },
+    "stock_based_comp_usd": {
+      "value": 684033000.0,
+      "src": {
+        "label": "Palantir Technologies annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:ShareBasedCompensation"
+      }
+    },
+    "capex_usd": {
+      "value": 33882000.0,
+      "src": {
+        "label": "Palantir Technologies annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+        "as_of": "2026-02-17",
+        "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 0,
+      "src": {
+        "label": "Palantir Technologies annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+        "as_of": "2026-02-17",
+        "quote": "No dividend payments in the cash-flow statement"
+      }
+    },
+    "jobs": {
+      "value": 4429,
+      "src": {
+        "label": "Palantir Technologies annual report (10-K), filed 2026-02-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+        "as_of": "2026-02-17",
+        "quote": "As of December 31, 2025, we had 4,429 full-time employees, 28% of whom are employed outside of the United States."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": {
+      "value": 235115,
+      "src": {
+        "label": "Palantir Technologies proxy statement (DEF 14A), filed 2026-04-24",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm",
+        "as_of": "2026-04-24",
+        "quote": "The median employee's total annual compensation in 2025 ... was $235,115."
+      }
+    },
+    "payroll_usd": {
+      "value": 1041324335,
+      "method": "floor",
+      "src": {
+        "label": "jobs × median pay (both cited above)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm",
+        "as_of": "2026-04-24"
+      }
+    },
+    "ebitda_usd": {
+      "value": 1440160000.0,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000011/pltr-20251231.htm",
+        "as_of": "2026-02-17"
+      }
+    },
+    "gdp_contribution_usd": {
+      "value": 2481484335.0,
+      "method": "floor"
+    }
+  },
+  "LVS": {
+    "key": "LVS",
+    "name": "Las Vegas Sands",
+    "ticker": "LVS",
+    "source_tier": "sec_filing",
+    "cofounders": [
+      "Sheldon Adelson"
+    ],
+    "financial_holding": false,
+    "notes": [],
+    "market_cap_usd": {
+      "value": 25800644929.66102,
+      "src": {
+        "label": "Yahoo Finance quote, LVS",
+        "url": "https://finance.yahoo.com/quote/LVS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 41.150001525878906,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, LVS",
+        "url": "https://finance.yahoo.com/quote/LVS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 39.257999999999996,
+      "src": {
+        "label": "Yahoo Finance holders, LVS",
+        "url": "https://finance.yahoo.com/quote/LVS/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": {
+      "value": 0.016038,
+      "src": {
+        "label": "SPDR S&P 500 ETF (SPY) daily holdings",
+        "as_of": "As of 23-Nov-2026",
+        "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy"
+      }
+    },
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 13017000000.0,
+      "src": {
+        "label": "Las Vegas Sands annual report (10-K), filed 2026-02-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+        "as_of": "2026-02-06",
+        "concept": "us-gaap:Revenues"
+      }
+    },
+    "operating_income_usd": {
+      "value": 2818000000.0,
+      "src": {
+        "label": "Las Vegas Sands annual report (10-K), filed 2026-02-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+        "as_of": "2026-02-06",
+        "concept": "us-gaap:OperatingIncomeLoss"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 1464000000.0,
+      "src": {
+        "label": "Las Vegas Sands annual report (10-K), filed 2026-02-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+        "as_of": "2026-02-06",
+        "concept": "us-gaap:DepreciationAndAmortization"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 271000000.0,
+      "src": {
+        "label": "Las Vegas Sands annual report (10-K), filed 2026-02-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+        "as_of": "2026-02-06",
+        "concept": "us-gaap:IncomeTaxesPaidNet"
+      }
+    },
+    "rd_usd": {
+      "value": 269000000.0,
+      "src": {
+        "label": "Las Vegas Sands annual report (10-K), filed 2026-02-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+        "as_of": "2026-02-06",
+        "concept": "us-gaap:ResearchAndDevelopmentExpense"
+      }
+    },
+    "stock_based_comp_usd": {
+      "value": 54000000.0,
+      "src": {
+        "label": "Las Vegas Sands annual report (10-K), filed 2026-02-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+        "as_of": "2026-02-06",
+        "concept": "us-gaap:ShareBasedCompensation"
+      }
+    },
+    "capex_usd": {
+      "value": 1168000000.0,
+      "src": {
+        "label": "Las Vegas Sands annual report (10-K), filed 2026-02-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+        "as_of": "2026-02-06",
+        "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 833000000.0,
+      "src": {
+        "label": "Las Vegas Sands annual report (10-K), filed 2026-02-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+        "as_of": "2026-02-06",
+        "concept": "us-gaap:PaymentsOfDividends"
+      }
+    },
+    "payroll_usd": {
+      "value": 2047000000.0,
+      "src": {
+        "label": "Las Vegas Sands annual report (10-K), filed 2026-02-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+        "as_of": "2026-02-06",
+        "concept": "us-gaap:LaborAndRelatedExpense",
+        "quote": "Labor and related expense: $2,047 million"
+      },
+      "method": "reported"
+    },
+    "jobs": {
+      "value": 41500,
+      "src": {
+        "label": "Las Vegas Sands annual report (10-K), filed 2026-02-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+        "as_of": "2026-02-06",
+        "quote": "We directly employ approximately 41,500 employees worldwide, including approximately 41,000 full-time employees."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": {
+      "value": 40215,
+      "src": {
+        "label": "Las Vegas Sands proxy statement (DEF 14A), filed 2026-04-01",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000031/lvs-20260401.htm",
+        "as_of": "2026-04-01",
+        "quote": "Median Employee Annual Total Compensation | $40,215"
+      }
+    },
+    "ebitda_usd": {
+      "value": 4282000000.0,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1300514/000130051426000013/lvs-20251231.htm",
+        "as_of": "2026-02-06"
+      }
+    },
+    "gdp_contribution_usd": {
+      "value": 6329000000.0,
+      "method": "reported"
+    }
+  },
+  "PDD": {
+    "key": "PDD",
+    "name": "PDD Holdings",
+    "ticker": "PDD",
+    "source_tier": "sec_filing",
+    "cofounders": [
+      "Colin Huang"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from CNY at the snapshot rate (0.1506 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 125870949569.04613,
+      "src": {
+        "label": "Yahoo Finance quote, PDD",
+        "url": "https://finance.yahoo.com/quote/PDD/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 88.43000030517578,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, PDD",
+        "url": "https://finance.yahoo.com/quote/PDD/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 29.863,
+      "src": {
+        "label": "Yahoo Finance holders, PDD",
+        "url": "https://finance.yahoo.com/quote/PDD/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "CNY",
+    "revenue_usd": {
+      "value": 65024272503.20783,
+      "src": {
+        "label": "PDD Holdings annual report (20-F), filed 2026-04-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm",
+        "as_of": "2026-04-29",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+    },
+    "operating_income_usd": {
+      "value": 14018660263.447731,
+      "src": {
+        "label": "PDD Holdings annual report (20-F), filed 2026-04-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm",
+        "as_of": "2026-04-29",
+        "concept": "us-gaap:OperatingIncomeLoss"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 90567055.13259768,
+      "src": {
+        "label": "PDD Holdings annual report (20-F), filed 2026-04-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm",
+        "as_of": "2026-04-29",
+        "concept": "us-gaap:DepreciationAndAmortization"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 3252768945.6115665,
+      "src": {
+        "label": "PDD Holdings annual report (20-F), filed 2026-04-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm",
+        "as_of": "2026-04-29",
+        "concept": "us-gaap:IncomeTaxesPaid"
+      }
+    },
+    "rd_usd": {
+      "value": 2483875678.0563593,
+      "src": {
+        "label": "PDD Holdings annual report (20-F), filed 2026-04-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm",
+        "as_of": "2026-04-29",
+        "concept": "us-gaap:ResearchAndDevelopmentExpense"
+      }
+    },
+    "stock_based_comp_usd": {
+      "value": 1195092945.507735,
+      "src": {
+        "label": "PDD Holdings annual report (20-F), filed 2026-04-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm",
+        "as_of": "2026-04-29",
+        "concept": "us-gaap:ShareBasedCompensation"
+      }
+    },
+    "capex_usd": null,
+    "dividends_paid_usd": {
+      "value": 0,
+      "src": {
+        "label": "PDD Holdings annual report (20-F), filed 2026-04-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm",
+        "as_of": "2026-04-29",
+        "quote": "No dividend payments in the cash-flow statement"
+      }
+    },
+    "jobs": {
+      "value": 25474,
+      "src": {
+        "label": "PDD Holdings annual report (20-F), filed 2026-04-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm",
+        "as_of": "2026-04-29",
+        "quote": "As of December 31, 2025, we had a total of 25,474 employees."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 14109227318.580328,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm",
+        "as_of": "2026-04-29"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "AVGO": {
+    "key": "AVGO",
+    "name": "Broadcom",
+    "ticker": "AVGO",
+    "source_tier": "sec_filing",
+    "cofounders": [
+      "Henry Samueli",
+      "Henry Nicholas"
+    ],
+    "financial_holding": false,
+    "notes": [],
+    "market_cap_usd": {
+      "value": 1490995534552.5454,
+      "src": {
+        "label": "Yahoo Finance quote, AVGO",
+        "url": "https://finance.yahoo.com/quote/AVGO/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 312.3399963378906,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, AVGO",
+        "url": "https://finance.yahoo.com/quote/AVGO/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 79.671997,
+      "src": {
+        "label": "Yahoo Finance holders, AVGO",
+        "url": "https://finance.yahoo.com/quote/AVGO/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": {
+      "value": 2.387128,
+      "src": {
+        "label": "SPDR S&P 500 ETF (SPY) daily holdings",
+        "as_of": "As of 23-Nov-2026",
+        "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy"
+      }
+    },
+    "fiscal_year_end": "2025-11-02",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 63887000000.0,
+      "src": {
+        "label": "Broadcom annual report (10-K), filed 2025-12-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+        "as_of": "2025-12-18",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+    },
+    "operating_income_usd": {
+      "value": 25484000000.0,
+      "src": {
+        "label": "Broadcom annual report (10-K), filed 2025-12-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+        "as_of": "2025-12-18",
+        "concept": "us-gaap:OperatingIncomeLoss"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 8636000000.0,
+      "src": {
+        "label": "Broadcom annual report (10-K), filed 2025-12-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+        "as_of": "2025-12-18",
+        "concept": "us-gaap:Depreciation + us-gaap:AmortizationOfIntangibleAssets"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 2589000000.0,
+      "src": {
+        "label": "Broadcom annual report (10-K), filed 2025-12-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+        "as_of": "2025-12-18",
+        "concept": "us-gaap:IncomeTaxesPaidNet"
+      }
+    },
+    "rd_usd": {
+      "value": 10977000000.0,
+      "src": {
+        "label": "Broadcom annual report (10-K), filed 2025-12-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+        "as_of": "2025-12-18",
+        "concept": "us-gaap:ResearchAndDevelopmentExpense"
+      }
+    },
+    "stock_based_comp_usd": {
+      "value": 7568000000.0,
+      "src": {
+        "label": "Broadcom annual report (10-K), filed 2025-12-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+        "as_of": "2025-12-18",
+        "concept": "us-gaap:ShareBasedCompensation"
+      }
+    },
+    "capex_usd": {
+      "value": 623000000.0,
+      "src": {
+        "label": "Broadcom annual report (10-K), filed 2025-12-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+        "as_of": "2025-12-18",
+        "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 11142000000.0,
+      "src": {
+        "label": "Broadcom annual report (10-K), filed 2025-12-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+        "as_of": "2025-12-18",
+        "concept": "us-gaap:PaymentsOfDividendsCommonStock"
+      }
+    },
+    "jobs": {
+      "value": 33000,
+      "src": {
+        "label": "Broadcom annual report (10-K), filed 2025-12-18",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+        "as_of": "2025-12-18",
+        "quote": "As of November 2, 2025, we had approximately 33,000 employees worldwide, with approximately 57% in research and development roles."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": {
+      "value": 378281,
+      "src": {
+        "label": "Broadcom proxy statement (DEF 14A), filed 2026-03-02",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm",
+        "as_of": "2026-03-02",
+        "quote": "The median of the annual total compensation of all our employees is $378,281."
+      }
+    },
+    "payroll_usd": {
+      "value": 12483273000,
+      "method": "floor",
+      "src": {
+        "label": "jobs × median pay (both cited above)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526085691/d49254ddef14a.htm",
+        "as_of": "2026-03-02"
+      }
+    },
+    "ebitda_usd": {
+      "value": 34120000000.0,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+        "as_of": "2025-12-18"
+      }
+    },
+    "gdp_contribution_usd": {
+      "value": 46603273000.0,
+      "method": "floor"
+    }
+  },
+  "UI": {
+    "key": "UI",
+    "name": "Ubiquiti",
+    "ticker": "UI",
+    "source_tier": "sec_filing",
+    "cofounders": [
+      "Robert Pera"
+    ],
+    "financial_holding": false,
+    "notes": [],
+    "market_cap_usd": {
+      "value": 39816667473.20007,
+      "src": {
+        "label": "Yahoo Finance quote, UI",
+        "url": "https://finance.yahoo.com/quote/UI/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 658.3499755859375,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, UI",
+        "url": "https://finance.yahoo.com/quote/UI/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 4.8699997,
+      "src": {
+        "label": "Yahoo Finance holders, UI",
+        "url": "https://finance.yahoo.com/quote/UI/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2026-06-30",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 3274162000.0,
+      "src": {
+        "label": "Ubiquiti annual report (10-K), filed 2026-08-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm",
+        "as_of": "2026-08-21",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+    },
+    "operating_income_usd": {
+      "value": 1185442000.0,
+      "src": {
+        "label": "Ubiquiti annual report (10-K), filed 2026-08-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm",
+        "as_of": "2026-08-21",
+        "concept": "us-gaap:OperatingIncomeLoss"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 18944000.0,
+      "src": {
+        "label": "Ubiquiti annual report (10-K), filed 2026-08-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm",
+        "as_of": "2026-08-21",
+        "concept": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 289971000.0,
+      "src": {
+        "label": "Ubiquiti annual report (10-K), filed 2026-08-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm",
+        "as_of": "2026-08-21",
+        "concept": "us-gaap:IncomeTaxesPaidNet"
+      }
+    },
+    "rd_usd": {
+      "value": 204166000.0,
+      "src": {
+        "label": "Ubiquiti annual report (10-K), filed 2026-08-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm",
+        "as_of": "2026-08-21",
+        "concept": "us-gaap:ResearchAndDevelopmentExpense"
+      }
+    },
+    "stock_based_comp_usd": {
+      "value": 7444000.0,
+      "src": {
+        "label": "Ubiquiti annual report (10-K), filed 2026-08-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm",
+        "as_of": "2026-08-21",
+        "concept": "us-gaap:ShareBasedCompensation"
+      }
+    },
+    "capex_usd": {
+      "value": 19738000.0,
+      "src": {
+        "label": "Ubiquiti annual report (10-K), filed 2026-08-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm",
+        "as_of": "2026-08-21",
+        "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 193634000.0,
+      "src": {
+        "label": "Ubiquiti annual report (10-K), filed 2026-08-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm",
+        "as_of": "2026-08-21",
+        "concept": "us-gaap:PaymentsOfDividends"
+      }
+    },
+    "jobs": {
+      "value": 1818,
+      "src": {
+        "label": "Ubiquiti annual report (10-K), filed 2026-08-21",
+        "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm",
+        "as_of": "2026-08-21",
+        "quote": "As of June 30, 2026, we employed and/or contracted with 1,818 full time equivalent employees."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": {
+      "value": 72054,
+      "src": {
+        "label": "Ubiquiti proxy statement (DEF 14A), filed 2026-10-23",
+        "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000063/ubnt-20261023.htm",
+        "as_of": "2026-10-23",
+        "quote": "For fiscal year 2026, the total compensation for the median employee of the Company was $72,054."
+      }
+    },
+    "payroll_usd": {
+      "value": 130994172,
+      "method": "floor",
+      "src": {
+        "label": "jobs × median pay (both cited above)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000063/ubnt-20261023.htm",
+        "as_of": "2026-10-23"
+      }
+    },
+    "ebitda_usd": {
+      "value": 1204386000.0,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm",
+        "as_of": "2026-08-21"
+      }
+    },
+    "gdp_contribution_usd": {
+      "value": 1335380172.0,
+      "method": "floor"
+    }
+  },
+  "MT": {
+    "key": "MT",
+    "name": "ArcelorMittal",
+    "ticker": "MT",
+    "source_tier": "sec_filing",
+    "cofounders": [],
+    "financial_holding": false,
+    "notes": [],
+    "market_cap_usd": {
+      "value": 44695015842.89441,
+      "src": {
+        "label": "Yahoo Finance quote, MT",
+        "url": "https://finance.yahoo.com/quote/MT/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 59.439998626708984,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, MT",
+        "url": "https://finance.yahoo.com/quote/MT/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 5.386,
+      "src": {
+        "label": "Yahoo Finance holders, MT",
+        "url": "https://finance.yahoo.com/quote/MT/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 61352000000.0,
+      "src": {
+        "label": "ArcelorMittal annual report (20-F), filed 2026-03-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+        "as_of": "2026-03-06",
+        "quote": "Sales: $61,352 million (FY2025 Form 20-F Consolidated Statements of Operations)."
+      }
+    },
+    "operating_income_usd": {
+      "value": 3628000000.0,
+      "src": {
+        "label": "ArcelorMittal annual report (20-F), filed 2026-03-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+        "as_of": "2026-03-06",
+        "concept": "ifrs-full:ProfitLossFromOperatingActivities"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 2945000000.0,
+      "src": {
+        "label": "ArcelorMittal annual report (20-F), filed 2026-03-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+        "as_of": "2026-03-06",
+        "concept": "ifrs-full:DepreciationAndAmortisationExpense"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 633000000.0,
+      "src": {
+        "label": "ArcelorMittal annual report (20-F), filed 2026-03-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+        "as_of": "2026-03-06",
+        "concept": "ifrs-full:IncomeTaxesPaidRefundClassifiedAsOperatingActivities"
+      }
+    },
+    "rd_usd": {
+      "value": 335000000.0,
+      "src": {
+        "label": "ArcelorMittal annual report (20-F), filed 2026-03-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+        "as_of": "2026-03-06",
+        "concept": "ifrs-full:ResearchAndDevelopmentExpense"
+      }
+    },
+    "stock_based_comp_usd": null,
+    "capex_usd": {
+      "value": 4337000000.0,
+      "src": {
+        "label": "ArcelorMittal annual report (20-F), filed 2026-03-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+        "as_of": "2026-03-06",
+        "quote": "Purchase of property, plant and equipment and intangibles: $4,337 million (FY2025 Form 20-F)."
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 542000000.0,
+      "src": {
+        "label": "ArcelorMittal annual report (20-F), filed 2026-03-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+        "as_of": "2026-03-06",
+        "concept": "ifrs-full:DividendsPaidClassifiedAsFinancingActivities"
+      }
+    },
+    "payroll_usd": {
+      "value": 7171000000.0,
+      "src": {
+        "label": "ArcelorMittal annual report (20-F), filed 2026-03-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+        "as_of": "2026-03-06",
+        "concept": "ifrs-full:EmployeeBenefitsExpense",
+        "quote": "Employee benefits expense: $7,171 million"
+      },
+      "method": "reported"
+    },
+    "jobs": {
+      "value": 125554,
+      "src": {
+        "label": "ArcelorMittal annual report (20-F), filed 2026-03-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+        "as_of": "2026-03-06",
+        "quote": "approximately 125,554 full time equivalent (FTE) employees"
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "ebitda_usd": {
+      "value": 6573000000.0,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000020/mt-20251231.htm",
+        "as_of": "2026-03-06"
+      }
+    },
+    "gdp_contribution_usd": {
+      "value": 13744000000.0,
+      "method": "reported"
+    }
+  },
+  "FOXA": {
+    "key": "FOXA",
+    "name": "Fox Corp",
+    "ticker": "FOXA",
+    "source_tier": "sec_filing",
+    "cofounders": [],
+    "financial_holding": false,
+    "notes": [],
+    "market_cap_usd": {
+      "value": 37265980090.17986,
+      "src": {
+        "label": "Yahoo Finance quote, FOXA",
+        "url": "https://finance.yahoo.com/quote/FOXA/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 65.62000274658203,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, FOXA",
+        "url": "https://finance.yahoo.com/quote/FOXA/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 81.267,
+      "src": {
+        "label": "Yahoo Finance holders, FOXA",
+        "url": "https://finance.yahoo.com/quote/FOXA/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": {
+      "value": 0.045975,
+      "src": {
+        "label": "SPDR S&P 500 ETF (SPY) daily holdings",
+        "as_of": "As of 23-Nov-2026",
+        "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy"
+      }
+    },
+    "fiscal_year_end": "2026-06-30",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 17126000000.0,
+      "src": {
+        "label": "Fox Corp annual report (10-K), filed 2026-08-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+        "as_of": "2026-08-06",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+    },
+    "operating_income_usd": {
+      "value": 3496000000.0,
+      "src": {
+        "label": "Fox Corp annual report (10-K), filed 2026-08-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+        "as_of": "2026-08-06",
+        "quote": "Segment EBITDA ($4,537M) less Corporate (-$631M) and D&A ($410M) = $3,496M GAAP operating income."
+      }
+    },
+    "d_and_a_usd": {
+      "value": 410000000.0,
+      "src": {
+        "label": "Fox Corp annual report (10-K), filed 2026-08-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+        "as_of": "2026-08-06",
+        "concept": "us-gaap:DepreciationAndAmortization"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 335000000.0,
+      "src": {
+        "label": "Fox Corp annual report (10-K), filed 2026-08-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+        "as_of": "2026-08-06",
+        "concept": "us-gaap:IncomeTaxesPaidNet"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": {
+      "value": 132000000.0,
+      "src": {
+        "label": "Fox Corp annual report (10-K), filed 2026-08-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+        "as_of": "2026-08-06",
+        "concept": "us-gaap:ShareBasedCompensation"
+      }
+    },
+    "capex_usd": {
+      "value": 502000000.0,
+      "src": {
+        "label": "Fox Corp annual report (10-K), filed 2026-08-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+        "as_of": "2026-08-06",
+        "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 287000000.0,
+      "src": {
+        "label": "Fox Corp annual report (10-K), filed 2026-08-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+        "as_of": "2026-08-06",
+        "concept": "us-gaap:PaymentsOfDividends"
+      }
+    },
+    "jobs": {
+      "value": 10550,
+      "src": {
+        "label": "Fox Corp annual report (10-K), filed 2026-08-06",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+        "as_of": "2026-08-06",
+        "quote": "As of June 30, 2026, we had approximately 10,550 full-time employees."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": {
+      "value": 104998,
+      "src": {
+        "label": "Fox Corp proxy statement (DEF 14A), filed 2026-09-17",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026062480/fox-20260917.htm",
+        "as_of": "2026-09-17",
+        "quote": "the annual total compensation of the median employee of the Company was $104,998"
+      }
+    },
+    "payroll_usd": {
+      "value": 1107728900,
+      "method": "floor",
+      "src": {
+        "label": "jobs × median pay (both cited above)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026062480/fox-20260917.htm",
+        "as_of": "2026-09-17"
+      }
+    },
+    "ebitda_usd": {
+      "value": 3906000000.0,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026053960/fox-20260630.htm",
+        "as_of": "2026-08-06"
+      }
+    },
+    "gdp_contribution_usd": {
+      "value": 5013728900.0,
+      "method": "floor"
+    }
+  },
+  "NKE": {
+    "key": "NKE",
+    "name": "Nike",
+    "ticker": "NKE",
+    "source_tier": "sec_filing",
+    "cofounders": [
+      "Phil Knight",
+      "Bill Bowerman"
+    ],
+    "financial_holding": false,
+    "notes": [],
+    "market_cap_usd": {
+      "value": 55431725044.99972,
+      "src": {
+        "label": "Yahoo Finance quote, NKE",
+        "url": "https://finance.yahoo.com/quote/NKE/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 37.31999969482422,
+      "currency": "USD",
+      "src": {
+        "label": "Yahoo Finance quote, NKE",
+        "url": "https://finance.yahoo.com/quote/NKE/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 83.557,
+      "src": {
+        "label": "Yahoo Finance holders, NKE",
+        "url": "https://finance.yahoo.com/quote/NKE/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": {
+      "value": 0.065008,
+      "src": {
+        "label": "SPDR S&P 500 ETF (SPY) daily holdings",
+        "as_of": "As of 23-Nov-2026",
+        "url": "https://www.ssga.com/us/en/intermediary/etfs/spdr-sp-500-etf-trust-spy"
+      }
+    },
+    "fiscal_year_end": "2026-05-31",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 46398000000.0,
+      "src": {
+        "label": "Nike annual report (10-K), filed 2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+        "as_of": "2026-07-15",
+        "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax"
+      }
+    },
+    "operating_income_usd": {
+      "value": 3797000000.0,
+      "src": {
+        "label": "Nike annual report (10-K), filed 2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+        "as_of": "2026-07-15",
+        "quote": "FY2026 GAAP operating income: $3,797 million (10-K Consolidated Statements of Income)."
+      }
+    },
+    "d_and_a_usd": {
+      "value": 747000000.0,
+      "src": {
+        "label": "Nike annual report (10-K), filed 2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+        "as_of": "2026-07-15",
+        "concept": "us-gaap:DepreciationDepletionAndAmortization"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 1270000000.0,
+      "src": {
+        "label": "Nike annual report (10-K), filed 2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+        "as_of": "2026-07-15",
+        "concept": "us-gaap:IncomeTaxesPaidNet"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": {
+      "value": 715000000.0,
+      "src": {
+        "label": "Nike annual report (10-K), filed 2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+        "as_of": "2026-07-15",
+        "concept": "us-gaap:ShareBasedCompensation"
+      }
+    },
+    "capex_usd": {
+      "value": 684000000.0,
+      "src": {
+        "label": "Nike annual report (10-K), filed 2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+        "as_of": "2026-07-15",
+        "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 2407000000.0,
+      "src": {
+        "label": "Nike annual report (10-K), filed 2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+        "as_of": "2026-07-15",
+        "concept": "us-gaap:PaymentsOfDividendsCommonStock"
+      }
+    },
+    "jobs": {
+      "value": 73000,
+      "src": {
+        "label": "Nike annual report (10-K), filed 2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+        "as_of": "2026-07-15",
+        "quote": "As of May 31, 2026, we had approximately 73,000 employees worldwide, including retail and part-time employees."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": {
+      "value": 48695,
+      "src": {
+        "label": "Nike proxy statement (DEF 14A), filed 2026-07-15",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm",
+        "as_of": "2026-07-15",
+        "quote": "The annual total compensation of the median employee was $48,695"
+      }
+    },
+    "payroll_usd": {
+      "value": 3554735000,
+      "method": "floor",
+      "src": {
+        "label": "jobs × median pay (both cited above)",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm",
+        "as_of": "2026-07-15"
+      }
+    },
+    "ebitda_usd": {
+      "value": 4544000000.0,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm",
+        "as_of": "2026-07-15"
+      }
+    },
+    "gdp_contribution_usd": {
+      "value": 8098735000.0,
+      "method": "floor"
+    }
+  },
+  "9983.T": {
+    "key": "9983.T",
+    "name": "Fast Retailing (Uniqlo)",
+    "ticker": "9983.T",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Tadashi Yanai"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from JPY at the snapshot rate (0.0063 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 163133895355.1242,
+      "src": {
+        "label": "Yahoo Finance quote, 9983.T",
+        "url": "https://finance.yahoo.com/quote/9983.T/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 84900.0,
+      "currency": "JPY",
+      "src": {
+        "label": "Yahoo Finance quote, 9983.T",
+        "url": "https://finance.yahoo.com/quote/9983.T/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 37.46,
+      "src": {
+        "label": "Yahoo Finance holders, 9983.T",
+        "url": "https://finance.yahoo.com/quote/9983.T/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-08-31",
+    "reporting_currency": "JPY",
+    "revenue_usd": {
+      "value": 21292494169.09134,
+      "src": {
+        "label": "Yahoo Finance financials, Fast Retailing (Uniqlo)",
+        "url": "https://finance.yahoo.com/quote/9983.T/financials/",
+        "as_of": "2025-08-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 3522478881.218005,
+      "src": {
+        "label": "Yahoo Finance financials, Fast Retailing (Uniqlo)",
+        "url": "https://finance.yahoo.com/quote/9983.T/financials/",
+        "as_of": "2025-08-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 1355565881.6602082,
+      "src": {
+        "label": "Yahoo Finance financials, Fast Retailing (Uniqlo)",
+        "url": "https://finance.yahoo.com/quote/9983.T/cash-flow/",
+        "as_of": "2025-08-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 1198583673.4534242,
+      "src": {
+        "label": "Yahoo Finance financials, Fast Retailing (Uniqlo)",
+        "url": "https://finance.yahoo.com/quote/9983.T/financials/",
+        "as_of": "2025-08-31"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": null,
+    "capex_usd": {
+      "value": 1119482072.5489407,
+      "src": {
+        "label": "Yahoo Finance financials, Fast Retailing (Uniqlo)",
+        "url": "https://finance.yahoo.com/quote/9983.T/cash-flow/",
+        "as_of": "2025-08-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 893078551.1760042,
+      "src": {
+        "label": "Yahoo Finance financials, Fast Retailing (Uniqlo)",
+        "url": "https://finance.yahoo.com/quote/9983.T/cash-flow/",
+        "as_of": "2025-08-31"
+      }
+    },
+    "jobs": {
+      "value": 60935,
+      "src": {
+        "label": "Yahoo Finance profile, Fast Retailing (Uniqlo)",
+        "url": "https://finance.yahoo.com/quote/9983.T/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 4878044762.878214,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/9983.T/financials/",
+        "as_of": "2025-08-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "9633.HK": {
+    "key": "9633.HK",
+    "name": "Nongfu Spring",
+    "ticker": "9633.HK",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Zhong Shanshan"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from CNY at the snapshot rate (0.1506 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 66565160855.37784,
+      "src": {
+        "label": "Yahoo Finance quote, 9633.HK",
+        "url": "https://finance.yahoo.com/quote/9633.HK/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 46.34000015258789,
+      "currency": "HKD",
+      "src": {
+        "label": "Yahoo Finance quote, 9633.HK",
+        "url": "https://finance.yahoo.com/quote/9633.HK/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 7.994,
+      "src": {
+        "label": "Yahoo Finance holders, 9633.HK",
+        "url": "https://finance.yahoo.com/quote/9633.HK/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "CNY",
+    "revenue_usd": {
+      "value": 7913045418.321789,
+      "src": {
+        "label": "Yahoo Finance financials, Nongfu Spring",
+        "url": "https://finance.yahoo.com/quote/9633.HK/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 3057643448.5075474,
+      "src": {
+        "label": "Yahoo Finance financials, Nongfu Spring",
+        "url": "https://finance.yahoo.com/quote/9633.HK/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 510827384.0267062,
+      "src": {
+        "label": "Yahoo Finance financials, Nongfu Spring",
+        "url": "https://finance.yahoo.com/quote/9633.HK/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 760290735.158056,
+      "src": {
+        "label": "Yahoo Finance financials, Nongfu Spring",
+        "url": "https://finance.yahoo.com/quote/9633.HK/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": {
+      "value": 11569873.046010733,
+      "src": {
+        "label": "Yahoo Finance financials, Nongfu Spring",
+        "url": "https://finance.yahoo.com/quote/9633.HK/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "capex_usd": {
+      "value": 1023308510.4975402,
+      "src": {
+        "label": "Yahoo Finance financials, Nongfu Spring",
+        "url": "https://finance.yahoo.com/quote/9633.HK/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 1286994076.7629743,
+      "src": {
+        "label": "Yahoo Finance financials, Nongfu Spring",
+        "url": "https://finance.yahoo.com/quote/9633.HK/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "jobs": {
+      "value": 30000,
+      "src": {
+        "label": "Yahoo Finance profile, Nongfu Spring",
+        "url": "https://finance.yahoo.com/quote/9633.HK/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 3568470832.5342536,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/9633.HK/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "0001.HK": {
+    "key": "0001.HK",
+    "name": "CK Hutchison",
+    "ticker": "0001.HK",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Li Ka-shing"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from HKD at the snapshot rate (0.1277 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 31895268331.30082,
+      "src": {
+        "label": "Yahoo Finance quote, 0001.HK",
+        "url": "https://finance.yahoo.com/quote/0001.HK/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 65.19999694824219,
+      "currency": "HKD",
+      "src": {
+        "label": "Yahoo Finance quote, 0001.HK",
+        "url": "https://finance.yahoo.com/quote/0001.HK/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 25.653,
+      "src": {
+        "label": "Yahoo Finance holders, 0001.HK",
+        "url": "https://finance.yahoo.com/quote/0001.HK/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "HKD",
+    "revenue_usd": {
+      "value": 35767511912.04787,
+      "src": {
+        "label": "Yahoo Finance financials, CK Hutchison",
+        "url": "https://finance.yahoo.com/quote/0001.HK/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 4762215149.626136,
+      "src": {
+        "label": "Yahoo Finance financials, CK Hutchison",
+        "url": "https://finance.yahoo.com/quote/0001.HK/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 4903478659.22749,
+      "src": {
+        "label": "Yahoo Finance financials, CK Hutchison",
+        "url": "https://finance.yahoo.com/quote/0001.HK/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 924343597.6356268,
+      "src": {
+        "label": "Yahoo Finance financials, CK Hutchison",
+        "url": "https://finance.yahoo.com/quote/0001.HK/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": null,
+    "capex_usd": {
+      "value": 2661143962.5173807,
+      "src": {
+        "label": "Yahoo Finance financials, CK Hutchison",
+        "url": "https://finance.yahoo.com/quote/0001.HK/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 1087958928.3764362,
+      "src": {
+        "label": "Yahoo Finance financials, CK Hutchison",
+        "url": "https://finance.yahoo.com/quote/0001.HK/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "jobs": {
+      "value": 322555,
+      "src": {
+        "label": "Yahoo Finance profile, CK Hutchison",
+        "url": "https://finance.yahoo.com/quote/0001.HK/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 9665693808.853626,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/0001.HK/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "0700.HK": {
+    "key": "0700.HK",
+    "name": "Tencent",
+    "ticker": "0700.HK",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Ma Huateng",
+      "Zhang Zhidong",
+      "Xu Chenye",
+      "Chen Yidan",
+      "Zeng Liqing"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from CNY at the snapshot rate (0.1506 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 413119789853.4211,
+      "src": {
+        "label": "Yahoo Finance quote, 0700.HK",
+        "url": "https://finance.yahoo.com/quote/0700.HK/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 359.20001220703125,
+      "currency": "HKD",
+      "src": {
+        "label": "Yahoo Finance quote, 0700.HK",
+        "url": "https://finance.yahoo.com/quote/0700.HK/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 25.076999999999998,
+      "src": {
+        "label": "Yahoo Finance holders, 0700.HK",
+        "url": "https://finance.yahoo.com/quote/0700.HK/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "CNY",
+    "revenue_usd": {
+      "value": 113195606141.50763,
+      "src": {
+        "label": "Yahoo Finance financials, Tencent",
+        "url": "https://finance.yahoo.com/quote/0700.HK/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 37457575033.99253,
+      "src": {
+        "label": "Yahoo Finance financials, Tencent",
+        "url": "https://finance.yahoo.com/quote/0700.HK/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 9942029145.121574,
+      "src": {
+        "label": "Yahoo Finance financials, Tencent",
+        "url": "https://finance.yahoo.com/quote/0700.HK/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 7144384183.645248,
+      "src": {
+        "label": "Yahoo Finance financials, Tencent",
+        "url": "https://finance.yahoo.com/quote/0700.HK/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": {
+      "value": 3863701276.1831284,
+      "src": {
+        "label": "Yahoo Finance financials, Tencent",
+        "url": "https://finance.yahoo.com/quote/0700.HK/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "capex_usd": {
+      "value": 16996822437.912226,
+      "src": {
+        "label": "Yahoo Finance financials, Tencent",
+        "url": "https://finance.yahoo.com/quote/0700.HK/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 5651754770.129919,
+      "src": {
+        "label": "Yahoo Finance financials, Tencent",
+        "url": "https://finance.yahoo.com/quote/0700.HK/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "jobs": {
+      "value": 119398,
+      "src": {
+        "label": "Yahoo Finance profile, Tencent",
+        "url": "https://finance.yahoo.com/quote/0700.HK/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 47399604179.114105,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/0700.HK/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "000333.SZ": {
+    "key": "000333.SZ",
+    "name": "Midea Group",
+    "ticker": "000333.SZ",
+    "source_tier": "market_data",
+    "cofounders": [
+      "He Xiangjian"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from CNY at the snapshot rate (0.1506 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 105850806301.89653,
+      "src": {
+        "label": "Yahoo Finance quote, 000333.SZ",
+        "url": "https://finance.yahoo.com/quote/000333.SZ/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 92.12999725341797,
+      "currency": "CNY",
+      "src": {
+        "label": "Yahoo Finance quote, 000333.SZ",
+        "url": "https://finance.yahoo.com/quote/000333.SZ/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 21.058,
+      "src": {
+        "label": "Yahoo Finance holders, 000333.SZ",
+        "url": "https://finance.yahoo.com/quote/000333.SZ/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "CNY",
+    "revenue_usd": {
+      "value": 69038048911.1043,
+      "src": {
+        "label": "Yahoo Finance financials, Midea Group",
+        "url": "https://finance.yahoo.com/quote/000333.SZ/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 6954734270.988167,
+      "src": {
+        "label": "Yahoo Finance financials, Midea Group",
+        "url": "https://finance.yahoo.com/quote/000333.SZ/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 1406305202.2860944,
+      "src": {
+        "label": "Yahoo Finance financials, Midea Group",
+        "url": "https://finance.yahoo.com/quote/000333.SZ/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 1289679243.7488735,
+      "src": {
+        "label": "Yahoo Finance financials, Midea Group",
+        "url": "https://finance.yahoo.com/quote/000333.SZ/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "rd_usd": {
+      "value": 2678334588.817835,
+      "src": {
+        "label": "Yahoo Finance financials, Midea Group",
+        "url": "https://finance.yahoo.com/quote/000333.SZ/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "stock_based_comp_usd": null,
+    "capex_usd": {
+      "value": 1677666825.7361948,
+      "src": {
+        "label": "Yahoo Finance financials, Midea Group",
+        "url": "https://finance.yahoo.com/quote/000333.SZ/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 4898250055.59209,
+      "src": {
+        "label": "Yahoo Finance financials, Midea Group",
+        "url": "https://finance.yahoo.com/quote/000333.SZ/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "jobs": {
+      "value": 198570,
+      "src": {
+        "label": "Yahoo Finance profile, Midea Group",
+        "url": "https://finance.yahoo.com/quote/000333.SZ/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 8361039473.274261,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/000333.SZ/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "9984.T": {
+    "key": "9984.T",
+    "name": "SoftBank Group",
+    "ticker": "9984.T",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Masayoshi Son"
+    ],
+    "financial_holding": true,
+    "notes": [
+      "Converted from JPY at the snapshot rate (0.0063 USD).",
+      "SoftBank Group mixes investment or client-interest results with operating income, so EBITDA and GDP contribution are omitted."
+    ],
+    "market_cap_usd": {
+      "value": 110234798090.99797,
+      "src": {
+        "label": "Yahoo Finance quote, 9984.T",
+        "url": "https://finance.yahoo.com/quote/9984.T/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 3089.0,
+      "currency": "JPY",
+      "src": {
+        "label": "Yahoo Finance quote, 9984.T",
+        "url": "https://finance.yahoo.com/quote/9984.T/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 36.754,
+      "src": {
+        "label": "Yahoo Finance holders, 9984.T",
+        "url": "https://finance.yahoo.com/quote/9984.T/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2026-03-31",
+    "reporting_currency": "JPY",
+    "revenue_usd": {
+      "value": 48831291054.67815,
+      "src": {
+        "label": "Yahoo Finance financials, SoftBank Group",
+        "url": "https://finance.yahoo.com/quote/9984.T/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": -29986350.568477064,
+      "src": {
+        "label": "Yahoo Finance financials, SoftBank Group",
+        "url": "https://finance.yahoo.com/quote/9984.T/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 5752758317.976258,
+      "src": {
+        "label": "Yahoo Finance financials, SoftBank Group",
+        "url": "https://finance.yahoo.com/quote/9984.T/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 3149092776.1648784,
+      "src": {
+        "label": "Yahoo Finance financials, SoftBank Group",
+        "url": "https://finance.yahoo.com/quote/9984.T/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": null,
+    "capex_usd": {
+      "value": 10856386344.986967,
+      "src": {
+        "label": "Yahoo Finance financials, SoftBank Group",
+        "url": "https://finance.yahoo.com/quote/9984.T/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 393905059.07544863,
+      "src": {
+        "label": "Yahoo Finance financials, SoftBank Group",
+        "url": "https://finance.yahoo.com/quote/9984.T/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "jobs": {
+      "value": 73677,
+      "src": {
+        "label": "Yahoo Finance profile, SoftBank Group",
+        "url": "https://finance.yahoo.com/quote/9984.T/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": null,
+    "gdp_contribution_usd": null
+  },
+  "300750.SZ": {
+    "key": "300750.SZ",
+    "name": "CATL",
+    "ticker": "300750.SZ",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Robin Zeng",
+      "Huang Shilin"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from CNY at the snapshot rate (0.1506 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 153345179119.944,
+      "src": {
+        "label": "Yahoo Finance quote, 300750.SZ",
+        "url": "https://finance.yahoo.com/quote/300750.SZ/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 220.08999633789062,
+      "currency": "CNY",
+      "src": {
+        "label": "Yahoo Finance quote, 300750.SZ",
+        "url": "https://finance.yahoo.com/quote/300750.SZ/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 24.693,
+      "src": {
+        "label": "Yahoo Finance holders, 300750.SZ",
+        "url": "https://finance.yahoo.com/quote/300750.SZ/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "CNY",
+    "revenue_usd": {
+      "value": 63798024814.76742,
+      "src": {
+        "label": "Yahoo Finance financials, CATL",
+        "url": "https://finance.yahoo.com/quote/300750.SZ/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 12277453168.750645,
+      "src": {
+        "label": "Yahoo Finance financials, CATL",
+        "url": "https://finance.yahoo.com/quote/300750.SZ/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 3790243822.609872,
+      "src": {
+        "label": "Yahoo Finance financials, CATL",
+        "url": "https://finance.yahoo.com/quote/300750.SZ/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 1918334609.9795103,
+      "src": {
+        "label": "Yahoo Finance financials, CATL",
+        "url": "https://finance.yahoo.com/quote/300750.SZ/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "rd_usd": {
+      "value": 3334675497.7705774,
+      "src": {
+        "label": "Yahoo Finance financials, CATL",
+        "url": "https://finance.yahoo.com/quote/300750.SZ/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "stock_based_comp_usd": null,
+    "capex_usd": {
+      "value": 6375943990.023792,
+      "src": {
+        "label": "Yahoo Finance financials, CATL",
+        "url": "https://finance.yahoo.com/quote/300750.SZ/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 4911795746.570528,
+      "src": {
+        "label": "Yahoo Finance financials, CATL",
+        "url": "https://finance.yahoo.com/quote/300750.SZ/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "jobs": {
+      "value": 185839,
+      "src": {
+        "label": "Yahoo Finance profile, CATL",
+        "url": "https://finance.yahoo.com/quote/300750.SZ/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 16067696991.360516,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/300750.SZ/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "HCLTECH.NS": {
+    "key": "HCLTECH.NS",
+    "name": "HCLTech",
+    "ticker": "HCLTECH.NS",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Shiv Nadar"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from INR at the snapshot rate (0.0108 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 42182202587.01038,
+      "src": {
+        "label": "Yahoo Finance quote, HCLTECH.NS",
+        "url": "https://finance.yahoo.com/quote/HCLTECH.NS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 1442.0999755859375,
+      "currency": "INR",
+      "src": {
+        "label": "Yahoo Finance quote, HCLTECH.NS",
+        "url": "https://finance.yahoo.com/quote/HCLTECH.NS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 27.982000000000003,
+      "src": {
+        "label": "Yahoo Finance holders, HCLTECH.NS",
+        "url": "https://finance.yahoo.com/quote/HCLTECH.NS/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2026-03-31",
+    "reporting_currency": "INR",
+    "revenue_usd": {
+      "value": 14064680391.848087,
+      "src": {
+        "label": "Yahoo Finance financials, HCLTech",
+        "url": "https://finance.yahoo.com/quote/HCLTECH.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 4411315073.4175,
+      "src": {
+        "label": "Yahoo Finance financials, HCLTech",
+        "url": "https://finance.yahoo.com/quote/HCLTECH.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 470645462.76815236,
+      "src": {
+        "label": "Yahoo Finance financials, HCLTech",
+        "url": "https://finance.yahoo.com/quote/HCLTECH.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 588982266.8395936,
+      "src": {
+        "label": "Yahoo Finance financials, HCLTech",
+        "url": "https://finance.yahoo.com/quote/HCLTECH.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": {
+      "value": 51657527.25675702,
+      "src": {
+        "label": "Yahoo Finance financials, HCLTech",
+        "url": "https://finance.yahoo.com/quote/HCLTECH.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "capex_usd": {
+      "value": 153675740.0818169,
+      "src": {
+        "label": "Yahoo Finance financials, HCLTech",
+        "url": "https://finance.yahoo.com/quote/HCLTECH.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 1579769316.8185651,
+      "src": {
+        "label": "Yahoo Finance financials, HCLTech",
+        "url": "https://finance.yahoo.com/quote/HCLTECH.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "jobs": {
+      "value": 227181,
+      "src": {
+        "label": "HCLTech Integrated Annual Report FY25-26",
+        "url": "https://www.hcltech.com/sites/default/files/documents/resources/integrated-annual-report/hcltech-iar-2026.pdf",
+        "as_of": "2026-03-31",
+        "quote": "Total permanent employee headcount as of March 31, 2026: 227,181."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 4881960536.185652,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/HCLTECH.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "688256.SS": {
+    "key": "688256.SS",
+    "name": "Cambricon Technologies",
+    "ticker": "688256.SS",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Chen Tianshi",
+      "Chen Yunji"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from CNY at the snapshot rate (0.1506 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 106636173759.10725,
+      "src": {
+        "label": "Yahoo Finance quote, 688256.SS",
+        "url": "https://finance.yahoo.com/quote/688256.SS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 1126.1800537109375,
+      "currency": "CNY",
+      "src": {
+        "label": "Yahoo Finance quote, 688256.SS",
+        "url": "https://finance.yahoo.com/quote/688256.SS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 13.447999999999999,
+      "src": {
+        "label": "Yahoo Finance holders, 688256.SS",
+        "url": "https://finance.yahoo.com/quote/688256.SS/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "CNY",
+    "revenue_usd": {
+      "value": 978301841.1711648,
+      "src": {
+        "label": "Yahoo Finance financials, Cambricon Technologies",
+        "url": "https://finance.yahoo.com/quote/688256.SS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 338447400.0743059,
+      "src": {
+        "label": "Yahoo Finance financials, Cambricon Technologies",
+        "url": "https://finance.yahoo.com/quote/688256.SS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 40303687.47638935,
+      "src": {
+        "label": "Yahoo Finance financials, Cambricon Technologies",
+        "url": "https://finance.yahoo.com/quote/688256.SS/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 134639.44786444635,
+      "src": {
+        "label": "Yahoo Finance financials, Cambricon Technologies",
+        "url": "https://finance.yahoo.com/quote/688256.SS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "rd_usd": {
+      "value": 203394596.5937059,
+      "src": {
+        "label": "Yahoo Finance financials, Cambricon Technologies",
+        "url": "https://finance.yahoo.com/quote/688256.SS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "stock_based_comp_usd": null,
+    "capex_usd": {
+      "value": 85630504.99073973,
+      "src": {
+        "label": "Yahoo Finance financials, Cambricon Technologies",
+        "url": "https://finance.yahoo.com/quote/688256.SS/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 619882.126296041,
+      "src": {
+        "label": "Yahoo Finance financials, Cambricon Technologies",
+        "url": "https://finance.yahoo.com/quote/688256.SS/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "jobs": {
+      "value": 1107,
+      "src": {
+        "label": "Yahoo Finance profile, Cambricon Technologies",
+        "url": "https://finance.yahoo.com/quote/688256.SS/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 378751087.55069524,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/688256.SS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "SUNPHARMA.NS": {
+    "key": "SUNPHARMA.NS",
+    "name": "Sun Pharma",
+    "ticker": "SUNPHARMA.NS",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Dilip Shanghvi"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from INR at the snapshot rate (0.0108 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 50088297419.82625,
+      "src": {
+        "label": "Yahoo Finance quote, SUNPHARMA.NS",
+        "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 1931.699951171875,
+      "currency": "INR",
+      "src": {
+        "label": "Yahoo Finance quote, SUNPHARMA.NS",
+        "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 30.309,
+      "src": {
+        "label": "Yahoo Finance holders, SUNPHARMA.NS",
+        "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2026-03-31",
+    "reporting_currency": "INR",
+    "revenue_usd": {
+      "value": 6291855479.532201,
+      "src": {
+        "label": "Yahoo Finance financials, Sun Pharma",
+        "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 1469194110.252522,
+      "src": {
+        "label": "Yahoo Finance financials, Sun Pharma",
+        "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 317493862.86875236,
+      "src": {
+        "label": "Yahoo Finance financials, Sun Pharma",
+        "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 384120185.3144914,
+      "src": {
+        "label": "Yahoo Finance financials, Sun Pharma",
+        "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": null,
+    "capex_usd": {
+      "value": 390065123.75464666,
+      "src": {
+        "label": "Yahoo Finance financials, Sun Pharma",
+        "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 425137126.5174821,
+      "src": {
+        "label": "Yahoo Finance financials, Sun Pharma",
+        "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "jobs": {
+      "value": 47000,
+      "src": {
+        "label": "Yahoo Finance profile, Sun Pharma",
+        "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 1786687973.1212745,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "600346.SS": {
+    "key": "600346.SS",
+    "name": "Hengli Petrochemical",
+    "ticker": "600346.SS",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Chen Jianhua",
+      "Fan Hongwei"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from CNY at the snapshot rate (0.1506 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 15665289937.297556,
+      "src": {
+        "label": "Yahoo Finance quote, 600346.SS",
+        "url": "https://finance.yahoo.com/quote/600346.SS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 14.779999732971191,
+      "currency": "CNY",
+      "src": {
+        "label": "Yahoo Finance quote, 600346.SS",
+        "url": "https://finance.yahoo.com/quote/600346.SS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 4.277,
+      "src": {
+        "label": "Yahoo Finance holders, 600346.SS",
+        "url": "https://finance.yahoo.com/quote/600346.SS/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "CNY",
+    "revenue_usd": {
+      "value": 30278303196.114147,
+      "src": {
+        "label": "Yahoo Finance financials, Hengli Petrochemical",
+        "url": "https://finance.yahoo.com/quote/600346.SS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 2294470973.5188704,
+      "src": {
+        "label": "Yahoo Finance financials, Hengli Petrochemical",
+        "url": "https://finance.yahoo.com/quote/600346.SS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 1764707518.584617,
+      "src": {
+        "label": "Yahoo Finance financials, Hengli Petrochemical",
+        "url": "https://finance.yahoo.com/quote/600346.SS/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 353279899.3601593,
+      "src": {
+        "label": "Yahoo Finance financials, Hengli Petrochemical",
+        "url": "https://finance.yahoo.com/quote/600346.SS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "rd_usd": {
+      "value": 244785632.98957258,
+      "src": {
+        "label": "Yahoo Finance financials, Hengli Petrochemical",
+        "url": "https://finance.yahoo.com/quote/600346.SS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "stock_based_comp_usd": null,
+    "capex_usd": {
+      "value": 1070760530.2730447,
+      "src": {
+        "label": "Yahoo Finance financials, Hengli Petrochemical",
+        "url": "https://finance.yahoo.com/quote/600346.SS/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 1257674446.6998627,
+      "src": {
+        "label": "Yahoo Finance financials, Hengli Petrochemical",
+        "url": "https://finance.yahoo.com/quote/600346.SS/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "jobs": {
+      "value": 37368,
+      "src": {
+        "label": "Yahoo Finance profile, Hengli Petrochemical",
+        "url": "https://finance.yahoo.com/quote/600346.SS/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 4059178492.103487,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/600346.SS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "RELIANCE.NS": {
+    "key": "RELIANCE.NS",
+    "name": "Reliance Industries",
+    "ticker": "RELIANCE.NS",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Dhirubhai Ambani"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from INR at the snapshot rate (0.0108 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 202754934153.09564,
+      "src": {
+        "label": "Yahoo Finance quote, RELIANCE.NS",
+        "url": "https://finance.yahoo.com/quote/RELIANCE.NS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 1386.4000244140625,
+      "currency": "INR",
+      "src": {
+        "label": "Yahoo Finance quote, RELIANCE.NS",
+        "url": "https://finance.yahoo.com/quote/RELIANCE.NS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 28.528,
+      "src": {
+        "label": "Yahoo Finance holders, RELIANCE.NS",
+        "url": "https://finance.yahoo.com/quote/RELIANCE.NS/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2026-03-31",
+    "reporting_currency": "INR",
+    "revenue_usd": {
+      "value": 114253806085.4841,
+      "src": {
+        "label": "Yahoo Finance financials, Reliance Industries",
+        "url": "https://finance.yahoo.com/quote/RELIANCE.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 13117229468.291626,
+      "src": {
+        "label": "Yahoo Finance financials, Reliance Industries",
+        "url": "https://finance.yahoo.com/quote/RELIANCE.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 6234350276.961923,
+      "src": {
+        "label": "Yahoo Finance financials, Reliance Industries",
+        "url": "https://finance.yahoo.com/quote/RELIANCE.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 2977548516.690731,
+      "src": {
+        "label": "Yahoo Finance financials, Reliance Industries",
+        "url": "https://finance.yahoo.com/quote/RELIANCE.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": null,
+    "capex_usd": {
+      "value": 13283549414.83587,
+      "src": {
+        "label": "Yahoo Finance financials, Reliance Industries",
+        "url": "https://finance.yahoo.com/quote/RELIANCE.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 804366057.2636873,
+      "src": {
+        "label": "Yahoo Finance financials, Reliance Industries",
+        "url": "https://finance.yahoo.com/quote/RELIANCE.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "jobs": {
+      "value": 419911,
+      "src": {
+        "label": "Yahoo Finance profile, Reliance Industries",
+        "url": "https://finance.yahoo.com/quote/RELIANCE.NS/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 19351579745.253548,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/RELIANCE.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "GMEXICOB.MX": {
+    "key": "GMEXICOB.MX",
+    "name": "Grupo México",
+    "ticker": "GMEXICOB.MX",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Jorge Larrea"
+    ],
+    "financial_holding": false,
+    "notes": [],
+    "market_cap_usd": {
+      "value": 80995424859.40746,
+      "src": {
+        "label": "Yahoo Finance quote, GMEXICOB.MX",
+        "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 203.60000610351562,
+      "currency": "MXN",
+      "src": {
+        "label": "Yahoo Finance quote, GMEXICOB.MX",
+        "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 18.715,
+      "src": {
+        "label": "Yahoo Finance holders, GMEXICOB.MX",
+        "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 18176711000.0,
+      "src": {
+        "label": "Yahoo Finance financials, Grupo México",
+        "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 8641089000.0,
+      "src": {
+        "label": "Yahoo Finance financials, Grupo México",
+        "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 1334122000.0,
+      "src": {
+        "label": "Yahoo Finance financials, Grupo México",
+        "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 2773146000.0,
+      "src": {
+        "label": "Yahoo Finance financials, Grupo México",
+        "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": {
+      "value": 0.0,
+      "src": {
+        "label": "Yahoo Finance financials, Grupo México",
+        "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "capex_usd": {
+      "value": 2005869000.0,
+      "src": {
+        "label": "Yahoo Finance financials, Grupo México",
+        "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 2567740000.0,
+      "src": {
+        "label": "Yahoo Finance financials, Grupo México",
+        "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "jobs": {
+      "value": 32480,
+      "src": {
+        "label": "Yahoo Finance profile, Grupo México",
+        "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 9975211000.0,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/GMEXICOB.MX/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "JINDALSTEL.NS": {
+    "key": "JINDALSTEL.NS",
+    "name": "Jindal Steel & Power",
+    "ticker": "JINDALSTEL.NS",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Om Prakash Jindal"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from INR at the snapshot rate (0.0108 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 12521612684.567953,
+      "src": {
+        "label": "Yahoo Finance quote, JINDALSTEL.NS",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 1138.199951171875,
+      "currency": "INR",
+      "src": {
+        "label": "Yahoo Finance quote, JINDALSTEL.NS",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 23.446,
+      "src": {
+        "label": "Yahoo Finance holders, JINDALSTEL.NS",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2026-03-31",
+    "reporting_currency": "INR",
+    "revenue_usd": {
+      "value": 4707686627.285555,
+      "src": {
+        "label": "Yahoo Finance financials, Jindal Steel & Power",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 649300535.1724102,
+      "src": {
+        "label": "Yahoo Finance financials, Jindal Steel & Power",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 342739047.7373265,
+      "src": {
+        "label": "Yahoo Finance financials, Jindal Steel & Power",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 113720047.66054451,
+      "src": {
+        "label": "Yahoo Finance financials, Jindal Steel & Power",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "rd_usd": {
+      "value": 0.0,
+      "src": {
+        "label": "Yahoo Finance financials, Jindal Steel & Power",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "stock_based_comp_usd": {
+      "value": 632210.3231213987,
+      "src": {
+        "label": "Yahoo Finance financials, Jindal Steel & Power",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "capex_usd": {
+      "value": 1034679737.6261092,
+      "src": {
+        "label": "Yahoo Finance financials, Jindal Steel & Power",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 22072245.537489653,
+      "src": {
+        "label": "Yahoo Finance financials, Jindal Steel & Power",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/cash-flow/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "jobs": {
+      "value": 5796,
+      "src": {
+        "label": "Yahoo Finance profile, Jindal Steel & Power",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 992039582.9097368,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/JINDALSTEL.NS/financials/",
+        "as_of": "2026-03-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "ANTO.L": {
+    "key": "ANTO.L",
+    "name": "Antofagasta",
+    "ticker": "ANTO.L",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Andrónico Luksic"
+    ],
+    "financial_holding": false,
+    "notes": [],
+    "market_cap_usd": {
+      "value": 34902487591.72409,
+      "src": {
+        "label": "Yahoo Finance quote, ANTO.L",
+        "url": "https://finance.yahoo.com/quote/ANTO.L/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 2707.0,
+      "currency": "GBp",
+      "src": {
+        "label": "Yahoo Finance quote, ANTO.L",
+        "url": "https://finance.yahoo.com/quote/ANTO.L/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 22.509999999999998,
+      "src": {
+        "label": "Yahoo Finance holders, ANTO.L",
+        "url": "https://finance.yahoo.com/quote/ANTO.L/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "USD",
+    "revenue_usd": {
+      "value": 8620300000.0,
+      "src": {
+        "label": "Yahoo Finance financials, Antofagasta",
+        "url": "https://finance.yahoo.com/quote/ANTO.L/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 3402600000.0,
+      "src": {
+        "label": "Yahoo Finance financials, Antofagasta",
+        "url": "https://finance.yahoo.com/quote/ANTO.L/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 1695400000.0,
+      "src": {
+        "label": "Yahoo Finance financials, Antofagasta",
+        "url": "https://finance.yahoo.com/quote/ANTO.L/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 1088200000.0,
+      "src": {
+        "label": "Yahoo Finance financials, Antofagasta",
+        "url": "https://finance.yahoo.com/quote/ANTO.L/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "rd_usd": null,
+    "stock_based_comp_usd": null,
+    "capex_usd": {
+      "value": 3684500000.0,
+      "src": {
+        "label": "Yahoo Finance financials, Antofagasta",
+        "url": "https://finance.yahoo.com/quote/ANTO.L/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 395400000.0,
+      "src": {
+        "label": "Yahoo Finance financials, Antofagasta",
+        "url": "https://finance.yahoo.com/quote/ANTO.L/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "jobs": {
+      "value": 8457,
+      "src": {
+        "label": "Yahoo Finance profile, Antofagasta",
+        "url": "https://finance.yahoo.com/quote/ANTO.L/profile/",
+        "as_of": "2026-11-30"
+      },
+      "basis": "full-time employees",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 5098000000.0,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/ANTO.L/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "gdp_contribution_usd": null
+  },
+  "005930.KS": {
+    "key": "005930.KS",
+    "name": "Samsung Electronics",
+    "ticker": "005930.KS",
+    "source_tier": "market_data",
+    "cofounders": [
+      "Lee Byung-chul"
+    ],
+    "financial_holding": false,
+    "notes": [
+      "Converted from KRW at the snapshot rate (0.0008 USD)."
+    ],
+    "market_cap_usd": {
+      "value": 939389947763.5532,
+      "src": {
+        "label": "Yahoo Finance quote, 005930.KS",
+        "url": "https://finance.yahoo.com/quote/005930.KS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "price": {
+      "value": 191700.0,
+      "currency": "KRW",
+      "src": {
+        "label": "Yahoo Finance quote, 005930.KS",
+        "url": "https://finance.yahoo.com/quote/005930.KS/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "institutional_pct": {
+      "value": 46.842998,
+      "src": {
+        "label": "Yahoo Finance holders, 005930.KS",
+        "url": "https://finance.yahoo.com/quote/005930.KS/holders/",
+        "as_of": "2026-11-30"
+      }
+    },
+    "sp500_weight_pct": null,
+    "fiscal_year_end": "2025-12-31",
+    "reporting_currency": "KRW",
+    "revenue_usd": {
+      "value": 251042943107.3668,
+      "src": {
+        "label": "Yahoo Finance financials, Samsung Electronics",
+        "url": "https://finance.yahoo.com/quote/005930.KS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "operating_income_usd": {
+      "value": 32810375712.240463,
+      "src": {
+        "label": "Yahoo Finance financials, Samsung Electronics",
+        "url": "https://finance.yahoo.com/quote/005930.KS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "d_and_a_usd": {
+      "value": 35312889921.27776,
+      "src": {
+        "label": "Yahoo Finance financials, Samsung Electronics",
+        "url": "https://finance.yahoo.com/quote/005930.KS/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "cash_taxes_paid_usd": {
+      "value": 3216743502.452271,
+      "src": {
+        "label": "Yahoo Finance financials, Samsung Electronics",
+        "url": "https://finance.yahoo.com/quote/005930.KS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "rd_usd": {
+      "value": 28400151203.860527,
+      "src": {
+        "label": "Yahoo Finance financials, Samsung Electronics",
+        "url": "https://finance.yahoo.com/quote/005930.KS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "stock_based_comp_usd": null,
+    "capex_usd": {
+      "value": 39245944169.24624,
+      "src": {
+        "label": "Yahoo Finance financials, Samsung Electronics",
+        "url": "https://finance.yahoo.com/quote/005930.KS/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "dividends_paid_usd": {
+      "value": 7447762961.55795,
+      "src": {
+        "label": "Yahoo Finance financials, Samsung Electronics",
+        "url": "https://finance.yahoo.com/quote/005930.KS/cash-flow/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "jobs": {
+      "value": 259149,
+      "src": {
+        "label": "Samsung Electronics Sustainability Report 2026",
+        "url": "https://www.samsung.com/global/sustainability/media/pdf/Samsung_Electronics_Sustainability_Report_2026_ENG.pdf",
+        "as_of": "2025-12-31",
+        "quote": "Total employees worldwide at end of 2025: 259,149 (South Korea 124,564; overseas 134,585)."
+      },
+      "basis": "employees at fiscal year-end",
+      "more_than": false
+    },
+    "median_pay_usd": null,
+    "payroll_usd": null,
+    "ebitda_usd": {
+      "value": 68123265633.51823,
+      "src": {
+        "label": "operating income + depreciation & amortisation",
+        "url": "https://finance.yahoo.com/quote/005930.KS/financials/",
+        "as_of": "2025-12-31"
+      }
+    },
+    "gdp_contribution_usd": null
   }
 }

@@ -1,0 +1,87 @@
+{
+  "key": "UI",
+  "cik": 1511737,
+  "entity": "UBIQUITI INC.",
+  "annual": {
+    "form": "10-K",
+    "accn": "0001511737-26-000056",
+    "filed": "2026-08-21",
+    "period": "2026-06-30",
+    "doc": "ubnt-20260630.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000056/ubnt-20260630.htm"
+  },
+  "proxy": {
+    "form": "DEF 14A",
+    "accn": "0001511737-26-000063",
+    "filed": "2026-10-23",
+    "period": "2026-06-30",
+    "doc": "ubnt-20261023.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/1511737/000151173726000063/ubnt-20261023.htm"
+  },
+  "values": {
+    "revenue": {
+      "value": 3274162000,
+      "unit": "USD",
+      "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+      "start": "2025-07-01",
+      "end": "2026-06-30"
+    },
+    "operating_income": {
+      "value": 1185442000,
+      "unit": "USD",
+      "concept": "us-gaap:OperatingIncomeLoss",
+      "start": "2025-07-01",
+      "end": "2026-06-30"
+    },
+    "d_and_a": {
+      "value": 18944000,
+      "unit": "USD",
+      "concept": "us-gaap:DepreciationDepletionAndAmortization",
+      "start": "2025-07-01",
+      "end": "2026-06-30"
+    },
+    "cash_taxes_paid": {
+      "value": 289971000,
+      "unit": "USD",
+      "concept": "us-gaap:IncomeTaxesPaidNet",
+      "start": "2025-07-01",
+      "end": "2026-06-30"
+    },
+    "rd": {
+      "value": 204166000,
+      "unit": "USD",
+      "concept": "us-gaap:ResearchAndDevelopmentExpense",
+      "start": "2025-07-01",
+      "end": "2026-06-30"
+    },
+    "personnel_cost": null,
+    "pretax_income": {
+      "value": 1183075000,
+      "unit": "USD",
+      "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "start": "2025-07-01",
+      "end": "2026-06-30"
+    },
+    "stock_based_comp": {
+      "value": 7444000,
+      "unit": "USD",
+      "concept": "us-gaap:ShareBasedCompensation",
+      "start": "2025-07-01",
+      "end": "2026-06-30"
+    },
+    "capex": {
+      "value": 19738000,
+      "unit": "USD",
+      "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+      "start": "2025-07-01",
+      "end": "2026-06-30"
+    },
+    "dividends_paid": {
+      "value": 193634000,
+      "unit": "USD",
+      "concept": "us-gaap:PaymentsOfDividends",
+      "start": "2025-07-01",
+      "end": "2026-06-30"
+    }
+  }
+}

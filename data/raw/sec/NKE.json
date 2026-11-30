@@ -1,0 +1,75 @@
+{
+  "key": "NKE",
+  "cik": 320187,
+  "entity": "NIKE, Inc.",
+  "annual": {
+    "form": "10-K",
+    "accn": "0000320187-26-000088",
+    "filed": "2026-07-15",
+    "period": "2026-05-31",
+    "doc": "nke-20260531.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/nke-20260531.htm"
+  },
+  "proxy": {
+    "form": "DEF 14A",
+    "accn": "0000320187-26-000089",
+    "filed": "2026-07-15",
+    "period": "2026-05-31",
+    "doc": "nke-20260715.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000089/nke-20260715.htm"
+  },
+  "values": {
+    "revenue": {
+      "value": 46398000000,
+      "unit": "USD",
+      "concept": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
+      "start": "2025-06-01",
+      "end": "2026-05-31"
+    },
+    "operating_income": null,
+    "d_and_a": {
+      "value": 747000000,
+      "unit": "USD",
+      "concept": "us-gaap:DepreciationDepletionAndAmortization",
+      "start": "2025-06-01",
+      "end": "2026-05-31"
+    },
+    "cash_taxes_paid": {
+      "value": 1270000000,
+      "unit": "USD",
+      "concept": "us-gaap:IncomeTaxesPaidNet",
+      "start": "2025-06-01",
+      "end": "2026-05-31"
+    },
+    "rd": null,
+    "personnel_cost": null,
+    "pretax_income": {
+      "value": 3900000000,
+      "unit": "USD",
+      "concept": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+      "start": "2025-06-01",
+      "end": "2026-05-31"
+    },
+    "stock_based_comp": {
+      "value": 715000000,
+      "unit": "USD",
+      "concept": "us-gaap:ShareBasedCompensation",
+      "start": "2025-06-01",
+      "end": "2026-05-31"
+    },
+    "capex": {
+      "value": 684000000,
+      "unit": "USD",
+      "concept": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+      "start": "2025-06-01",
+      "end": "2026-05-31"
+    },
+    "dividends_paid": {
+      "value": 2407000000,
+      "unit": "USD",
+      "concept": "us-gaap:PaymentsOfDividendsCommonStock",
+      "start": "2025-06-01",
+      "end": "2026-05-31"
+    }
+  }
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "rank": 1,
+    "uri": "elon-musk",
+    "name": "Elon Musk",
+    "net_worth_usd": 862784027000
+  },
+  {
+    "rank": 2,
+    "uri": "jeff-bezos",
+    "name": "Jeff Bezos",
+    "net_worth_usd": 373294343000
+  },
+  {
+    "rank": 3,
+    "uri": "larry-page",
+    "name": "Larry Page",
+    "net_worth_usd": 228576640000
+  },
+  {
+    "rank": 4,
+    "uri": "mark-zuckerberg",
+    "name": "Mark Zuckerberg",
+    "net_worth_usd": 216108457000
+  },
+  {
+    "rank": 5,
+    "uri": "sergey-brin",
+    "name": "Sergey Brin",
+    "net_worth_usd": 210454856000
+  },
+  {
+    "rank": 6,
+    "uri": "michael-dell",
+    "name": "Michael Dell",
+    "net_worth_usd": 194586019000
+  },
+  {
+    "rank": 7,
+    "uri": "warren-buffett",
+    "name": "Warren Buffett",
+    "net_worth_usd": 159826145000
+  },
+  {
+    "rank": 8,
+    "uri": "rob-walton",
+    "name": "Rob Walton & family",
+    "net_worth_usd": 155064549000
+  },
+  {
+    "rank": 9,
+    "uri": "steve-ballmer",
+    "name": "Steve Ballmer",
+    "net_worth_usd": 154345747000
+  },
+  {
+    "rank": 10,
+    "uri": "jim-walton",
+    "name": "Jim Walton & family",
+    "net_worth_usd": 151820832000
+  },
+  {
+    "rank": 11,
+    "uri": "amancio-ortega",
+    "name": "Amancio Ortega",
+    "net_worth_usd": 147702896000
+  },
+  {
+    "rank": 12,
+    "uri": "larry-ellison",
+    "name": "Larry Ellison",
+    "net_worth_usd": 146023081000
+  },
+  {
+    "rank": 13,
+    "uri": "alice-walton",
+    "name": "Alice Walton",
+    "net_worth_usd": 141093511000
+  },
+  {
+    "rank": 14,
+    "uri": "jensen-huang",
+    "name": "Jensen Huang",
+    "net_worth_usd": 131370209000
+  },
+  {
+    "rank": 15,
+    "uri": "carlos-slim-helu",
+    "name": "Carlos Slim Helu & family",
+    "net_worth_usd": 122593640000
+  },
+  {
+    "rank": 16,
+    "uri": "bill-gates",
+    "name": "Bill Gates",
+    "net_worth_usd": 120720955000
+  },
+  {
+    "rank": 17,
+    "uri": "bernard-arnault",
+    "name": "Bernard Arnault & family",
+    "net_worth_usd": 118777805000
+  },
+  {
+    "rank": 18,
+    "uri": "changpeng-zhao",
+    "name": "Changpeng Zhao",
+    "net_worth_usd": 114611309000
+  },
+  {
+    "rank": 19,
+    "uri": "francoise-bettencourt-meyers",
+    "name": "Francoise Bettencourt Meyers & family",
+    "net_worth_usd": 102214919000
+  },
+  {
+    "rank": 20,
+    "uri": "mukesh-ambani",
+    "name": "Mukesh Ambani",
+    "net_worth_usd": 96397288000
+  },
+  {
+    "rank": 21,
+    "uri": "michael-bloomberg",
+    "name": "Michael Bloomberg",
+    "net_worth_usd": 94920000000
+  },
+  {
+    "rank": 22,
+    "uri": "thomas-peterffy",
+    "name": "Thomas Peterffy",
+    "net_worth_usd": 91407072000
+  },
+  {
+    "rank": 23,
+    "uri": "giancarlo-devasini",
+    "name": "Giancarlo Devasini",
+    "net_worth_usd": 89300000000
+  },
+  {
+    "rank": 24,
+    "uri": "julia-koch",
+    "name": "Julia Koch & family",
+    "net_worth_usd": 84627000000
+  },
+  {
+    "rank": 25,
+    "uri": "zhang-yiming",
+    "name": "Zhang Yiming",
+    "net_worth_usd": 84000000000
+  },
+  {
+    "rank": 26,
+    "uri": "gautam-adani-1",
+    "name": "Gautam Adani",
+    "net_worth_usd": 82877559000
+  },
+  {
+    "rank": 27,
+    "uri": "jeff-yass",
+    "name": "Jeff Yass",
+    "net_worth_usd": 77790000000
+  },
+  {
+    "rank": 28,
+    "uri": "charles-koch",
+    "name": "Charles Koch & family",
+    "net_worth_usd": 76942000000
+  },
+  {
+    "rank": 29,
+    "uri": "tadashi-yanai",
+    "name": "Tadashi Yanai & family",
+    "net_worth_usd": 71736255000
+  },
+  {
+    "rank": 30,
+    "uri": "zhong-shanshan",
+    "name": "Zhong Shanshan",
+    "net_worth_usd": 65985962000
+  },
+  {
+    "rank": 31,
+    "uri": "dieter-schwarz",
+    "name": "Dieter Schwarz",
+    "net_worth_usd": 61863082000
+  },
+  {
+    "rank": 32,
+    "uri": "liang-wenfeng",
+    "name": "Liang Wenfeng",
+    "net_worth_usd": 59476479000
+  },
+  {
+    "rank": 33,
+    "uri": "ken-griffin",
+    "name": "Ken Griffin",
+    "net_worth_usd": 56088933000
+  },
+  {
+    "rank": 34,
+    "uri": "german-larrea-mota-velasco",
+    "name": "Germán Larrea Mota Velasco & family",
+    "net_worth_usd": 55738116000
+  },
+  {
+    "rank": 35,
+    "uri": "aliko-dangote",
+    "name": "Aliko Dangote",
+    "net_worth_usd": 53806083000
+  },
+  {
+    "rank": 36,
+    "uri": "lukas-walton",
+    "name": "Lukas Walton",
+    "net_worth_usd": 51838628000
+  },
+  {
+    "rank": 37,
+    "uri": "jacqueline-mars",
+    "name": "Jacqueline Mars",
+    "net_worth_usd": 50348000000
+  },
+  {
+    "rank": 37,
+    "uri": "john-mars",
+    "name": "John Mars",
+    "net_worth_usd": 50348000000
+  },
+  {
+    "rank": 39,
+    "uri": "li-ka-shing",
+    "name": "Li Ka-shing",
+    "net_worth_usd": 48046948000
+  },
+  {
+    "rank": 40,
+    "uri": "eric-schmidt",
+    "name": "Eric Schmidt",
+    "net_worth_usd": 47520113000
+  },
+  {
+    "rank": 41,
+    "uri": "giovanni-ferrero",
+    "name": "Giovanni Ferrero",
+    "net_worth_usd": 45173395000
+  },
+  {
+    "rank": 42,
+    "uri": "gianluigi-aponte",
+    "name": "Gianluigi Aponte",
+    "net_worth_usd": 43738400000
+  },
+  {
+    "rank": 42,
+    "uri": "rafaela-aponte-diamant",
+    "name": "Rafaela Aponte-Diamant",
+    "net_worth_usd": 43738400000
+  },
+  {
+    "rank": 44,
+    "uri": "stephen-schwarzman",
+    "name": "Stephen Schwarzman",
+    "net_worth_usd": 42917582000
+  },
+  {
+    "rank": 45,
+    "uri": "mark-mateschitz",
+    "name": "Mark Mateschitz",
+    "net_worth_usd": 42425336000
+  },
+  {
+    "rank": 46,
+    "uri": "abigail-johnson",
+    "name": "Abigail Johnson",
+    "net_worth_usd": 41635256000
+  },
+  {
+    "rank": 47,
+    "uri": "savitri-jindal",
+    "name": "Savitri Jindal & family",
+    "net_worth_usd": 40903716000
+  },
+  {
+    "rank": 48,
+    "uri": "thomas-frist-jr",
+    "name": "Thomas Frist Jr & family",
+    "net_worth_usd": 40354647000
+  },
+  {
+    "rank": 49,
+    "uri": "ma-huateng",
+    "name": "Ma Huateng",
+    "net_worth_usd": 40066801000
+  },
+  {
+    "rank": 50,
+    "uri": "he-xiangjian",
+    "name": "He Xiangjian & family",
+    "net_worth_usd": 39734196000
+  },
+  {
+    "rank": 51,
+    "uri": "andrea-pignataro",
+    "name": "Andrea Pignataro",
+    "net_worth_usd": 39495132000
+  },
+  {
+    "rank": 52,
+    "uri": "alain-wertheimer",
+    "name": "Alain Wertheimer",
+    "net_worth_usd": 39385986000
+  },
+  {
+    "rank": 52,
+    "uri": "gerard-wertheimer-1",
+    "name": "Gerard Wertheimer",
+    "net_worth_usd": 39385986000
+  },
+  {
+    "rank": 54,
+    "uri": "masayoshi-son",
+    "name": "Masayoshi Son",
+    "net_worth_usd": 39376717000
+  },
+  {
+    "rank": 55,
+    "uri": "jean-louis-van-der-velde",
+    "name": "Jean-Louis van der Velde",
+    "net_worth_usd": 38000000000
+  },
+  {
+    "rank": 55,
+    "uri": "paolo-ardoino",
+    "name": "Paolo Ardoino",
+    "net_worth_usd": 38000000000
+  },
+  {
+    "rank": 57,
+    "uri": "iris-fontbona",
+    "name": "Iris Fontbona & family",
+    "net_worth_usd": 37402192000
+  },
+  {
+    "rank": 58,
+    "uri": "robin-zeng",
+    "name": "Robin Zeng",
+    "net_worth_usd": 37171728000
+  },
+  {
+    "rank": 59,
+    "uri": "alexey-mordashov",
+    "name": "Alexey Mordashov & family",
+    "net_worth_usd": 36890603000
+  },
+  {
+    "rank": 60,
+    "uri": "william-ding",
+    "name": "William Ding",
+    "net_worth_usd": 36680185000
+  },
+  {
+    "rank": 61,
+    "uri": "marilyn-simons",
+    "name": "Marilyn Simons & family",
+    "net_worth_usd": 36573100000
+  },
+  {
+    "rank": 62,
+    "uri": "andreas-von-bechtolsheim",
+    "name": "Andreas von Bechtolsheim & family",
+    "net_worth_usd": 35383158000
+  },
+  {
+    "rank": 63,
+    "uri": "pham-nhat-vuong",
+    "name": "Pham Nhat Vuong",
+    "net_worth_usd": 35152717000
+  },
+  {
+    "rank": 64,
+    "uri": "eduardo-saverin",
+    "name": "Eduardo Saverin",
+    "net_worth_usd": 34953745000
+  },
+  {
+    "rank": 65,
+    "uri": "len-blavatnik",
+    "name": "Len Blavatnik",
+    "net_worth_usd": 34871607000
+  },
+  {
+    "rank": 66,
+    "uri": "melinda-french-gates",
+    "name": "Melinda French Gates",
+    "net_worth_usd": 34400515000
+  },
+  {
+    "rank": 67,
+    "uri": "idan-ofer",
+    "name": "Idan Ofer",
+    "net_worth_usd": 34176338000
+  },
+  {
+    "rank": 68,
+    "uri": "peter-thiel",
+    "name": "Peter Thiel",
+    "net_worth_usd": 34102402000
+  },
+  {
+    "rank": 69,
+    "uri": "eyal-ofer",
+    "name": "Eyal Ofer",
+    "net_worth_usd": 32856037000
+  },
+  {
+    "rank": 70,
+    "uri": "miriam-adelson",
+    "name": "Miriam Adelson & family",
+    "net_worth_usd": 32250758000
+  },
+  {
+    "rank": 71,
+    "uri": "elaine-marshall",
+    "name": "Elaine Marshall & family",
+    "net_worth_usd": 32239000000
+  },
+  {
+    "rank": 72,
+    "uri": "shiv-nadar",
+    "name": "Shiv Nadar",
+    "net_worth_usd": 32135622000
+  },
+  {
+    "rank": 73,
+    "uri": "colin-huang",
+    "name": "Colin Huang",
+    "net_worth_usd": 31165915000
+  },
+  {
+    "rank": 74,
+    "uri": "cyrus-poonawalla",
+    "name": "Cyrus Poonawalla",
+    "net_worth_usd": 30563057000
+  },
+  {
+    "rank": 75,
+    "uri": "chen-tianshi",
+    "name": "Chen Tianshi",
+    "net_worth_usd": 30238920000
+  },
+  {
+    "rank": 76,
+    "uri": "henry-samueli",
+    "name": "Henry Samueli",
+    "net_worth_usd": 30017734000
+  },
+  {
+    "rank": 77,
+    "uri": "vladimir-potanin",
+    "name": "Vladimir Potanin",
+    "net_worth_usd": 29740299000
+  },
+  {
+    "rank": 78,
+    "uri": "robert-pera",
+    "name": "Robert Pera",
+    "net_worth_usd": 29624850000
+  },
+  {
+    "rank": 79,
+    "uri": "vagit-alekperov",
+    "name": "Vagit Alekperov",
+    "net_worth_usd": 29475064000
+  },
+  {
+    "rank": 80,
+    "uri": "lakshmi-mittal",
+    "name": "Lakshmi Mittal",
+    "net_worth_usd": 29041507000
+  },
+  {
+    "rank": 81,
+    "uri": "lyndal-stephens-greth",
+    "name": "Lyndal Stephens Greth & family",
+    "net_worth_usd": 28749684000
+  },
+  {
+    "rank": 82,
+    "uri": "david-tepper",
+    "name": "David Tepper",
+    "net_worth_usd": 28504000000
+  },
+  {
+    "rank": 83,
+    "uri": "leonid-mikhelson",
+    "name": "Leonid Mikhelson & family",
+    "net_worth_usd": 28301370000
+  },
+  {
+    "rank": 84,
+    "uri": "dilip-shanghvi",
+    "name": "Dilip Shanghvi",
+    "net_worth_usd": 27852348000
+  },
+  {
+    "rank": 85,
+    "uri": "mackenzie-scott",
+    "name": "MacKenzie Scott",
+    "net_worth_usd": 27612758000
+  },
+  {
+    "rank": 86,
+    "uri": "stanley-kroenke",
+    "name": "Stanley Kroenke",
+    "net_worth_usd": 27588800000
+  },
+  {
+    "rank": 87,
+    "uri": "israel-englander",
+    "name": "Israel Englander",
+    "net_worth_usd": 27555932000
+  },
+  {
+    "rank": 88,
+    "uri": "reinhold-wuerth",
+    "name": "Reinhold Wuerth & family",
+    "net_worth_usd": 27521968000
+  },
+  {
+    "rank": 89,
+    "uri": "vinod-adani",
+    "name": "Vinod Adani",
+    "net_worth_usd": 27440818000
+  },
+  {
+    "rank": 90,
+    "uri": "steve-cohen",
+    "name": "Steve Cohen",
+    "net_worth_usd": 26667361000
+  },
+  {
+    "rank": 91,
+    "uri": "jay-y-lee",
+    "name": "Jay Y. Lee",
+    "net_worth_usd": 26196114000
+  },
+  {
+    "rank": 92,
+    "uri": "rupert-murdoch",
+    "name": "Rupert Murdoch & family",
+    "net_worth_usd": 25814665000
+  },
+  {
+    "rank": 93,
+    "uri": "suleiman-kerimov-family",
+    "name": "Suleiman Kerimov & family",
+    "net_worth_usd": 25662204000
+  },
+  {
+    "rank": 94,
+    "uri": "christy-walton",
+    "name": "Christy Walton",
+    "net_worth_usd": 25655903000
+  },
+  {
+    "rank": 95,
+    "uri": "vladimir-lisin",
+    "name": "Vladimir Lisin",
+    "net_worth_usd": 25532466000
+  },
+  {
+    "rank": 96,
+    "uri": "phil-knight",
+    "name": "Phil Knight & family",
+    "net_worth_usd": 25487024000
+  },
+  {
+    "rank": 97,
+    "uri": "greg-brockman",
+    "name": "Greg Brockman",
+    "net_worth_usd": 25486000000
+  },
+  {
+    "rank": 98,
+    "uri": "chen-jianhua",
+    "name": "Chen Jianhua",
+    "net_worth_usd": 24903806000
+  },
+  {
+    "rank": 99,
+    "uri": "emmanuel-besnier",
+    "name": "Emmanuel Besnier",
+    "net_worth_usd": 24827591000
+  },
+  {
+    "rank": 100,
+    "uri": "stuart-hoegner",
+    "name": "Stuart Hoegner",
+    "net_worth_usd": 24700000000
+  }
+]
